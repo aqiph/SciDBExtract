@@ -1,0 +1,66 @@
+{
+  "started_at_utc": "2026-05-26T09:30:57.487995+00:00",
+  "finished_at_utc": "2026-05-26T09:33:56.508428+00:00",
+  "config": {
+    "input_dir": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs",
+    "output_dir": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs",
+    "base_url": "http://35.220.164.252:3888/v1/",
+    "llm_model_module2": "gpt-4o-mini",
+    "llm_model_module3": "gpt-4o-mini",
+    "preprocessed_content_dir": null,
+    "max_context_chars": 12000,
+    "recursive": false,
+    "pattern": "*.json",
+    "overwrite": true,
+    "fail_fast": false,
+    "limit": null
+  },
+  "counts": {
+    "total": 5,
+    "success": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "items": [
+    {
+      "case_id": "case_000001",
+      "input_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/CrossDocked.json",
+      "status": "success",
+      "output_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/CrossDocked.result.json",
+      "label": "externally hosted dataset",
+      "preprocessed_content_path": ""
+    },
+    {
+      "case_id": "case_000002",
+      "input_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/Influenza.json",
+      "status": "success",
+      "output_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/Influenza.result.json",
+      "label": "no dataset",
+      "preprocessed_content_path": ""
+    },
+    {
+      "case_id": "case_000003",
+      "input_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/MD17.json",
+      "status": "success",
+      "output_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/MD17.result.json",
+      "label": "externally hosted dataset",
+      "preprocessed_content_path": ""
+    },
+    {
+      "case_id": "case_000004",
+      "input_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/QM9.json",
+      "status": "success",
+      "output_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/QM9.result.json",
+      "label": "externally hosted dataset",
+      "preprocessed_content_path": ""
+    },
+    {
+      "case_id": "case_000005",
+      "input_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/TamGen.json",
+      "status": "success",
+      "output_json": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/TamGen.result.json",
+      "label": "externally hosted dataset",
+      "preprocessed_content_path": ""
+    }
+  ]
+}

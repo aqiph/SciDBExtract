@@ -1,0 +1,1469 @@
+{
+  "source_name": "MD17",
+  "extract_strategy": "paragraph-level",
+  "record_count": 112,
+  "paper_metadata": {
+    "paper_title": "A P P L I E D M A T H E M A T I C S",
+    "paper_doi": null,
+    "paper_doi_url": null,
+    "paper_doi_confidence": null
+  },
+  "records": [
+    {
+      "id": "p0_para_blocks_b1",
+      "bbox": [
+        33,
+        57,
+        158,
+        69
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "A P P L I E D M A T H E M A T I C S"
+    },
+    {
+      "id": "p0_para_blocks_b2",
+      "bbox": [
+        33,
+        75,
+        416,
+        114
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Machine learning of accurate energy-conserving molecular force fields"
+    },
+    {
+      "id": "p0_para_blocks_b3",
+      "bbox": [
+        32,
+        121,
+        396,
+        148
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Stefan Chmiela,1 Alexandre Tkatchenko, ^ { 2, 3, * } Huziel E. Sauceda,3 Igor Poltavsky,2 Kristof T. Schütt,1 Klaus-Robert Müller1,4,5* ^ { \\mathbf { 4 }, \\mathbf { 5 } _ { \\ast } }"
+    },
+    {
+      "id": "p0_para_blocks_b4",
+      "bbox": [
+        32,
+        157,
+        470,
+        273
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Using conservation of energy—a fundamental property of closed classical and quantum mechanical systems— we develop an efficient gradient-domain machine learning (GDML) approach to construct accurate molecular force fields using a restricted number of samples from ab initio molecular dynamics (AIMD) trajectories. The GDML implementation is able to reproduce global potential energy surfaces of intermediate-sized molecules with an accuracy of 0. 3 \\ \\mathsf { k c a l \\ m o l } ^ { - 1 } for energies and 1 kcal mol−1 Å−1 for atomic forces using only 1000 confor- mational geometries for training. We demonstrate this accuracy for AIMD trajectories of molecules, including benzene, toluene, naphthalene, ethanol, uracil, and aspirin. The challenge of constructing conservative force fields is accomplished in our work by learning in a Hilbert space of vector-valued functions that obey the law of energy conservation. The GDML approach enables quantitative molecular dynamics simulations for mol- ecules at a fraction of cost of explicit AIMD calculations, thereby allowing the construction of efficient force fields with the accuracy and transferability of high-level ab initio methods."
+    },
+    {
+      "id": "p0_para_blocks_b5",
+      "bbox": [
+        487,
+        59,
+        557,
+        160
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "2017 © The Authors, some rights reserved; exclusive licensee American Association for the Advancement of Science. Distributed under a Creative Commons Attribution NonCommercial License 4.0 (CC BY-NC)."
+    },
+    {
+      "id": "p0_para_blocks_b6",
+      "bbox": [
+        33,
+        288,
+        99,
+        297
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "INTRODUCTION"
+    },
+    {
+      "id": "p0_para_blocks_b7",
+      "bbox": [
+        32,
+        298,
+        291,
+        550
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Within the Born-Oppenheimer (BO) approximation, predictive simulations of properties and functions of molecular systems require an accurate descrip- tion of the global potential energy hypersurface V _ { \\mathrm { B O } } ( \\overrightarrow { r _ { 1 } }, \\overrightarrow { r _ { 2 } },..., \\overrightarrow { r _ { N } } ), where \\overrightarrow { r _ { i } } indicates the nuclear Cartesian coordinates. Although V _ { \\mathrm { B O } } could, in principle, be obtained on the fly using explicit ab initio calculations, more efficient approaches that can access the long time scales are required to understand relevant phenomena in large mo- lecular systems. A plethora of classical mechanistic approximations to V _ { \\mathrm { B O } } have been constructed, in which the parameters are typically fitted to a small set of ab initio calculations or experimental data. Unfortunately, these classical approximations may suffer from the lack of transferability and can yield accurate results only close to the conditions (geometries) they have been fitted to. Alternatively, sophisticated machine learning (ML) approaches that can accurately reproduce the global potential energy surface (PES) for elemental materials (1–9) and small molecules (10–16) have been recently developed (see Fig. 1, A and B) (17). Although potentially very promising, one par- ticular challenge for direct ML fitting of molecular PES is the large amount ofdatanecessary to obtainanaccuratemodel.Often,many thou- sands or even millions of atomic configurations are used as training data for ML models. This results in nontransparent models, which are difficult to analyze and may break consistency (18) between energies and forces."
+    },
+    {
+      "id": "p0_para_blocks_b8",
+      "bbox": [
+        32,
+        550,
+        291,
+        617
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "A fundamental property that any force field \\mathbf { F } _ { i } ( \\overrightarrow { r _ { 1 } }, \\overrightarrow { r _ { 2 } },..., \\overrightarrow { r _ { N } } ) must satisfy is the conservation of total energy, which implies that \\mathbf { F } _ { i } ( \\overrightarrow { r _ { 1 } }, \\overrightarrow { r _ { 2 } },..., \\overrightarrow { r _ { N } } ) = - \\nabla _ { \\overrightarrow { r _ { i } } } ^ { } V ( \\overrightarrow { r _ { 1 } }, \\overrightarrow { r _ { 2 } },..., \\overrightarrow { r _ { N } } ). Any classical mechanistic expressions for the potential energy (also denoted as classical force field) or analytically derivable ML approaches trained on energies sat- isfy energy conservation by construction. However, even if conserva-"
+    },
+    {
+      "id": "p0_para_blocks_b9",
+      "bbox": [
+        298,
+        288,
+        558,
+        397
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "tion of energy is satisfied implicitly within an approximation, this does not imply that the model will be able to accurately follow the trajectory of the true ab initio potential, which was used to fit the force field. In particular, small energy/force inconsistencies between the force field model and ab initio calculations can lead to unforeseen artifacts in the PES topology, such as spurious critical points that can give rise to incorrect molecular dynamics (MD) trajectories. Another funda- mental problem is that classical and ML force fields focusing on energy as the main observable have to assume atomic energy additivity—an approximation that is hard to justify from quantum mechanics."
+    },
+    {
+      "id": "p0_para_blocks_b10",
+      "bbox": [
+        298,
+        397,
+        558,
+        474
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Here, we present a robust solution to these challenges by construct- ing an explicitly conservative ML force field, which uses exclusively atomic gradient information in lieu of atomic (or total) energies. In this manner, with any number of data samples, the proposed model fulfills energy conservation by construction. Obviously, the developed ML force field can be coupled to a heat bath, making the full system (mol- ecule and bath) non–energy-conserving."
+    },
+    {
+      "id": "p0_para_blocks_b11",
+      "bbox": [
+        298,
+        474,
+        558,
+        704
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We remark that atomic forces are true quantum-mechanical observa- bles within the BO approximation by virtue of the Hellmann-Feynman theorem. The energy of a molecular system is recovered by analytic integration of the force-field kernel (see Fig. 1C). We demonstrate that our gradient-domain machine learning (GDML) approach is able to accurately reproduce global PESs of intermediate-sized molecules within 0. { \\dot { 3 } } \\mathrm { k c a l m o l } ^ { - 1 } for energies and 1 \\mathrm { k c a l m o l } ^ { - 1 } \\mathring { \\mathrm { A } } ^ { - 1 } for atomic forces relative to the reference data. This accuracy is achieved when using less than 1000 training geometries to construct the GDML model and using energy conservation to avoid overfitting and artifacts. Hence, the GDML approach paves the way for efficient and precise MD simula- tions with PESs that are obtained with arbitrary high-level quantum- chemical approaches. We demonstrate the accuracy of GDML by computing AIMD-quality thermodynamic observables using path- integral MD (PIMD) for eight organic molecules with up to 21 atoms and four chemical elements. Although we use density functional theory (DFT) calculations as reference in this development work, it is pos- sible to use any higher-level quantum-chemical reference data. With state-of-the-art quantum chemistry codes running on current high- performance computers, it is possible to generate accurate reference data for molecules with a few dozen atoms. Here, we focus on intramolecular"
+    },
+    {
+      "id": "p0_discarded_blocks_b0",
+      "bbox": [
+        33,
+        29,
+        283,
+        41
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "S C I E N C E A D V A N C E S | R E S E A R C H A R T I C L E"
+    },
+    {
+      "id": "p0_discarded_blocks_b12",
+      "bbox": [
+        569,
+        256,
+        581,
+        498
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Downloaded from http://advances.sciencemag.org/ on June 6, 2021"
+    },
+    {
+      "id": "p0_discarded_blocks_b13",
+      "bbox": [
+        32,
+        634,
+        290,
+        704
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "page_footnote",
+      "text": "1 Machine Learning Group, Technische Universität Berlin, 10587 Berlin, Germany. 2 Physics and Materials Science Research Unit, University of Luxembourg, L-1511 Luxembourg, Luxembourg. 3 Fritz-Haber-Institut der Max-Planck-Gesellschaft, 14195 Berlin, Germany. 4 Department of Brain and Cognitive Engineering, Korea University, Anam-dong, Seongbuk-gu, Seoul 136-713, Korea. 5 Max Planck Institute for Informatics, Stuhlsatzenhausweg, 66123 Saarbrücken, Germany. *Corresponding author. Email: alexandre.tkatchenko@uni.lu (A.T.); klaus-robert. mueller@tu-berlin.de (K.-R.M.)"
+    },
+    {
+      "id": "p0_discarded_blocks_b14",
+      "bbox": [
+        33,
+        716,
+        216,
+        726
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Chmiela et al., Sci. Adv. 2017; 3: e1603015 5 May 2017"
+    },
+    {
+      "id": "p0_discarded_blocks_b15",
+      "bbox": [
+        536,
+        717,
+        558,
+        725
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "1 of 6"
+    },
+    {
+      "id": "p1_para_blocks_b7",
+      "bbox": [
+        399,
+        97,
+        538,
+        106
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Descriptor encodes molecular structure."
+    },
+    {
+      "id": "p1_para_blocks_b8",
+      "bbox": [
+        399,
+        108,
+        512,
+        135
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "D _ {i j} = \\left\\{ \\begin{array}{l l} \\| \\vec {r} _ {i} - \\vec {r} _ {j} \\| ^ {- 1} & \\text {f o r} i > j \\\\ 0 & \\text {f o r} i \\leq j \\end{array} \\right."
+    },
+    {
+      "id": "p1_para_blocks_b9",
+      "bbox": [
+        399,
+        143,
+        535,
+        163
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Kernel function measures the similarity between pairs of inputs."
+    },
+    {
+      "id": "p1_para_blocks_b10",
+      "bbox": [
+        400,
+        166,
+        466,
+        176
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\kappa: \\langle \\phi (\\mathbf {D}), \\phi (\\mathbf {D} ^ {\\prime}) \\rangle_ {\\mathcal {H}}"
+    },
+    {
+      "id": "p1_para_blocks_b11",
+      "bbox": [
+        399,
+        206,
+        434,
+        214
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Problem:"
+    },
+    {
+      "id": "p1_para_blocks_b12",
+      "bbox": [
+        399,
+        215,
+        539,
+        234
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Problem: Energy-based model lacks detail in under- sampled regions."
+    },
+    {
+      "id": "p1_para_blocks_b22",
+      "bbox": [
+        400,
+        293,
+        434,
+        301
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Solution:"
+    },
+    {
+      "id": "p1_para_blocks_b23",
+      "bbox": [
+        399,
+        303,
+        540,
+        322
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Solution: Training in the force domain accurately re- produces PES topology."
+    },
+    {
+      "id": "p1_para_blocks_b24",
+      "bbox": [
+        399,
+        325,
+        519,
+        353
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\hat {f} _ {F} (\\vec {x}) = \\sum_ {i = 1} ^ {M} \\sum_ {j = 1} ^ {3 N} \\left(\\vec {\\alpha} _ {i}\\right) _ {j} \\frac {\\partial}{\\partial x _ {j}} \\nabla \\kappa (\\vec {x}, \\vec {x} _ {i})"
+    },
+    {
+      "id": "p1_para_blocks_b25",
+      "bbox": [
+        400,
+        357,
+        507,
+        384
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\hat {f} _ {E} (\\vec {x}) = \\sum_ {i = 1} ^ {M} \\sum_ {j = 1} ^ {3 N} (\\vec {\\alpha} _ {i}) _ {j} \\frac {\\partial}{\\partial x _ {j}} \\kappa (\\vec {x}, \\vec {x} _ {i})"
+    },
+    {
+      "id": "p1_para_blocks_b29",
+      "bbox": [
+        32,
+        660,
+        291,
+        705
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "forces in small- and medium-sized molecules. However, in the future, the GDML model should be combined with an accurate model for in- termolecular forces to enable predictive simulations of condensed mo- lecular systems. Widely used classical mechanistic force fields are based on"
+    },
+    {
+      "id": "p1_para_blocks_b30",
+      "bbox": [
+        298,
+        660,
+        558,
+        704
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "simple harmonic terms for intramolecular degrees of freedom. Our GDML model correctly treats anharmonicities by using no assumptions whatsoever on the analytic form on the interatomic potential energy functions within molecules."
+    },
+    {
+      "id": "p1_discarded_blocks_b0",
+      "bbox": [
+        34,
+        29,
+        283,
+        40
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "S C I E N C E A D V A N C E S | R E S E A R C H A R T I C L E"
+    },
+    {
+      "id": "p1_discarded_blocks_b31",
+      "bbox": [
+        569,
+        256,
+        581,
+        498
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Downloaded from http://advances.sciencemag.org/ on June 6, 2021"
+    },
+    {
+      "id": "p1_discarded_blocks_b32",
+      "bbox": [
+        33,
+        716,
+        216,
+        726
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Chmiela et al., Sci. Adv. 2017; 3: e1603015 5 May 2017"
+    },
+    {
+      "id": "p1_discarded_blocks_b33",
+      "bbox": [
+        535,
+        717,
+        558,
+        725
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "2 of 6"
+    },
+    {
+      "id": "p2_para_blocks_b3",
+      "bbox": [
+        33,
+        518,
+        77,
+        527
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "METHODS"
+    },
+    {
+      "id": "p2_para_blocks_b4",
+      "bbox": [
+        32,
+        529,
+        291,
+        584
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The GDML approach explicitly constructs an energy-conserving force field, avoiding the application of the noise-amplifying deriv- ative operator to a parameterized potential energy model (see the Supplementary Materials for details). This can be achieved by directly learning the functional relationship"
+    },
+    {
+      "id": "p2_para_blocks_b5",
+      "bbox": [
+        112,
+        598,
+        290,
+        615
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\hat {f} _ {\\mathrm {F}}: (\\overrightarrow {r _ {1}}, \\overrightarrow {r _ {2}}, \\dots, \\overrightarrow {r _ {N}}) _ {i} \\stackrel {\\mathrm {M L}} {\\rightarrow} \\mathbf {F} _ {i} \\tag {1}"
+    },
+    {
+      "id": "p2_para_blocks_b6",
+      "bbox": [
+        32,
+        627,
+        291,
+        683
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "between atomic coordinates and interatomic forces, instead of com- puting the gradient of the PES (see Fig. 1, C and B). This requires constraining the solution space of all arbitrary vector fields to the subset of energy-conserving gradient fields. The PES can be obtained through direct integration of \\hat { \\boldsymbol f } _ { \\mathrm { { F } } } up to an additive constant."
+    },
+    {
+      "id": "p2_para_blocks_b7",
+      "bbox": [
+        33,
+        683,
+        291,
+        705
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To construct \\hat { \\boldsymbol f } _ { \\mathrm { F } } { \\mathrm { \\scriptsize ~ \\cdot ~ } } we used a generalization of the commonly used kernel ridge regression technique for structured vector fields (see"
+    },
+    {
+      "id": "p2_para_blocks_b8",
+      "bbox": [
+        298,
+        57,
+        558,
+        102
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "the Supplementary Materials for details) (19–21). GDML solves the normal equation of the ridge estimator in the gradient domain using the Hessian matrix of a kernel as the covariance structure. It maps to all partial forces of a molecule simultaneously (see Fig. 1A)"
+    },
+    {
+      "id": "p2_para_blocks_b9",
+      "bbox": [
+        365,
+        117,
+        557,
+        130
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\left(\\mathbf {K} _ {\\mathrm {H e s s} (\\kappa)} + \\lambda \\mathbb {I}\\right) \\vec {\\alpha} = \\nabla V _ {B O} = - \\mathbf {F} \\tag {2}"
+    },
+    {
+      "id": "p2_para_blocks_b10",
+      "bbox": [
+        298,
+        145,
+        558,
+        167
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We resorted to the extensive body of research on suitable kernels and descriptors for the energy prediction task (10, 13, 17)."
+    },
+    {
+      "id": "p2_para_blocks_b11",
+      "bbox": [
+        298,
+        167,
+        558,
+        189
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "For our application, we considered a subclass from the parametric Matérn family (22–24) of (isotropic) kernel functions"
+    },
+    {
+      "id": "p2_para_blocks_b12",
+      "bbox": [
+        355,
+        200,
+        502,
+        226
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\kappa: C _ {v = n + \\frac {1}{2}} (d) = \\exp \\left(- \\frac {\\sqrt {2 v} d}{\\sigma}\\right) P _ {n} (d),"
+    },
+    {
+      "id": "p2_para_blocks_b13",
+      "bbox": [
+        351,
+        239,
+        557,
+        269
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "P _ {n} (d) = \\sum_ {k = 0} ^ {n} \\frac {(n + k)!}{(2 n)!} \\binom {n} {k} \\left(\\frac {2 \\sqrt {2 \\nu} d}{\\sigma}\\right) ^ {n - k} \\tag {3}"
+    },
+    {
+      "id": "p2_para_blocks_b14",
+      "bbox": [
+        298,
+        275,
+        558,
+        341
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "where d = \\| { \\vec { x } } - { \\vec { x } } ^ { \\prime } \\| is the Euclidean distance between two mol- ecule descriptors. It can be regarded as a generalization of the universal Gaussian kernel with an additional smoothness par- ameter n. Our parameterization n = 2 resembles the Laplacian kernel, as suggested by Hansen et al. (13), while being sufficient- ly differentiable."
+    },
+    {
+      "id": "p2_para_blocks_b15",
+      "bbox": [
+        298,
+        342,
+        558,
+        375
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To disambiguate Cartesian geometries that are physically equivalent, we use an input descriptor derived from the Coulomb matrix (see the Supplementary Materials for details) (10)."
+    },
+    {
+      "id": "p2_para_blocks_b16",
+      "bbox": [
+        298,
+        375,
+        558,
+        408
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The trained force field estimator collects the contributions of the partial derivatives 3N of all training points M to compile the prediction. It takes the form"
+    },
+    {
+      "id": "p2_para_blocks_b17",
+      "bbox": [
+        355,
+        422,
+        557,
+        450
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\hat {f} _ {\\mathrm {F}} (\\vec {x}) = \\sum_ {i = 1} ^ {M} \\sum_ {j = 1} ^ {3 N} \\left(\\vec {\\alpha} _ {i}\\right) _ {j} \\frac {\\partial}{\\partial x _ {j}} \\nabla \\kappa (\\vec {x}, \\vec {x} _ {i}) \\tag {4}"
+    },
+    {
+      "id": "p2_para_blocks_b18",
+      "bbox": [
+        298,
+        464,
+        558,
+        509
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "and a corresponding energy predictor is obtained by integrating \\hat { f } _ { \\mathrm { F } } ( \\vec { x } ) with respect to the Cartesian geometry. Because the trained model is a (fixed) linear combination of kernel functions, integration only affects the kernel function itself. The expression"
+    },
+    {
+      "id": "p2_para_blocks_b19",
+      "bbox": [
+        358,
+        521,
+        557,
+        549
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\hat {f} _ {\\mathrm {E}} (\\vec {x}) = \\sum_ {i = 1} ^ {M} \\sum_ {j = 1} ^ {3 N} \\left(\\vec {\\alpha} _ {i}\\right) _ {j} \\frac {\\partial}{\\partial x _ {j}} \\kappa (\\vec {x}, \\vec {x} _ {i}) \\tag {5}"
+    },
+    {
+      "id": "p2_para_blocks_b20",
+      "bbox": [
+        298,
+        561,
+        558,
+        584
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "for the energy predictor is therefore neither problem-specific nor does it require retraining."
+    },
+    {
+      "id": "p2_para_blocks_b21",
+      "bbox": [
+        298,
+        584,
+        558,
+        705
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We remark that our PES model is global in the sense that each molecular descriptor is considered as a whole entity, bypassing the need for arbitrary partitioning of energy into atomic contributions. This allows the GDML framework to capture chemical and long- range interactions. Obviously, long-range electrostatic and van der Waals interactions that fall within the error of the GDML model will have to be incorporated with explicit physical models. Other approaches that use ML to fit PESs such as Gaussian approximation potentials (3, 8) have been proposed. However, these approaches con- sider an explicit localization of the contribution of individual atoms to the total energy. The total energy is expressed as a linear combination"
+    },
+    {
+      "id": "p2_discarded_blocks_b0",
+      "bbox": [
+        34,
+        29,
+        283,
+        40
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "S C I E N C E A D V A N C E S | R E S E A R C H A R T I C L E"
+    },
+    {
+      "id": "p2_discarded_blocks_b22",
+      "bbox": [
+        570,
+        256,
+        581,
+        497
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Downloaded from http://advances.sciencemag.org/ on June 6, 2021"
+    },
+    {
+      "id": "p2_discarded_blocks_b23",
+      "bbox": [
+        33,
+        716,
+        217,
+        726
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Chmiela et al., Sci. Adv. 2017; 3: e1603015 5 May 2017"
+    },
+    {
+      "id": "p2_discarded_blocks_b24",
+      "bbox": [
+        535,
+        717,
+        558,
+        725
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "3 of 6"
+    },
+    {
+      "id": "p3_para_blocks_b3",
+      "bbox": [
+        32,
+        266,
+        291,
+        343
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "of local environments characterized by a descriptor that acts as a nonunique partitioning function to the total energy. Training on force samples similarly requires the evaluation of kernel derivatives, but w. r.t. those local environments. Although any partitioning of the total energy is arbitrary, our molecular total energy is physically meaningful in that it is related to the atomic force, thus being a measure for the deflection of every atom from its ground state."
+    },
+    {
+      "id": "p3_para_blocks_b4",
+      "bbox": [
+        32,
+        343,
+        291,
+        398
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We first demonstrate the impact of the energy conservation constraint on a toy model that can be easily visualized. A noncon- servative force model \\hat { f } _ { \\mathrm { ~ F ~ } } ^ { - } was trained alongside our GDML mode \\hat { \\ b { f } } _ { \\mathrm { F } } on a synthetic potential defined by a two-dimensional harmonic oscillator using the same samples, descriptor, and kernel."
+    },
+    {
+      "id": "p3_para_blocks_b5",
+      "bbox": [
+        32,
+        397,
+        291,
+        420
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We were interested in a qualitative assessment of the prediction error that is introduced as a direct result of violating the law of energy conservation."
+    },
+    {
+      "id": "p3_para_blocks_b6",
+      "bbox": [
+        45,
+        420,
+        255,
+        430
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "For this, we uniquely decomposed our naïve estimate"
+    },
+    {
+      "id": "p3_para_blocks_b7",
+      "bbox": [
+        119,
+        446,
+        290,
+        461
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "\\hat {f} _ {\\mathrm {F}} ^ {-} = - \\nabla E + \\nabla \\times A \\tag {6}"
+    },
+    {
+      "id": "p3_para_blocks_b8",
+      "bbox": [
+        32,
+        474,
+        292,
+        530
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "into a sum of a curl-free (conservative) and a divergence-free (so- lenoidal) vector field, according to the Helmholtz theorem (see Fig. 2) (25). This was achieved by subsampling \\hat { f } _ { \\mathrm { ~ F ~ } } ^ { - } on a regular grid and numerically projecting it onto the closest conservative vector field by solving Poisson’s equation (26)"
+    },
+    {
+      "id": "p3_para_blocks_b9",
+      "bbox": [
+        134,
+        542,
+        290,
+        560
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "- \\nabla^ {2} E \\stackrel {!} {=} \\nabla \\hat {f} _ {\\mathrm {F}} ^ {-} \\tag {7}"
+    },
+    {
+      "id": "p3_para_blocks_b10",
+      "bbox": [
+        32,
+        572,
+        291,
+        628
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "with Neumann boundary conditions. The remaining solenoidal field represents the systematic error made by the naïve estimator. Other than in this example, our GDML approach directly estimates the conservative vector field and does not require a costly numer- ical projection on a dense grid of regularly spaced samples."
+    },
+    {
+      "id": "p3_para_blocks_b11",
+      "bbox": [
+        33,
+        650,
+        71,
+        659
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "RESULTS"
+    },
+    {
+      "id": "p3_para_blocks_b12",
+      "bbox": [
+        32,
+        660,
+        291,
+        705
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We now proceed to evaluate the performance of the GDML ap- proach by learning and then predicting AIMD trajectories for mol- ecules, including benzene, uracil, naphthalene, aspirin, salicylic acid, malonaldehyde, ethanol, and toluene (see table S1 for details"
+    },
+    {
+      "id": "p3_para_blocks_b13",
+      "bbox": [
+        298,
+        57,
+        558,
+        167
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "of these molecular data sets). These data sets range in size from 1 5 0 ~ \\mathrm { k } to nearly 1 M conformational geometries with a resolution of 0.5 fs, although only a drastically reduced subset is necessary to train our energy and GDML predictors. The molecules have differ- ent sizes, and the molecular PESs exhibit different levels of com- plexity. The energy range across all data points within a set spans from 20 to 4 8 \\mathrm { \\ k c a l \\ m o l ^ { - 1 } }. Force components range from 266 to 5 7 0 \\ \\mathrm { k c a l \\ m o l ^ { - 1 } \\mathring { A } ^ { - 1 } }. The total energy and force labels for each data set were computed using the PBE ^ + vdW-TS electronic structure method (27, 28)."
+    },
+    {
+      "id": "p3_para_blocks_b14",
+      "bbox": [
+        298,
+        167,
+        558,
+        343
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The GDML prediction results are contrasted with the output of a model that has been trained on energies. Both models use the same kernel and descriptor, but the hyperparameter search was performed individually to ensure optimal model selection. The GDML model for each data set was trained on { \\sim } 1 0 0 0 geometries, sampled uniformly according to the MD@DFT trajectory energy distribution. For the energy model, we multiplied this amount by the number of atoms in one molecule times its three spatial degrees of freedom. This configuration yields equal kernel sizes for both models and therefore equal levels of complexity in terms of the optimization problem. We compare the models on the basis of the required number of samples (Fig. 3A) to achieve a force prediction accuracy of 1 \\mathrm { k c a l m o l } ^ { - 1 } \\hat { \\mathring { \\mathrm { A } } } ^ { - 1 }. Furthermore, the prediction accuracy of the force and energy estimates for fully converged models (w.r.t. number of samples) (Fig. 3, B and C) are judged on the basis of the mean absolute error (MAE) and root mean square error performance measures."
+    },
+    {
+      "id": "p3_para_blocks_b15",
+      "bbox": [
+        298,
+        343,
+        558,
+        539
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "It can be seen in Fig. 3A that the GDML model achieves a force accuracy of 1 \\mathrm { k c a l m o l } ^ { - 1 } \\mathring { \\mathrm { A } } ^ { - 1 } using only { \\sim } 1 0 0 0 samples from differ- ent data sets. Conversely, a pure energy-based model would require up to two orders of magnitude more samples to achieve a similar accuracy. The superior performance of the GDML model cannot be simply attributed to the greater information content of force samples. We compare our results to those of a naïve force model along the lines of the toy example shown in Fig. 2 (see tables S1 and S3 for details on the prediction accuracy of both models). The naïve force model is nonconservative but identical to the GDML model in all other aspects. Note that its performance deteriorates sig- nificantly on all data sets compared to the full GDML model (see the Supplementary Materials for details). We note here that we used DFT calculations, but any other high-level quantum chemistry approach could have been used to calculate forces for 1000 conformational geometries. This allows AIMD simulations to be carried out at the speed of ML models with the accuracy of correlated quantum chem- istry calculations."
+    },
+    {
+      "id": "p3_para_blocks_b16",
+      "bbox": [
+        298,
+        539,
+        558,
+        671
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "It is noticeable that the GDML model at convergence (w.r.t. number of samples) yields higher accuracy for forces than an equivalent energy- based model (see Fig. 3B). Here, we should remark that the energy- based model trained on a very large data set can reduce the energy error to below 0. 1 \\ \\mathrm { k c a l \\ m o l ^ { - 1 } }, whereas the GDML energy error remains at 0. 2 \\mathrm { k c a l m o l } ^ { - 1 } for { \\sim } 1 0 0 0 training samples (see Fig. 3C). However, these errors are already significantly below thermal fluctuations ( k _ { B } T ) a t room temperature ( { \\sim } 0. 6 \\mathrm { k c a l m o l } ^ { - 1 } \\cdot ), indicating that the GDML model provides an excellent description of both energies and forces, fully pre- serves their consistency, and reduces the complexity of the ML model. These are all desirable features of models that combine rigorous physical laws with the power of data-driven machines."
+    },
+    {
+      "id": "p3_para_blocks_b17",
+      "bbox": [
+        298,
+        671,
+        558,
+        705
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The ultimate test of any force field model is to establish its aptitude to predict statistical averages and fluctuations using MD simulations. The quantitative performance of the GDML model is demonstrated in"
+    },
+    {
+      "id": "p3_discarded_blocks_b0",
+      "bbox": [
+        33,
+        29,
+        283,
+        41
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "S C I E N C E A D V A N C E S | R E S E A R C H A R T I C L E"
+    },
+    {
+      "id": "p3_discarded_blocks_b18",
+      "bbox": [
+        569,
+        256,
+        581,
+        498
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Downloaded from http://advances.sciencemag.org/ on June 6, 2021"
+    },
+    {
+      "id": "p3_discarded_blocks_b19",
+      "bbox": [
+        33,
+        716,
+        216,
+        726
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Chmiela et al., Sci. Adv. 2017; 3: e1603015 5 May 2017"
+    },
+    {
+      "id": "p3_discarded_blocks_b20",
+      "bbox": [
+        535,
+        717,
+        558,
+        725
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "4 of 6"
+    },
+    {
+      "id": "p4_para_blocks_b1",
+      "bbox": [
+        32,
+        57,
+        292,
+        298
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Fig. 4 for classical and quantum MD simulations of aspirin at T { = } 3 0 0 \\mathrm { K }. Figure 4A shows a comparison of interatomic distance distributions, h ( r ), from MD@DFT and MD@GDML. Overall, we observe a quanti- tative agreement in h ( r ) between DFT and GDML simulations. The small differences in the distance range between 4.3 and 4.7 Å result from slightly higher energy barriers of the GDML model in the pathway from A to B corresponding to the collective motions of the carboxylic acid and ester groups in aspirin. These differences vanish once the quantum nature of the nuclei is introduced in the PIMD sim- ulations (29). In addition, long–time scale simulations are required to completely understand the dynamics of molecular systems. Figure 4B shows the probability distribution of the fluctuations of dihedral angles of carboxylic acid and ester groups in aspirin. This plot shows the ex- istence of two main metastable configurations A and B and a short- lived configuration C, illustrating the nontrivial dynamics captured by the GDML model. Finally, we remark that a similarly good performance as for aspirin is also observed for the other seven mole- cules shown in Fig. 3. The efficiency of the GDML model (which is three orders of magnitude faster than DFT) should enable long–time scale PIMD simulations to obtain converged thermodynamic proper- ties of intermediate-sized molecules with the accuracy and transferabil- ity of high-level ab initio methods."
+    },
+    {
+      "id": "p4_para_blocks_b2",
+      "bbox": [
+        32,
+        299,
+        291,
+        386
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In summary, the developed GDML model allows the construction of complex multidimensional PES by combining rigorous physical laws with data-driven ML techniques. In addition to the presented success- ful applications to the model systems and intermediate-sized mole- cules, our work can be further developed in several directions, including scaling with system size and complexity, incorporating additional physical priors, describing reaction pathways, and enabling seamless coupling be- tween GDML and ab initio calculations."
+    },
+    {
+      "id": "p4_para_blocks_b3",
+      "bbox": [
+        33,
+        408,
+        162,
+        418
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "SUPPLEMENTARY MATERIALS"
+    },
+    {
+      "id": "p4_para_blocks_b15",
+      "bbox": [
+        34,
+        576,
+        143,
+        586
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "REFERENCES AND NOTES"
+    },
+    {
+      "id": "p4_para_blocks_b54",
+      "bbox": [
+        300,
+        678,
+        356,
+        685
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Acknowledgments"
+    },
+    {
+      "id": "p4_para_blocks_b55",
+      "bbox": [
+        300,
+        686,
+        558,
+        703
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Funding: S.C., A.T., and K.-R.M. thank the Deutsche Forschungsgemeinschaft (project MU 987/ 20-1) for funding this work. A.T. is funded by the European Research Council with ERC-CoG"
+    },
+    {
+      "id": "p4_discarded_blocks_b0",
+      "bbox": [
+        34,
+        29,
+        282,
+        40
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "S C I E N C E A D V A N C E S | R E S E A R C H A R T I C L E"
+    },
+    {
+      "id": "p4_discarded_blocks_b56",
+      "bbox": [
+        570,
+        256,
+        581,
+        497
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Downloaded from http://advances.sciencemag.org/ on June 6, 2021"
+    },
+    {
+      "id": "p4_discarded_blocks_b57",
+      "bbox": [
+        33,
+        716,
+        217,
+        726
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Chmiela et al., Sci. Adv. 2017; 3: e1603015 5 May 2017"
+    },
+    {
+      "id": "p4_discarded_blocks_b58",
+      "bbox": [
+        535,
+        717,
+        558,
+        725
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "5 of 6"
+    },
+    {
+      "id": "p5_para_blocks_b1",
+      "bbox": [
+        32,
+        58,
+        291,
+        156
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "grant BeStMo. K.-R.M. gratefully acknowledges the BK21 program funded by the Korean National Research Foundation grant (no. 2012-005741). Additional support was provided by the Federal Ministry of Education and Research (BMBF) for the Berlin Big Data Center BBDC (01IS14013A). Part of this research was performed while the authors were visiting the Institute for Pure and Applied Mathematics, which is supported by the NSF. Author contributions: S.C. conceived, constructed, and analyzed the GDML models. S.C., A.T., and K.-R.M. developed the theory and designed the analyses. H.E.S. and I.P. performed the DFT calculations and MD simulations. H.E.S. helped with the analyses. K.T.S. and A.T. helped with the figures. A.T., S.C., and K.-R.M. wrote the paper with contributions from other authors. All authors discussed the results and commented on the manuscript. Competing interests: The authors declare that they have no competing interests. Data and materials availability: All data"
+    },
+    {
+      "id": "p5_para_blocks_b2",
+      "bbox": [
+        299,
+        58,
+        558,
+        76
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "sets used in this work are available at http://quantum-machine.org/datasets/. Additional data related to this paper may be requested from the authors."
+    },
+    {
+      "id": "p5_para_blocks_b3",
+      "bbox": [
+        300,
+        85,
+        383,
+        92
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Submitted 1 December 2016"
+    },
+    {
+      "id": "p5_para_blocks_b4",
+      "bbox": [
+        300,
+        94,
+        368,
+        102
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Accepted 7 March 2017"
+    },
+    {
+      "id": "p5_para_blocks_b5",
+      "bbox": [
+        301,
+        103,
+        364,
+        111
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Published 5 May 2017"
+    },
+    {
+      "id": "p5_para_blocks_b6",
+      "bbox": [
+        301,
+        112,
+        367,
+        119
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "10.1126/sciadv.1603015"
+    },
+    {
+      "id": "p5_para_blocks_b7",
+      "bbox": [
+        299,
+        129,
+        558,
+        156
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Citation: S. Chmiela, A. Tkatchenko, H. E. Sauceda, I. Poltavsky, K. T. Schütt, K.-R. Müller, Machine learning of accurate energy-conserving molecular force fields. Sci. Adv. 3, e1603015 (2017)."
+    },
+    {
+      "id": "p5_discarded_blocks_b0",
+      "bbox": [
+        34,
+        29,
+        283,
+        41
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "S C I E N C E A D V A N C E S | R E S E A R C H A R T I C L E"
+    },
+    {
+      "id": "p5_discarded_blocks_b8",
+      "bbox": [
+        570,
+        256,
+        581,
+        497
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Downloaded from http://advances.sciencemag.org/ on June 6, 2021"
+    },
+    {
+      "id": "p5_discarded_blocks_b9",
+      "bbox": [
+        33,
+        717,
+        216,
+        726
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Chmiela et al., Sci. Adv. 2017; 3: e1603015 5 May 2017"
+    },
+    {
+      "id": "p5_discarded_blocks_b10",
+      "bbox": [
+        535,
+        717,
+        558,
+        725
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "6 of 6"
+    },
+    {
+      "id": "p6_para_blocks_b0",
+      "bbox": [
+        68,
+        69,
+        249,
+        96
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "ScienceAdvances"
+    },
+    {
+      "id": "p6_para_blocks_b1",
+      "bbox": [
+        69,
+        123,
+        409,
+        136
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Machine learning of accurate energy-conserving molecular force fields"
+    },
+    {
+      "id": "p6_para_blocks_b2",
+      "bbox": [
+        69,
+        138,
+        487,
+        148
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Stefan Chmiela, Alexandre Tkatchenko, Huziel E. Sauceda, Igor Poltavsky, Kristof T. Schütt and Klaus-Robert Müller"
+    },
+    {
+      "id": "p6_para_blocks_b3",
+      "bbox": [
+        69,
+        176,
+        160,
+        185
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Sci Adv 3 (5), e1603015."
+    },
+    {
+      "id": "p6_para_blocks_b4",
+      "bbox": [
+        69,
+        185,
+        177,
+        194
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "DOI: 10.1126/sciadv.1603015"
+    },
+    {
+      "id": "p6_para_blocks_b5",
+      "bbox": [
+        75,
+        256,
+        128,
+        264
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "ARTICLE TOOLS"
+    },
+    {
+      "id": "p6_para_blocks_b6",
+      "bbox": [
+        185,
+        256,
+        381,
+        267
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "http://advances.sciencemag.org/content/3/5/e1603015"
+    },
+    {
+      "id": "p6_para_blocks_b7",
+      "bbox": [
+        76,
+        292,
+        133,
+        306
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "SUPPLEMENTARY MATERIALS"
+    },
+    {
+      "id": "p6_para_blocks_b8",
+      "bbox": [
+        185,
+        292,
+        462,
+        303
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "http://advances.sciencemag.org/content/suppl/2017/05/01/3.5.e1603015.DC1"
+    },
+    {
+      "id": "p6_para_blocks_b9",
+      "bbox": [
+        77,
+        334,
+        120,
+        342
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "REFERENCES"
+    },
+    {
+      "id": "p6_para_blocks_b10",
+      "bbox": [
+        185,
+        334,
+        409,
+        353
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "This article cites 30 articles, 0 of which you can access for free http://advances.sciencemag.org/content/3/5/e1603015#BIBL"
+    },
+    {
+      "id": "p6_para_blocks_b11",
+      "bbox": [
+        77,
+        370,
+        121,
+        378
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PERMISSIONS"
+    },
+    {
+      "id": "p6_para_blocks_b12",
+      "bbox": [
+        185,
+        371,
+        391,
+        381
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "http://www.sciencemag.org/help/reprints-and-permissions"
+    },
+    {
+      "id": "p6_para_blocks_b13",
+      "bbox": [
+        69,
+        627,
+        254,
+        638
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Use of this article is subject to the Terms of Service"
+    },
+    {
+      "id": "p6_discarded_blocks_b14",
+      "bbox": [
+        68,
+        653,
+        509,
+        672
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Science Advances (ISSN 2375-2548) is published by the American Association for the Advancement of Science, 1200 New York Avenue NW, Washington, DC 20005. The title Science Advances is a registered trademark of AAAS."
+    },
+    {
+      "id": "p6_discarded_blocks_b15",
+      "bbox": [
+        69,
+        675,
+        183,
+        686
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Copyright \\circledcirc 2017, The Authors"
+    },
+    {
+      "id": "p6_discarded_blocks_b16",
+      "bbox": [
+        571,
+        256,
+        582,
+        498
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Downloaded from http://advances.sciencemag.org/ on June 6, 2021"
+    }
+  ]
+}

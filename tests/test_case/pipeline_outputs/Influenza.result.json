@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "case_id": "case_000002",
+    "file_name": "Influenza.json",
+    "input_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/Influenza.json",
+    "output_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/Influenza.result.json",
+    "created_at_utc": "2026-05-26T09:31:32.977245+00:00",
+    "version": "v1",
+    "preprocessed_content_file": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/preprocessed_content/Influenza.preprocessed_content.json",
+    "paper_metadata": {
+      "paper_title": "The RNA-dependent RNA polymerase of the influenza A virus",
+      "paper_doi": "10.2217/fvl.14.66",
+      "paper_doi_url": "https://doi.org/10.2217/fvl.14.66",
+      "paper_doi_confidence": 0.5833
+    },
+    "external_dataset_locator_cfg": {
+      "openalex_email": "aqiph@gmail.com"
+    }
+  },
+  "dataset_release_classifier": {
+    "label": "no dataset",
+    "confidence": 1.0,
+    "evidence_spans": [],
+    "data_locations": []
+  },
+  "external_dataset_locator": {
+    "status": "skipped",
+    "reason": "label='no dataset'",
+    "datasets": [],
+    "rejected_candidates": [],
+    "journal_metrics": null,
+    "errors": [],
+    "llm_calls": 0,
+    "http_calls": 0,
+    "timestamp": "2026-05-26T09:31:38.771909+00:00",
+    "module_version": "0.1.0"
+  }
+}

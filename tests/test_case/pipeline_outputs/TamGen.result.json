@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "case_id": "case_000005",
+    "file_name": "TamGen.json",
+    "input_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/TamGen.json",
+    "output_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/TamGen.result.json",
+    "created_at_utc": "2026-05-26T09:32:45.196586+00:00",
+    "version": "v1",
+    "preprocessed_content_file": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/preprocessed_content/TamGen.preprocessed_content.json",
+    "paper_metadata": {
+      "paper_title": "TamGen: drug design with target-aware molecule generation through a chemical language model",
+      "paper_doi": "10.1038/s41467-024-53632-4",
+      "paper_doi_url": "https://doi.org/10.1038/s41467-024-53632-4",
+      "paper_doi_confidence": 0.875
+    },
+    "external_dataset_locator_cfg": {
+      "openalex_email": "aqiph@gmail.com"
+    }
+  },
+  "dataset_release_classifier": {
+    "label": "externally hosted dataset",
+    "confidence": 0.9,
+    "evidence_spans": [
+      {
+        "id": "p9_para_blocks_b27",
+        "page": 9,
+        "type": "text",
+        "text": "The essential data supporting the main findings of this study are available within the article, its Supplementary Information files and Zenodo (https://doi.org/10.5281/zenodo.13751391)71."
+      }
+    ],
+    "data_locations": [
+      {
+        "type": "doi",
+        "table_id": null,
+        "external_link": "https://doi.org/10.5281/zenodo.13751391"
+      }
+    ]
+  },
+  "external_dataset_locator": {
+    "status": "completed",
+    "reason": null,
+    "datasets": [
+      {
+        "identifier": "10.5281/zenodo.13751391",
+        "url": null,
+        "accession_id": "10.5281/zenodo.13751391",
+        "repository": "zenodo",
+        "repository_tier": 1,
+        "release_type": "authored_by_this_paper",
+        "contains_data": true,
+        "estimated_scale": "large_dataset",
+        "reusable_for_modeling": true,
+        "availability_status": "unknown",
+        "http_status": null,
+        "github_inspection": null,
+        "context_quote": "[data_availability]\nThe essential data supporting the main findings of this study are available within the article, its Supplementary Information files and Zenodo (https://doi.org/10.5281/zenodo.13751391)71. The training and test data used in this research can be generated using the code avail- able at https://github.com/SigmaGenX/TamGen/tree/main/data. Pre- training data can be downloaded from PubCh",
+        "section": "data_availability",
+        "extraction_source": "both",
+        "needs_review": false,
+        "reasoning": "The DOI points to a dataset that is explicitly mentioned as supporting the findings of the study."
+      },
+      {
+        "identifier": "https://github.com/sigmagenx/tamgen/tree/main/data",
+        "url": "https://github.com/sigmagenx/tamgen/tree/main/data",
+        "accession_id": null,
+        "repository": "github",
+        "repository_tier": 3,
+        "release_type": "authored_by_this_paper",
+        "contains_data": true,
+        "estimated_scale": "large_dataset",
+        "reusable_for_modeling": true,
+        "availability_status": "alive",
+        "http_status": 200,
+        "github_inspection": {
+          "owner": "sigmagenx",
+          "repo": "tamgen",
+          "exists": true,
+          "archived": false,
+          "default_branch": "main",
+          "tree_truncated": false,
+          "data_file_count": 4,
+          "data_file_total_bytes": 46802181,
+          "largest_data_file": {
+            "path": "fairseq/molecule_utils/basic/clf_py36.pkl",
+            "size": 35417604
+          },
+          "has_substantial_data": true,
+          "appears_code_only": false,
+          "error": null
+        },
+        "context_quote": "he article, its Supplementary Information files and Zenodo (https://doi.org/10.5281/zenodo.13751391)71. The training and test data used in this research can be generated using the code avail- able at https://github.com/SigmaGenX/TamGen/tree/main/data. Pre- training data can be downloaded from PubChem (https://ftp.ncbi.nlm. nih.gov/pubchem/Compound/). Source data are provided with this paper.\n\n[code_availability]\nOur code is available at https://gi",
+        "section": "data_availability",
+        "extraction_source": "both",
+        "needs_review": false,
+        "reasoning": "The URL leads to a repository where training and test data can be generated, indicating it contains relevant data."
+      }
+    ],
+    "rejected_candidates": [
+      {
+        "identifier": "https://doi.org/10.5281/zenodo.13751391)71",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://doi.org/10.5281",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://doi.org/10.5281/zenodo.13751391",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://doi.org/10.5281/zenodo.13751391",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://doi.org/10.5281",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://doi.org/10.5281/zenodo.13751391",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://ftp.ncbi.nlm",
+        "reason": "tier_4_excluded_repository",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "https://ftp.ncbi.nlm.nih.gov/pubchem/compound",
+        "reason": "tier_4_excluded_repository",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "https://github.com/sigmagenx",
+        "reason": "release_type_not_authored",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "5281",
+        "reason": "contains_data_false",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "10.5281/zenodo.13751391",
+        "reason": "accession_without_url_http_skipped",
+        "stage": "validator"
+      }
+    ],
+    "journal_metrics": {
+      "journal_name": "Mock Journal",
+      "openalex_source_id": "S1",
+      "two_yr_mean_citedness": 6.0,
+      "paper_cited_by_count": 10,
+      "is_high_impact_tag": true,
+      "high_impact_threshold_used": 5.0,
+      "source": "openalex",
+      "lookup_method": "doi"
+    },
+    "errors": [],
+    "llm_calls": 2,
+    "http_calls": 0,
+    "timestamp": "2026-05-26T09:33:56.506451+00:00",
+    "module_version": "0.1.0"
+  }
+}

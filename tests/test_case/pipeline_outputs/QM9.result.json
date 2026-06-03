@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "case_id": "case_000004",
+    "file_name": "QM9.json",
+    "input_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/QM9.json",
+    "output_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/QM9.result.json",
+    "created_at_utc": "2026-05-26T09:32:17.336436+00:00",
+    "version": "v1",
+    "preprocessed_content_file": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/preprocessed_content/QM9.preprocessed_content.json",
+    "paper_metadata": {
+      "paper_title": "Quantum chemistry structures and properties of 134 kilo molecules",
+      "paper_doi": "10.1038/sdata.2014.22",
+      "paper_doi_url": "https://doi.org/10.1038/sdata.2014.22",
+      "paper_doi_confidence": 0.875
+    },
+    "external_dataset_locator_cfg": {
+      "openalex_email": "aqiph@gmail.com"
+    }
+  },
+  "dataset_release_classifier": {
+    "label": "externally hosted dataset",
+    "confidence": 0.95,
+    "evidence_spans": [
+      {
+        "id": "p2_para_blocks_b7",
+        "page": 2,
+        "type": "text",
+        "text": "Molecular structures and properties are publicly available at Figshare (Data Citation 1) in a plain text XYZ-like format described below."
+      },
+      {
+        "id": "p6_para_blocks_b6",
+        "page": 6,
+        "type": "text",
+        "text": "1. Ramakrishnan, R., Dral, P. O., Rupp, M. & von lilienfeld, O. A. Figshare. http://dx.doi.org/10.6084/m9.figshare.978904 (2014)."
+      }
+    ],
+    "data_locations": [
+      {
+        "type": "doi",
+        "table_id": null,
+        "external_link": "http://dx.doi.org/10.6084/m9.figshare.978904"
+      }
+    ]
+  },
+  "external_dataset_locator": {
+    "status": "completed",
+    "reason": null,
+    "datasets": [
+      {
+        "identifier": "10.6084/m9.figshare.978904",
+        "url": null,
+        "accession_id": "10.6084/m9.figshare.978904",
+        "repository": "figshare",
+        "repository_tier": 1,
+        "release_type": "authored_by_this_paper",
+        "contains_data": true,
+        "estimated_scale": "large_dataset",
+        "reusable_for_modeling": true,
+        "availability_status": "unknown",
+        "http_status": null,
+        "github_inspection": null,
+        "context_quote": "Molecular structures and properties are publicly available at Figshare (Data Citation 1) in a plain text XYZ-like format described below.",
+        "section": "data_availability",
+        "extraction_source": "llm",
+        "needs_review": false,
+        "reasoning": "The DOI points to molecular structures and properties that are explicitly stated to be available from this paper."
+      }
+    ],
+    "rejected_candidates": [
+      {
+        "identifier": "10.6084/m9.figshare.978904",
+        "reason": "accession_without_url_http_skipped",
+        "stage": "validator"
+      }
+    ],
+    "journal_metrics": {
+      "journal_name": "Mock Journal",
+      "openalex_source_id": "S1",
+      "two_yr_mean_citedness": 6.0,
+      "paper_cited_by_count": 10,
+      "is_high_impact_tag": true,
+      "high_impact_threshold_used": 5.0,
+      "source": "openalex",
+      "lookup_method": "doi"
+    },
+    "errors": [],
+    "llm_calls": 2,
+    "http_calls": 0,
+    "timestamp": "2026-05-26T09:32:45.195266+00:00",
+    "module_version": "0.1.0"
+  }
+}

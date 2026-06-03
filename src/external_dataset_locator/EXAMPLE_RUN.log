@@ -1,0 +1,8 @@
+2026-05-06 16:52:20,059 INFO external_dataset_locator module_entry paper_doi=10.26434/chemrxiv.11833323.v1 label=externally hosted dataset decision=process
+2026-05-06 16:52:20,060 INFO external_dataset_locator sections_found used=['abstract'] total_chars=11998 truncated=True
+2026-05-06 16:52:20,062 INFO external_dataset_locator llm_call stage=extraction prompt_chars=13285 response_chars=610 latency_sec=0.000 success=true
+2026-05-06 16:52:20,062 INFO external_dataset_locator stage=extraction regex_candidates=7 llm_candidates=3 merged_candidates=3 rejected=3
+2026-05-06 16:52:20,062 INFO external_dataset_locator llm_call stage=classification prompt_chars=2644 response_chars=678 latency_sec=0.000 success=true
+2026-05-06 16:52:20,063 INFO external_dataset_locator github_inspect repo=gnina/models files=1 bytes=150000 substantial=True truncated=False
+2026-05-06 16:52:20,063 INFO external_dataset_locator stage=classification input_candidates=3 accepted=1 rejected=2
+2026-05-06 16:52:20,063 INFO external_dataset_locator module_exit paper_doi=10.26434/chemrxiv.11833323.v1 status=completed datasets_kept=1 rejected=5 llm_calls=2 http_calls=0 elapsed_sec=0.004

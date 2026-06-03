@@ -1,0 +1,2418 @@
+{
+  "source_name": "Influenza",
+  "extract_strategy": "paragraph-level",
+  "record_count": 185,
+  "paper_metadata": {
+    "paper_title": "The RNA-dependent RNA polymerase of the influenza A virus",
+    "paper_doi": "10.2217/fvl.14.66",
+    "paper_doi_url": "https://doi.org/10.2217/fvl.14.66",
+    "paper_doi_confidence": 0.5833
+  },
+  "records": [
+    {
+      "id": "p0_para_blocks_b4",
+      "bbox": [
+        87,
+        64,
+        224,
+        76
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Published in final edited form as:"
+    },
+    {
+      "id": "p0_para_blocks_b5",
+      "bbox": [
+        93,
+        76,
+        376,
+        89
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Future Virol. 2014 September; 9(9): 863–876. doi:10.2217/fvl.14.66."
+    },
+    {
+      "id": "p0_para_blocks_b6",
+      "bbox": [
+        86,
+        127,
+        500,
+        145
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "The RNA-dependent RNA polymerase of the influenza A virus"
+    },
+    {
+      "id": "p0_para_blocks_b7",
+      "bbox": [
+        86,
+        157,
+        326,
+        171
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Thomas M Stubbs1,2 and Aartjan JW te Velthuis*,1"
+    },
+    {
+      "id": "p0_para_blocks_b8",
+      "bbox": [
+        86,
+        174,
+        500,
+        201
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "1Sir William Dunn School of Pathology, University of Oxford, South Parks Road, Oxford, OX1 3RE, UK"
+    },
+    {
+      "id": "p0_para_blocks_b9",
+      "bbox": [
+        86,
+        208,
+        444,
+        221
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "2Babraham Institute, Brabraham Research Campus, Cambridge, CB22 3AT, UK"
+    },
+    {
+      "id": "p0_para_blocks_b10",
+      "bbox": [
+        86,
+        235,
+        140,
+        248
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Abstract"
+    },
+    {
+      "id": "p0_para_blocks_b11",
+      "bbox": [
+        104,
+        255,
+        504,
+        352
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The influenza A virus causes a highly contagious respiratory disease that significantly impacts our economy and health. Its replication and transcription is catalyzed by the viral RNA polymerase. This enzyme is also crucial for the virus, because it is involved in the adaptation of zoonotic strains. It is thus of major interest for the development of antiviral therapies and is being intensively studied. In this article, we will discuss recent advances that have improved our knowledge of the structure of the RNA polymerase and how mutations in the polymerase help the virus to spread effectively among new hosts."
+    },
+    {
+      "id": "p0_para_blocks_b12",
+      "bbox": [
+        87,
+        376,
+        139,
+        389
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Keywords"
+    },
+    {
+      "id": "p0_para_blocks_b13",
+      "bbox": [
+        105,
+        393,
+        487,
+        407
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "adaptation; host restriction; influenza A; replication; RNA polymerase; structure; transcription"
+    },
+    {
+      "id": "p0_para_blocks_b14",
+      "bbox": [
+        146,
+        423,
+        520,
+        577
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The Orthomyxoviridae have been among us for at least five centuries [1]. They comprise five well-described genera (Thogotovirus, Isavirus, Influenzavirus A, Influenzavirus B and Influenzavirus C) and some unclassified species that likely form a sixth genus [2]. Although all influenza genera can infect humans and cause epidemics, the influenza A virus (IAV) subtypes have been particularly harmful for our health and economy. Vaccines are available against seasonal IAV strains, as are inhibitors against the M2 and neuraminidase (NA) proteins. However, because the dynamics of IAV are difficult to predict, current vaccines are less likely to offer protection against emerging pandemic strains. For instance, the 2009 pandemic was caused by a strain that proved to have the same hemagglutinin and NA subtypes as one of the circulating seasonal strains [3]. In addition, the appearance of strains that are resistant to current drugs is rapidly becoming a problem [4]."
+    },
+    {
+      "id": "p0_para_blocks_b15",
+      "bbox": [
+        146,
+        587,
+        518,
+        671
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Besides worldwide IAV surveillance, current research focuses on the development of vaccines that offer broad-spectrum, long-term protection and new inhibitors that target IAV replication [5,6]. One of the potential targets for the development of such antivirals is the trimeric RNA-dependent RNA polymerase (RdRp), the enzyme that drives the viral replication cycle. Over the past decade, this enzyme has been intensively studied using biochemical, biophysical and crystallographic techniques. This article will focus on recent"
+    },
+    {
+      "id": "p0_discarded_blocks_b0",
+      "bbox": [
+        15,
+        112,
+        33,
+        625
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "sides"
+    },
+    {
+      "id": "p0_discarded_blocks_b1",
+      "bbox": [
+        52,
+        19,
+        232,
+        35
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Europe PMC Funders Group"
+    },
+    {
+      "id": "p0_discarded_blocks_b2",
+      "bbox": [
+        52,
+        35,
+        154,
+        47
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Author Manuscript"
+    },
+    {
+      "id": "p0_discarded_blocks_b3",
+      "bbox": [
+        52,
+        47,
+        418,
+        60
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p0_discarded_blocks_b16",
+      "bbox": [
+        86,
+        698,
+        184,
+        708
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "\\odot 2 0 1 4 Future Medicine Ltd"
+    },
+    {
+      "id": "p0_discarded_blocks_b17",
+      "bbox": [
+        87,
+        710,
+        444,
+        721
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "*Author for correspondence: Tel.: +44 1865 275579; Fax: +44 1865 275515; aartjan.tevelthuis@path.ox.ac.uk."
+    },
+    {
+      "id": "p1_para_blocks_b3",
+      "bbox": [
+        147,
+        60,
+        489,
+        116
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "advances in our knowledge of the RdRp structure and the adaptations that have been observed in the RdRp after zoonotic transfer. Together, these two aspects are vitally important for our understanding of the viral replication cycle and the prediction and prevention of future pandemics [1,7,8]."
+    },
+    {
+      "id": "p1_para_blocks_b4",
+      "bbox": [
+        87,
+        129,
+        328,
+        144
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Transcription & replication in the nucleus"
+    },
+    {
+      "id": "p1_para_blocks_b5",
+      "bbox": [
+        147,
+        150,
+        521,
+        331
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The genetic material of IAV can be replicated in a wide range of vertebrates, including pigs, (wild) fowl, bats and humans. It is divided into eight segments called viral RNAs (vRNAs), which are all present in a single IAV virion (Figure 1) and encode at least 16 different viral proteins, using partially overlapping open reading frames (ORFs) and alternative splicing (see [9] and the references therein). The vRNAs are single stranded, except for the last 13– 14 nucleotides of the { 5 } ^ { \\prime } and 3 ^ { \\prime } termini, which are partially complementary [10]. In the virion and in infected cells, the partially complementary ends are bound by a single copy of the viral RdRp and, in the presence of nucleotide triphosphates (NTPs), it can serve as promoter for vRNA synthesis (e.g., see [11]). The rest of the vRNA is covered by a helical assembly of nucleoprotein (NP) monomers, which associate with the RNA in a sequence-independent manner at 24-nucleotide intervals and a \\mathrm { K _ { d } } of approximately 20nM [12,13]. Together, the complex of vRNA, RdRp and NP is generally referred to as the viral ribonucleoprotein (vRNP) complex."
+    },
+    {
+      "id": "p1_para_blocks_b6",
+      "bbox": [
+        147,
+        342,
+        520,
+        468
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Unlike the majority of RNA viruses, whose replication cycle is confined to the cytoplasm, the IAV vRNPs enter the nucleus of an infected cell in order to transcribe and replicate the viral genetic information (Figure 1) [14]. In order to facilitate transcription, the vRNPs associate with the DNA-dependent RNA polymerase II (Pol II) by binding to the C-terminal domain (CTD) of initiating Pol II complexes [15]. A hallmark of initiating Pol II is a serine-5-phosphorylated CTD, and the current evidence suggests that the RdRp recognizes these phosphopeptides specifically [15]. It is currently unknown whether replicating vRNPs form a distinct population from the transcribing vRNPs and whether the Pol II-associated vRNPs dissociate after transcription."
+    },
+    {
+      "id": "p1_para_blocks_b7",
+      "bbox": [
+        147,
+        479,
+        514,
+        590
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The RdRp initiates viral transcription by binding a cap-1 structure (m7GpppNm) of an emerging pre-mRNA and cleaving the pre-mRNA at 10–15 nucleotides from the cap [11,16]. Cleavage in vivo preferentially takes place downstream of nucleotides that closely match the 3 ^ { \\prime } vRNA terminus [17], which allows the RdRp to align the bases of the capped primer with the vRNA and extend it in a template-dependent fashion. Termination occurs when the RdRp reaches an oligo-U tract that is located just upstream of the 5 ^ { \\prime } terminus of the vRNA where it stutters, thereby adding a poly-A tail onto the viral mRNA [18] and leaving the 5 ^ { \\prime } terminus of the vRNA untranscribed."
+    },
+    {
+      "id": "p1_para_blocks_b8",
+      "bbox": [
+        147,
+        601,
+        517,
+        685
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In contrast to viral transcription, replication produces a full complementary copy of the vRNA, the complementary RNA (cRNA) (Figure 1). Akin to the vRNA, the ends of these cRNAs are partially complementary and able to base pair in order to form cRNA promoter elements. In line with these similarities, cRNAs are bound by newly produced viral NP and RdRp in order to form complementary ribonucleoprotein (cRNP) complexes, which synthesize new vRNAs. It has been shown that these cRNPs can be isolated from infected"
+    },
+    {
+      "id": "p1_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p1_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        523,
+        47
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 2"
+    },
+    {
+      "id": "p1_discarded_blocks_b2",
+      "bbox": [
+        15,
+        121,
+        33,
+        635
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p1_discarded_blocks_b9",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p2_para_blocks_b3",
+      "bbox": [
+        147,
+        60,
+        521,
+        130
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "cells and used to produce new vRNA molecules in vitro [19]. Although vRNPs and cRNPs appear to be the minimal replicating and transcribing units in infected cells and in vitro [20], a recent study showed that the presence of the RdRp is sufficient to replicate and transcribe model vRNAs in the absence of NP [21,22], provided they are shorter than 149 nucleotides in length [23]."
+    },
+    {
+      "id": "p2_para_blocks_b4",
+      "bbox": [
+        87,
+        143,
+        214,
+        157
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Polymerase overview"
+    },
+    {
+      "id": "p2_para_blocks_b5",
+      "bbox": [
+        147,
+        164,
+        522,
+        275
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The IAV RdRp is a member of the superfamily of template-dependent nucleic acid polymerases. These enzymes have a polymerase domain that is typically { < } 4 0 0 amino acids in length and that consists of – from N- to C-termini – the key functional motifs G, F and A– E [24]. Unlike other RNA virus RdRps, the IAV RdRp consists of three individual polypeptides called polymerase basic 2 (PB2), polymerase basic 1 (PB1) and polymerase acidic (PA). Encoded by the viral segments 1–3, respectively, these subunits make up an RdRp with a mass of approximately 2 5 0 \\mathrm { k D a }, which makes the IAV RdRp one of the largest RNA virus RNA polymerases known to date."
+    },
+    {
+      "id": "p2_para_blocks_b6",
+      "bbox": [
+        87,
+        289,
+        209,
+        301
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PB1 structure & function"
+    },
+    {
+      "id": "p2_para_blocks_b7",
+      "bbox": [
+        147,
+        307,
+        523,
+        431
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Consisting of 757 amino acids, PB1 is the second largest protein of the three RdRp subunits. Sequence and mutational analyses have indicated that the conserved RdRp motifs A–F (F is sometimes referred to as premotif A) reside in the centre of PB1 (Figure 2) [25,26]. Although initial reports indicated that PB1 is able to produce short RNAs on its own, current evidence suggests that PB1 expressed in mammalian cells needs to interact with both PA and PB2 for the efficient synthesis of pppApG, the starting product of both vRNA and cRNA synthesis [27]. Moreover, and in spite of the observation that PB1 amino acids 187– 216 contain a bipartite nuclear localization signal (NLS; RKRR and KRKQR), PB1 depends on an interaction with PA for its nuclear import [28]."
+    },
+    {
+      "id": "p2_para_blocks_b8",
+      "bbox": [
+        147,
+        443,
+        519,
+        594
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "At present, no structural information is available for the PB1 polymerase domain, but some information is available regarding its both its amino- and carboxyl-terminus. Cocrystallizations with PA revealed that the first 15 amino acids of the PB1 N-terminus form a small loop that interacts with PA through a number of hydrogen and hydrophobic bonds [29]. A cocrystallization with PB2 revealed that 86 amino acids of the PB1 C- terminus fold into a helix–loop–helix motif that interacts tightly with the PB2 N-terminus [30]. The two PB1 interaction interfaces are completely conserved among avian and mammalian IAV strains and are resistant to drift, probably because compensatory mutations are required in either PA and PB1 or PB1 and PB2 in order to maintain the interaction between the subunits. In turn, this also makes them interesting targets for drug design [31,32]."
+    },
+    {
+      "id": "p2_para_blocks_b9",
+      "bbox": [
+        87,
+        609,
+        209,
+        620
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PB2 structure & function"
+    },
+    {
+      "id": "p2_para_blocks_b10",
+      "bbox": [
+        147,
+        627,
+        520,
+        682
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The partial PB2 structures available to date suggest that the protein is made up of four domains. The most N-terminal sequences (1–35) are involved in PB1 binding, whereas mutational studies of residues 737–755 showed that the C-terminus contains a bipartite NLS (RKR and KRIR). This latter observation was confirmed with a cocrystal structure of the"
+    },
+    {
+      "id": "p2_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p2_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        523,
+        47
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 3"
+    },
+    {
+      "id": "p2_discarded_blocks_b2",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p2_discarded_blocks_b11",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p3_para_blocks_b3",
+      "bbox": [
+        147,
+        60,
+        511,
+        130
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "PB2 C-terminus with importin α5 [33]. The C-terminal part of PB2 also contains the so- called 627 domain (residues 535–684) [33], which is involved in host adaptation and virulence (see below). Interestingly, the two CTDs can be separately expressed as soluble proteins, but they pack together when fused. In this packed conformation, the 627 domain can influence the binding of the NLS to importin [34]."
+    },
+    {
+      "id": "p3_para_blocks_b4",
+      "bbox": [
+        146,
+        140,
+        523,
+        309
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The middle domain of PB2, residues 318–483, was cocrystallized with cap analog \\mathrm { m } ^ { 7 } \\mathrm { G T P } [35]. This demonstrated that PB2 is able to sandwich the \\mathrm { m } ^ { 7 } -methylated guanine base using H357, F323 and F404 residues, which is similar to, but structurally distinct from, the binding mechanism used by other known cap binding proteins [35]. Base recognition is achieved through Q406, D361 and K376, while the phosphates of the cap are coordinated by hydrogen bonds with H432, H357, K339 and N429 residues [35]. Combined with the fact that cap binding is essential for IAV transcription and thus viral protein synthesis, PB2 presents a good target for the development of antiviral drugs. Based on the x-ray structure, docking studies have been performed in order to find guanine derivatives with an increased affinity for the PB2 ligand binding site [36]. Unfortunately, none of the identified competitive inhibitors has shown antiviral activity in infected cells, probably due to the negative charge present on the compounds, which reduced their uptake by the cell [36]."
+    },
+    {
+      "id": "p3_para_blocks_b5",
+      "bbox": [
+        87,
+        320,
+        203,
+        333
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PA structure & function"
+    },
+    {
+      "id": "p3_para_blocks_b6",
+      "bbox": [
+        146,
+        338,
+        523,
+        520
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Of the three influenza subunits, only the PA subunit can be expressed at sufficiently soluble levels in order to facilitate biochemical studies. Tryptic digestion of the PA subunit produces two fragments of 25 and 5 5 \\mathrm { k D a }, which are likely connected through an approximately 20- amino acid linker [37]. The largest of these fragments contains the PA C-terminus and is involved in the binding of the PB1 N-terminus through residues 408–412, 617–623, 666– 673 and 706–710 [29]. The large fragment also contains several residues that have been linked with RdRp activity, including residues W406, E410, G502 and E524 [38]. In recent electron microscopy (EM) structures of free RdRp and isolated RNPs, the PA CTD was proposed to stick out of the globular RdRp structure [39], probably as a result of the relatively flexible nature of the linker region. Although this proposal has so far not been confirmed with antibody binding studies, it has been reported that neither the N- nor C- termini of PA can form a fully stable interaction with PB1 without the linker, which suggests that this sequence may help to stabilize the PA-PB1 interface [37]."
+    },
+    {
+      "id": "p3_para_blocks_b7",
+      "bbox": [
+        146,
+        531,
+        522,
+        685
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The smallest PA cleavage fragment contains the N-terminal endonuclease domain. Crystallization studies have shown that the structure of this domain is similar to the fold of type II restriction endonucleases [40,41] and is able to coordinate \\mathrm { M n } ^ { 2 + } or \\mathbf { M g } ^ { 2 + } through residues H41, E80, D108, E119 and K134. For the cleavage of capped pre-mRNAs or primers, the enzyme preferentially uses substrates containing guanosine residues [42] and \\mathrm { M n } ^ { 2 + } as cofactors, which matches the terminal 3 ^ { \\prime }. -UC of the vRNA. PA residue H510 is also involved in viral cap snatching, putatively by contributing to pre-mRNA binding [38]. So far, a number of compounds have been identified that can act as inhibitors of the PA endonuclease activity in vitro, including four diketo isolates and green tea chatechin [43], but none have shown sufficient antiviral activity in order to justify pursuing clinical development. Recent crystal structures of the PA active site with potential inhibitors"
+    },
+    {
+      "id": "p3_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p3_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        524,
+        47
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 4"
+    },
+    {
+      "id": "p3_discarded_blocks_b2",
+      "bbox": [
+        15,
+        121,
+        34,
+        635
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p3_discarded_blocks_b8",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p4_para_blocks_b3",
+      "bbox": [
+        147,
+        60,
+        514,
+        101
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "revealed that the endonuclease domain contains various pockets that can be occupied by inhibitors [43]. However, some of these pockets display high plasticity, which will need to be considered for the development of optimized endonuclease inhibitors."
+    },
+    {
+      "id": "p4_para_blocks_b4",
+      "bbox": [
+        87,
+        114,
+        289,
+        127
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Overall structure & assembly of the RdRp"
+    },
+    {
+      "id": "p4_para_blocks_b5",
+      "bbox": [
+        147,
+        133,
+        520,
+        257
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Various studies have demonstrated that the heterotrimeric RdRp assembles head to tail (i.e., from the amino- to carboxyl-termini) in the order PA–PB1–PB2 (e.g., [27,29,30]. Import into the nucleus of the host is crucial for this assembly and it is therefore also partially dependent on adaptation to the host [44,45]. In the current model, the PA and PB1 subunits form a dimer in the cytoplasm before being efficiently imported into the nucleus by RanBP5 [28]. By contrast, the PB2 subunit is imported separately, as assessed through correlation microscopy [46], and associates with the PA–PB1 dimer in the nucleus by binding to the PB1 C-terminus [30]. Additional interactions, such as those between PB2 and the PA N- terminus [47], probably stabilize the complex further."
+    },
+    {
+      "id": "p4_para_blocks_b6",
+      "bbox": [
+        147,
+        268,
+        522,
+        604
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "No atomic reconstruction of the IAV RdRp has so far been made and, at present, only EM models are available, with the best offering a resolution of 1 3 \\mathrm { ~ \\AA ~ } [39]. Nevertheless, these models do give us an impression of the outline of the RdRp (Figure 2B). Overall, the IAV RdRp has a globular appearance when associated with the RNP [13,22,39,48]. In solution, two small bulges and one side-arm become visible as well, probably as a result of structural rearrangements (Figure 2B) [39,49]. Using antibody mapping, Moeller et al. showed that one of these bulges was part of PB2, whereas the CTD of PA was fitted into the side-arm [39]. Together with biochemical evidence suggesting that the two domains of PA are connected via a linker region that improves PB1 binding [37], these observations suggest that the C-terminus of PA is flexible and only conditionally associated with the body of the RdRp. By contrast, however, Torreira et al. concluded based on comparisons with a previous study that had involved anti-body binding experiments that the C-terminus of PB2, rather than a portion of PA, is part of a flexible arm of the RdRp [49,50]. In support of this, He et al. [51] managed to dock the crystal structure of the PA C-terminus into the EM model of Torreira et al. and observed that such a domain organization would be similar to the reovirus λ3 RdRp. Hence, in this model, PA would be tightly associated with PB1, whereas PB2 would be (partially) flexible. It is unclear at present whether the above two views, which we have tried to capture schematically in Figure 2C, are mutually exclusive or whether the RdRp harbors two flexible domains. At present, we assume that at least one flexible element resides in the IAV RdRp and speculate that it may be part of the RdRp’s initiation platform. Similar to other de novo-initiating RNA virus RdRps, such as the reovirus RdRp, the IAV RdRp may contain residues that support the formation of the first dinucleotide bond during replication and it may need to undergo a conformational change in order to allow the RdRp to transit from initiation to elongation."
+    },
+    {
+      "id": "p4_para_blocks_b7",
+      "bbox": [
+        87,
+        617,
+        228,
+        628
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Binding of the viral promoter"
+    },
+    {
+      "id": "p4_para_blocks_b8",
+      "bbox": [
+        147,
+        635,
+        512,
+        689
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The binding of the partially complementary termini of the vRNAs or cRNAs is crucial for the stability and activity of the RdRp [52]. This is supported by a comparison of EM structures, in which template-free RdRps were found to be more prone to aggregation and had a less compact appearance than RdRps that were part of vRNPs [22,49]. These latter"
+    },
+    {
+      "id": "p4_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p4_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        523,
+        47
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 5"
+    },
+    {
+      "id": "p4_discarded_blocks_b2",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p4_discarded_blocks_b9",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p5_para_blocks_b3",
+      "bbox": [
+        146,
+        60,
+        518,
+        101
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "results also suggest that the enzyme complex undergoes some structural rearrangements upon promoter binding, which makes the residues involved in this step a potential target for antiviral strategies."
+    },
+    {
+      "id": "p5_para_blocks_b4",
+      "bbox": [
+        146,
+        112,
+        522,
+        237
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Over the years, a number of residues have been identified that directly influence vRNA or cRNA promoter binding. Only PB1 appears to be critically involved in the binding of the 5 ^ { \\prime } end of the vRNA promoter, in particular through residues 559–574 and 233–238 (e.g., see [53]). It is presently unclear which residues coordinate the 3 ^ { \\prime } end, since it cannot be efficiently bound in the absence of the 5 ^ { \\prime } end. However, when it is present, all three subunits can be cross-linked to the 3 ^ { \\prime } end (e.g., see [53]), suggesting that all three subunits contribute to the formation of the template binding channel. In contrast to the above, the { 5 } ^ { \\prime } strand of the cRNA promoter appears to be chiefly coordinated by the PA subunit, most notably via residues 164–176 [54]."
+    },
+    {
+      "id": "p5_para_blocks_b5",
+      "bbox": [
+        146,
+        248,
+        521,
+        374
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "When vRNA is bound, the IAV RdRp is able to synthesize both mRNA and cRNA in infected cells [55] and in vitro [20], suggesting that no clear molecular switch between the two activities exists. It is possible that the pathway of mRNA production simply depends on the – putatively stochastic – association of vRNPs with a serine-5-phosphorylated CTD of an initiating Pol II complex inside the nucleus of the host cell. Any non-CTD-associated vRNPs would then be dedicated to cRNA synthesis. However, other mechanisms appear to play a role as well, including NTP concentrations in in vitro assays [56], the presence of short 5 ^ { \\prime } end-derived small vRNAs [57] and the ‘hinge’ residue on the vRNA promoter, which can be targeted in order to uncouple replication from transcription [58]."
+    },
+    {
+      "id": "p5_para_blocks_b6",
+      "bbox": [
+        146,
+        384,
+        521,
+        523
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In the absence of the viral RdRp, the viral promoter RNA element forms a partially complementary structure that consists of the conserved 5 ^ { \\prime } and 3 ^ { \\prime } terminal sequences present in each genome segment [10]. A similar sequence element can be found in the genomic ends of the genomes of the Arenaviridae and Bunyaviridae. Binding to the RdRp creates structural rearrangements in the promoter, which force it to adopt a corkscrew-like structure. This view is now supported by both mutagenesis and single-molecule experiments. As mentioned above, structural rearrangements are also observed in the RdRp upon promoter binding [49]. So far, the exact location of the promoter has not been conclusively determined, owing in part to the low resolution of current EM structures and the relatively small mass of the promoter \\mathrm { \\sim } 1 0 \\mathrm { k D a } ) relative to the RdRp ( \\sim 2 5 0 \\mathrm { k D a } ) )."
+    },
+    {
+      "id": "p5_para_blocks_b7",
+      "bbox": [
+        146,
+        535,
+        515,
+        647
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Although naturally occurring mutations in the noncoding regions of the vRNA have so far not been observed, probably because they play roles in transcription, replication and packaging, man-made mutations can affect the activity of the viral RdRp. Most notably, promoter mutations can allow an avian RdRp to function efficiently in mammalian cells without the need for protein adaptations [59]. The most significant improvements in RdRp activity are seen for mutations found at positions 3, 5 and 8 of the vRNA promoter, the so- called ‘promoter up’ mutations. In a viral context, these mutations generally result in attenuated recombinant viruses, explaining the lack of these mutations in natural isolates."
+    },
+    {
+      "id": "p5_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p5_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        524,
+        47
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 6"
+    },
+    {
+      "id": "p5_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        31,
+        634
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p5_discarded_blocks_b8",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p6_para_blocks_b3",
+      "bbox": [
+        87,
+        60,
+        204,
+        72
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "NP structure & function"
+    },
+    {
+      "id": "p6_para_blocks_b4",
+      "bbox": [
+        147,
+        79,
+        519,
+        217
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "IAV NP is essential for the replication of viral genome segments and the transcription of their encoded genes. However, as mentioned above, it is not crucial for the replication and transcription of model vRNAs [22] or the activity on model promoters [21]. In crystal structures, NP forms a trimeric complex that contains a body (residues 1–148, 277–396 and 464–498), head (residues 150–263 and 437–451) and tail domain (397–436; reviewed in [60]). Interactions between NP monomers are mediated through the insertion of a tail domain loop of one NP into a specific body domain groove of a second NP. Residues in the NP head domain, most crucially R204, W207 and R208, were found to be required for the interaction between NP and the viral polymerase [61], which is associated with the RNP at the end of the partially double-stranded promoter (Figure 1)."
+    },
+    {
+      "id": "p6_para_blocks_b5",
+      "bbox": [
+        146,
+        228,
+        522,
+        326
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Current evidence suggests that phosphorylation could play a role in the oligomerization dynamics of NP, since NP monomers are typically loaded onto the growing NP chain in new RNPs [23]. In the vRNP [13,39] and cRNP [19], the NP molecules assemble into a double- helical arrangement (six pairs of NP per turn) that shows major and minor grooves not dissimilar to dsDNA and dsRNA. At the side of the minor groove, antiparallel-running NP molecules interact with each other via the N-terminus, while intrastrand NP neighbors bind via the tail loop–body groove interaction [13,39]."
+    },
+    {
+      "id": "p6_para_blocks_b6",
+      "bbox": [
+        87,
+        338,
+        286,
+        354
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Adaptation of viral RdRp subunits"
+    },
+    {
+      "id": "p6_para_blocks_b7",
+      "bbox": [
+        147,
+        361,
+        520,
+        444
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Avian IAV strains can infect and replicate in a multitude of hosts. However, efficient replication depends on the interaction of viral proteins with various host proteins, such as importins and the cellular transcription complex Pol II [15,44], but also with host-specific enhancing factors [62]. Moreover, the virus may also encounter host-specific antiviral responses. Together, these factors impose a strong selective pressure in order to improve the efficacy of viral replication after zoonotic transfer [63]."
+    },
+    {
+      "id": "p6_para_blocks_b8",
+      "bbox": [
+        147,
+        455,
+        522,
+        594
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To date, adaptive mutations have been found in avian strains isolated from human, swine, equine or canine hosts (Table 1). In all cases, point mutations in the hemagglutinin and NA proteins were identified as important factors in determining host restriction (e.g., see [7,64]). However, it has also been observed that mutations in the viral RdRp can contribute significantly to the pathogenicity of avian strains in mammalian hosts, in part because avian RdRps have limited activity in mammalian cells (discussed below). In turn, such impaired polymerase activities can result in reduced viral transcription and replication rates and concomitantly low viral titers. In addition, lower rates of replication also limit the number of new variant vRNAs that the RdRp can produce in order to allow the virus to explore beneficial mutations and overcome any host-associated bottlenecks."
+    },
+    {
+      "id": "p6_para_blocks_b9",
+      "bbox": [
+        87,
+        606,
+        170,
+        619
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PB1 adaptations"
+    },
+    {
+      "id": "p6_para_blocks_b10",
+      "bbox": [
+        147,
+        624,
+        511,
+        693
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "For PB1, only a few adaptive mutations have been identified. The most widely observed residue concerns position 375, which resides just upstream of the polymerase domain. In avian strains, an asparagine is typically found at this position, whereas strains adapted to human cells have a serine (N375S) [65]. Interestingly, the separation between avian and human strains is not strict and avian strains with a serine at position 375 have been found."
+    },
+    {
+      "id": "p6_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p6_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        523,
+        47
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 7"
+    },
+    {
+      "id": "p6_discarded_blocks_b2",
+      "bbox": [
+        15,
+        121,
+        33,
+        635
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p6_discarded_blocks_b11",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p7_para_blocks_b3",
+      "bbox": [
+        147,
+        60,
+        518,
+        144
+      ],
+      "page": 7,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Although the mechanism by which position 375 influences host restriction has not yet been identified, it seems that additional mutations may play a role. These possibly include adaptive mutations such as L13P and S678N [66]. L13P was observed to cause an increase in cRNA synthesis in mammalian cells, whereas S678N dramatically increased RNA synthesis in general [66], lending credence to the concept that an increase in polymerase activity is correlated with virulence."
+    },
+    {
+      "id": "p7_para_blocks_b4",
+      "bbox": [
+        87,
+        156,
+        170,
+        169
+      ],
+      "page": 7,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PB2 adaptations"
+    },
+    {
+      "id": "p7_para_blocks_b5",
+      "bbox": [
+        147,
+        175,
+        523,
+        313
+      ],
+      "page": 7,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The majority of adaptive mutations found in the IAV RdRp occur within PB2, where they localize to an N-terminal and a C-terminal cluster. The most common of these mutations occurs at residue 627 [67]. In normal avian strains, albeit with some exceptions [68], this residue is typically a glutamate. However, in avian H5N1 strains isolated from humans, this residue has been mutated to a lysine (i.e., E627K) in slightly over 3 0 \\% of the isolates [69]. K627 is also the signature of the 1918 pandemic H1N1 strain and the recently isolated H7N9 virus [8,70]. More importantly, the introduction of this mutation is sufficient to rescue avian RdRp activity in mammalian cells, although it is not yet fully understood through which mechanism this occurs. Current evidence suggests that the mutation may confer multiple advantages."
+    },
+    {
+      "id": "p7_para_blocks_b6",
+      "bbox": [
+        147,
+        324,
+        521,
+        534
+      ],
+      "page": 7,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Residue 627 resides in the surface-exposed ‘627 domain’ (Figure 2A), which is part of the C-terminus of PB2 and located near the PB2 NLS and the α-importin binding region [33]. The overall charge of this region is negative in avian PB2 variants and the introduction of a lysine to this surface can disrupt this charge [33,34]. Although the change in charge does not appear to affect viral transcription rates in mammalian cells per se [71], E627K does have clear effects on RdRp activity. One of the directly measurable effects of the E627K PB2 mutation is an increased RdRp activity in vivo at temperatures of approximately 3 3 ^ { \\circ } \\mathrm { C } [72]. This is in line with the difference between the temperature of the human upper respiratory tract ( 3 3 - 3 5 ^ { \\circ } \\mathrm { C } ) and the avian intestinal tract ( 3 8 - 4 0 ^ { \\circ } \\mathrm { C } ) ), the site where avian influenza strains thrive. Similar results were obtained in vitro [73]. The E627K mutation has also been proposed to improve interactions with host factors. One such example concerns the DEAD- box RNA helicase DDX17/p72, which was identified in a large-scale siRNA study [74]. In particular, it was found that the presence of the human homolog of this protein stimulated IAV RdRp containing a PB2-E627 variant, whereas the chicken homolog only stimulated the transcription and replication activity of the PB2-K627 variant."
+    },
+    {
+      "id": "p7_para_blocks_b7",
+      "bbox": [
+        147,
+        545,
+        518,
+        685
+      ],
+      "page": 7,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "An improved RNP assembly in the human host may also explain the effect of the E627K mutation, since some evidence has been interpreted as an enhanced interaction between NP and PB2. This view is mostly based on the observation that recombinant avian PB2-E627 viruses only acquire the E627K mutation in the presence of a NP-R65 variant [68]. However, there is also evidence that enhanced coprecipitation levels of PB2 and NP can simply be achieved by increasing the amount of vRNA present in cells [75], suggesting that E627K chiefly affects replication. Interestingly, using short model vRNAs that can be replicated independently of NP [23], recombinant RdRps containing either PB2-E627 or - K627 were demonstrated to have equal activity in cell culture assays at 3 7 ^ { \\circ } \\mathrm { C } [59]. Similar results were obtained by simply introducing mutations in the vRNA promoter that"
+    },
+    {
+      "id": "p7_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 7,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p7_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        524,
+        47
+      ],
+      "page": 7,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 8"
+    },
+    {
+      "id": "p7_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        31,
+        634
+      ],
+      "page": 7,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p7_discarded_blocks_b8",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 7,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p8_para_blocks_b3",
+      "bbox": [
+        147,
+        60,
+        497,
+        101
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "stimulated viral replication and transcription [59], suggesting in turn that the catalytic activity of the RdRp is unaffected by the mutation and that a host factor is limiting the initiation or elongation, or both."
+    },
+    {
+      "id": "p8_para_blocks_b4",
+      "bbox": [
+        147,
+        112,
+        520,
+        266
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Although considerable research has focused on the effects of PB2-E627K, other PB2 mutations can also assist the virus in overcoming host restriction. Moreover, introduction of an E627K mutation in the 2009 H1N1 pandemic strain did not enhance viral replication or pathogenicity at all [76]. Instead of E627K, it was found that a D701N mutation was able to enhance the nuclear localization of PB2 and improve the pathogenicity of the virus and its transmission in ferrets [44,77,78]. Based on the partial PB2 structure that is currently available, D701 appears to be part of the importin-α5 binding domain of PB2 [34]. Since it is presently assumed that human strains depend on importin-α7 for their import, whereas avian strains utilize importin-α3 [79], avian RdRp assembly may be strongly impaired in mammalian cells due to limited PB2-D701 import. This import may be improved after the mutation of aspartate 701 to asparagine (D701N)."
+    },
+    {
+      "id": "p8_para_blocks_b5",
+      "bbox": [
+        147,
+        277,
+        522,
+        345
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Aside from D701N, numerous other mutations have been found that are involved in host restriction (Table 1). On the same domain as E627, residues 590 (G590S) and 591 (Q591R) (Figure 2A) introduce a similar change in charge as E627K [80], and together with T271A, they improve viral replication and virulence [81]. Further PB2 mutations target residues 158, 199, 253 and 256, but no mechanistic details are available for these mutations at present."
+    },
+    {
+      "id": "p8_para_blocks_b6",
+      "bbox": [
+        87,
+        358,
+        164,
+        371
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PA adaptations"
+    },
+    {
+      "id": "p8_para_blocks_b7",
+      "bbox": [
+        147,
+        376,
+        521,
+        544
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The role of PA in host adaptation is less well established than the role of PB2, but similar to PB2, some PA adaptations enhance the ability of the polymerase to replicate at higher temperatures (Table 1) [82]. Various other PA mutations have also been reported to improve the polymerase activity of avian strains in mammalian cells, such as T97I and T552S [83-85]. Furthermore, some of these mutations have been observed in isolates of H5 and H7 strains [83]. In the PA subunit of the H7N7 strain, the adaptive mutation K615N results in improved replicative kinetics of avian IAV in mammalian cells, but not in avian cells. In addition, a T515A mutation has been implicated in pathogenicity. Interestingly, this change does not affect pathogenicity in ferrets or mice, but it has been shown to reduce virulence in fowl without affecting replication or transmission [86]. Unfortunately, little is known about the mechanisms behind these adaptations, but they do challenge the concept that mutations that increase polymerase activity directly enhance pathogenicity."
+    },
+    {
+      "id": "p8_para_blocks_b8",
+      "bbox": [
+        87,
+        556,
+        334,
+        569
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Adaptation of other segment 1–3-encoded proteins"
+    },
+    {
+      "id": "p8_para_blocks_b9",
+      "bbox": [
+        147,
+        574,
+        520,
+        686
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Alongside the RdRp proteins, various other viral proteins influence IAV host restriction and viral adaptation. Some of these are encoded by minor ORFs in the polymerase-encoding segments [87-89]. On the PA segment (segment 3), for instance, three additional protein- coding ORFs have been found. One of these proteins is produced as a result of a + 1 frameshift at codon 191 of the PA-coding sequence [89]. Since the ORFs of PA and PA-X share the region that encodes the endonuclease domain of PA, it has been proposed that PA- X is involved in host shut-off. Supporting evidence for this role comes from metabolic labeling studies showing reduced host mRNA and protein synthesis in the presence of PA-"
+    },
+    {
+      "id": "p8_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 8,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p8_discarded_blocks_b1",
+      "bbox": [
+        498,
+        36,
+        523,
+        47
+      ],
+      "page": 8,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 9"
+    },
+    {
+      "id": "p8_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        33,
+        634
+      ],
+      "page": 8,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p8_discarded_blocks_b10",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 8,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p9_para_blocks_b3",
+      "bbox": [
+        146,
+        60,
+        518,
+        88
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "X. Moreover, mouse studies with PA-X-deletion mutants demonstrated a wide upregulation of host genes, including those involved in antiviral response in particular [89]."
+    },
+    {
+      "id": "p9_para_blocks_b4",
+      "bbox": [
+        146,
+        99,
+        520,
+        182
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The C-terminal region of PA-X that is encoded downstream of the frameshift differs substantially in sequence and length from PA [89]. Sequence analysis has shown that, in particular, the variabilities in sequence and length of this region are different in pathogenic and nonpathogenic strains, which hints at the involvement of this region in host shut-off. One example of this is the 2009 pandemic H1N1 strain, in which the PA-X C-terminus is 20 amino acids shorter (41 vs 61) than many nonpandemic human strains [90]."
+    },
+    {
+      "id": "p9_para_blocks_b5",
+      "bbox": [
+        146,
+        192,
+        522,
+        304
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In addition to PA-X, segment 3 encodes two other proteins: PA-N155 and PA-N182 [88]. These proteins can be produced by leaky ribosomal scanning and initiation from the 11th and 13th start codons in the PA reading frame, respectively [88]. Sequence analysis showed that both codons are highly conserved among IAV strains. Furthermore, mutation of these initiation sites to CUA (methionine to leucine) resulted in a drop in pathogenicity and cell culture replication [88], suggesting that these minor viral proteins are involved in host restriction as well. However, these results are difficult to interpret, since such codon changes (M155L and M182L) also alter the PA and PA-X sequences."
+    },
+    {
+      "id": "p9_para_blocks_b6",
+      "bbox": [
+        146,
+        315,
+        518,
+        441
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Segment 2 encodes two additional proteincoding ORFs that are important for the regulation of the RdRp and viral replication [87,91]. The first of these encoded proteins is PB1-F2, which is transcribed from a + 1 frameshift [91]. PB1-F2 is not found in all IAV isolates. However, in strains that express it, the full-length protein can increase pathogenesis [92]. Moreover, although deletion of PB1-F2 does not appear to have a strong effect on virus growth [91], mutation of position 66 (S66N) can attenuate pathogenetic viruses, such as the 1918 strain, in mice [92]. Current research indicates that PB1-F2 localizes to both the outer mitochondrial membrane (where it can interact with proapoptotic factors) and the nucleus (where it interacts with PB1 and is thought to modulate polymerase activity) [92]."
+    },
+    {
+      "id": "p9_para_blocks_b7",
+      "bbox": [
+        146,
+        450,
+        508,
+        562
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The second protein encoded by segment 2 is PB1-N40, which is expressed from the fifth AUG in the PB1 frame as a result of leaky ribosome scanning. The level of PB1-N40 expression is approximately 5 \\mathrm { - } 1 0 \\% of PB1 and is thought to interact with PB2, PB1, NP and PB1-F2 in the nucleus. It is not yet known exactly what the impacts of the segment 2 proteins are on adaptation and host interaction, since their expressions are strongly intertwined [91]. However, primer extension analysis has shown that their relative expression is very important for virus growth and host adaptation, which suggests that adaptive mutations might occur in this protein after zoonotic transfer [91]."
+    },
+    {
+      "id": "p9_para_blocks_b8",
+      "bbox": [
+        87,
+        574,
+        164,
+        586
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "NP adaptations"
+    },
+    {
+      "id": "p9_para_blocks_b9",
+      "bbox": [
+        146,
+        593,
+        518,
+        689
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The adaptation N319K of NP enhances vRNA synthesis in mammalian cells [66]. Current evidence suggests that it alters the interaction of NP with host α-importin isoforms [44]. NP is also involved in the interferon-stimulated activities of MxA, a member of the Dynamin- like large GTPase family. This host protein has multiple antiviral effects against IAV, including inhibition of nuclear localization of vRNPs through the formation of an MxA oligomeric ring around the vRNPs that prevents them from entering the nucleus through – putatively – size restriction [93]. The sensitivity of particular IAV strains to MxA was"
+    },
+    {
+      "id": "p9_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 9,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p9_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 9,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 10"
+    },
+    {
+      "id": "p9_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        33,
+        634
+      ],
+      "page": 9,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p9_discarded_blocks_b10",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 9,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p10_para_blocks_b3",
+      "bbox": [
+        146,
+        60,
+        517,
+        116
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "recently found to determine, in part, their pathogenicity and to be directly related to the origin of the encoded NP [94,95]. NP mutations associated with MxA sensitivity, including G16D, L283P, F313Y and Q357K, have been studied in silico, but have not been validated in cell culture assays at present."
+    },
+    {
+      "id": "p10_para_blocks_b4",
+      "bbox": [
+        87,
+        131,
+        156,
+        144
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Conclusion"
+    },
+    {
+      "id": "p10_para_blocks_b5",
+      "bbox": [
+        146,
+        152,
+        522,
+        277
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The IAV RdRp is a target for the development of antivirals and an important viral complex that needs to acquire adaptive mutations in order to permit avian IAV strains to replicate and spread efficiently in mammalian cells. The general trend, however, is that, with the exception of the PB1-L13P mutation [66], mRNA and cRNA syntheses are typically affected at similar levels. Given the number of mutations and adaptations found, the virus thus has the ability to gradually adapt its RdRp and modulate vRNA levels in order to buffer the loss of fitness that results from mutations in other viral proteins. Furthermore, it gives the virus the ability to explore adaptations to the new host without a loss of fitness in the old host."
+    },
+    {
+      "id": "p10_para_blocks_b6",
+      "bbox": [
+        146,
+        289,
+        520,
+        387
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Recent advancements in our understanding of the viral RdRp have shown that the PA endonuclease site, the PB2 cap binding site and the PA–PB1 and PB1–PB2 interactions are excellent targets for the structure-based design of new anti-IAV drugs and they thus deserve significant attention in the near future. However, the process of IAV replication and transcription not only depends on the viral replicative machinery; its activity is also heavily intertwined with various host and viral factors, which leaves us with a wealth of alternative targets that can be explored in the future (e.g., see [4])."
+    },
+    {
+      "id": "p10_para_blocks_b7",
+      "bbox": [
+        87,
+        399,
+        198,
+        414
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Future perspective"
+    },
+    {
+      "id": "p10_para_blocks_b8",
+      "bbox": [
+        146,
+        421,
+        522,
+        561
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The first studies with isolated IAV RdRps were performed over four decades ago [96]. Since then, our technologies have improved significantly, most notably through the purification of recombinant IAV RdRp, and our knowledge of IAV replication and transcription has followed suit. The most significant advances in the last 5 years were the x-ray structures of fragments of the PA and PB2 subunits. In the next 5 years, we will likely see the appearance of atomic resolution structures for the complete IAV RdRp. This will shine new light on the structure of the PB1 subunit, the transfer of the ‘snatched’ primer from PA to the active site of PB1 and how the RdRp interacts with the Pol II CTD. We may also expect to see the first single-molecule studies of IAV transcription and replication, which may help us to answer outstanding questions and create more detailed models for these two activities."
+    },
+    {
+      "id": "p10_para_blocks_b9",
+      "bbox": [
+        87,
+        576,
+        196,
+        590
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Acknowledgments"
+    },
+    {
+      "id": "p10_para_blocks_b10",
+      "bbox": [
+        147,
+        597,
+        421,
+        608
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We apologize to colleagues whose work could not be cited due to length restrictions."
+    },
+    {
+      "id": "p10_para_blocks_b11",
+      "bbox": [
+        147,
+        617,
+        296,
+        628
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Financial & competing interests disclosure"
+    },
+    {
+      "id": "p10_para_blocks_b12",
+      "bbox": [
+        146,
+        636,
+        518,
+        686
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The authors’ research is supported by grant 825.11.029 from The Netherlands Organization for Scientific Research (NWO), grant 098721/Z/12/Z from the Wellcome Trust, a Kemp postdoctoral fellowship from Lincoln College Oxford and a BBSRC DTP studentship. The authors have no other relevant affiliations or financial involvement with any organization or entity with a financial interest in or financial conflict with the subject matter or materials discussed in the manuscript apart from those disclosed."
+    },
+    {
+      "id": "p10_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 10,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p10_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        522,
+        47
+      ],
+      "page": 10,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 11"
+    },
+    {
+      "id": "p10_discarded_blocks_b2",
+      "bbox": [
+        15,
+        121,
+        33,
+        635
+      ],
+      "page": 10,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p10_discarded_blocks_b13",
+      "bbox": [
+        161,
+        713,
+        395,
+        723
+      ],
+      "page": 10,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p11_para_blocks_b3",
+      "bbox": [
+        147,
+        59,
+        378,
+        70
+      ],
+      "page": 11,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "No writing assistance was utilized in the production of this manuscript."
+    },
+    {
+      "id": "p11_para_blocks_b4",
+      "bbox": [
+        87,
+        84,
+        156,
+        97
+      ],
+      "page": 11,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "References"
+    },
+    {
+      "id": "p11_para_blocks_b5",
+      "bbox": [
+        147,
+        105,
+        342,
+        118
+      ],
+      "page": 11,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Papers of special note have been highlighted as:"
+    },
+    {
+      "id": "p11_discarded_blocks_b0",
+      "bbox": [
+        15,
+        121,
+        33,
+        635
+      ],
+      "page": 11,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "sides"
+    },
+    {
+      "id": "p11_discarded_blocks_b1",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 11,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p11_discarded_blocks_b2",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 11,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 12"
+    },
+    {
+      "id": "p11_discarded_blocks_b27",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 11,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p12_discarded_blocks_b0",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 12,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "sides nssnnsnnsnnsnnsnnsnnsnns"
+    },
+    {
+      "id": "p12_discarded_blocks_b1",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 12,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p12_discarded_blocks_b2",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 12,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 13"
+    },
+    {
+      "id": "p12_discarded_blocks_b23",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 12,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p13_discarded_blocks_b0",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 13,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "sides nssnnsnnsnnsnnsnnsnnsnns"
+    },
+    {
+      "id": "p13_discarded_blocks_b1",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 13,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p13_discarded_blocks_b2",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 13,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 14"
+    },
+    {
+      "id": "p13_discarded_blocks_b23",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 13,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p14_discarded_blocks_b0",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 14,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "sides nssnnsnnsnnsnnsnnsnnsnns"
+    },
+    {
+      "id": "p14_discarded_blocks_b1",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 14,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p14_discarded_blocks_b2",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 14,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 15"
+    },
+    {
+      "id": "p14_discarded_blocks_b23",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 14,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p15_discarded_blocks_b0",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 15,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "sides nssnnsnnsnnsnnsnnsnnsnnsnns"
+    },
+    {
+      "id": "p15_discarded_blocks_b1",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 15,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p15_discarded_blocks_b2",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 15,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 16"
+    },
+    {
+      "id": "p15_discarded_blocks_b24",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 15,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p16_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 16,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p16_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        522,
+        47
+      ],
+      "page": 16,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 17"
+    },
+    {
+      "id": "p16_discarded_blocks_b2",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 16,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p16_discarded_blocks_b7",
+      "bbox": [
+        162,
+        712,
+        395,
+        723
+      ],
+      "page": 16,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p17_para_blocks_b2",
+      "bbox": [
+        272,
+        67,
+        386,
+        79
+      ],
+      "page": 17,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "EXECUTivE SUMMARY"
+    },
+    {
+      "id": "p17_para_blocks_b3",
+      "bbox": [
+        147,
+        87,
+        338,
+        100
+      ],
+      "page": 17,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "RNA-dependent RNA polymerase structure"
+    },
+    {
+      "id": "p17_para_blocks_b7",
+      "bbox": [
+        147,
+        189,
+        344,
+        202
+      ],
+      "page": 17,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "RNA-dependent RNA polymerase adaptation"
+    },
+    {
+      "id": "p17_para_blocks_b8",
+      "bbox": [
+        165,
+        209,
+        510,
+        251
+      ],
+      "page": 17,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Key residues involved in the adaptation of avian IAV strains to mammalian cells have been discovered, allowing us to understand this adaptation and monitor the appearance of such mutations in potentially pandemic strains."
+    },
+    {
+      "id": "p17_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 17,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p17_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        522,
+        47
+      ],
+      "page": 17,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 18"
+    },
+    {
+      "id": "p17_discarded_blocks_b9",
+      "bbox": [
+        15,
+        121,
+        31,
+        634
+      ],
+      "page": 17,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "sides nssnnsnnsnnsnnsnnsnnsnns"
+    },
+    {
+      "id": "p17_discarded_blocks_b10",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 17,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p18_para_blocks_b5",
+      "bbox": [
+        146,
+        494,
+        522,
+        691
+      ],
+      "page": 18,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "(A) A typical IAV infection starts with the binding of the HA proteins on the surface of the virus particle to the sialic acid-containing oligosaccharides on the surface of the host cell. Human influenza strains typically bind α2,6-linked sialic acid, which is present in the upper respiratory tract, while avian strains recognize α2,3-linked sialic acid, which is present in the lower respiratory tract [97]. (B) Binding to the host receptors is followed by endocytosis, (C) fusion of the endosomal membranes with the membrane of the virion and release of the vRNPs. (D) vRNPs are next transported to the nucleus of the host. NLSs on the viral proteins and host importins play a crucial role in this process. (E) In the nucleus, transcription is initiated with capped primers that are cleaved from cellular pre-mRNAs. (F) Mature viral mRNAs are exported to the cytoplasm for the synthesis of new viral proteins. (G) New viral RNP subunits are imported into the nucleus and associate with newly forming cRNAs in order to create cRNPs. (H) cRNPs next synthesize new vRNAs. (I) After several rounds of amplification, newly formed vRNPs are exported from the nucleus and transported to the cell membrane in a Rab11- and microtubule-dependent manner for packaging and"
+    },
+    {
+      "id": "p18_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 18,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p18_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 18,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 19"
+    },
+    {
+      "id": "p18_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        33,
+        635
+      ],
+      "page": 18,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p18_discarded_blocks_b6",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 18,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p19_para_blocks_b3",
+      "bbox": [
+        146,
+        60,
+        503,
+        102
+      ],
+      "page": 19,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "budding. cRNA: Complementary RNA; cRNP: Complementary ribonucleoprotein; HA: Hemagglutinin; IAV: Influenza A virus; NLS: Nuclear localization signal; vRNA: Viral RNA; vRNP: Viral ribonucleoprotein."
+    },
+    {
+      "id": "p19_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 19,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p19_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        523,
+        47
+      ],
+      "page": 19,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 20"
+    },
+    {
+      "id": "p19_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        31,
+        634
+      ],
+      "page": 19,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p19_discarded_blocks_b4",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 19,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p20_para_blocks_b7",
+      "bbox": [
+        146,
+        410,
+        520,
+        689
+      ],
+      "page": 20,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "(A) The influenza A virus (IAV) RNA-dependent RNA polymerase (RdRp) consists of the subunits PA, PB1 and PB2. Six of the seven canonical RdRp domains motifs A–F are found in PB1. Also indicated are the RNA binding sequences (gray), as are the residues involved in adaptation (black; see also Table 1). At present, significant structural information is only available for PA and PB2, which is shown below the schematics of the subunits. The visualized structural information is based on Protein Data Bank (PDB) entries 2VY6, 2W69, 2ZNL, 2ZTT, 3EBJ and 4CB4. (B) Two views of the electron microscopy model proposed by Moeller et al. [39]. Panels are based on the PDBe entry EMD-2213. (C) Two interpretations based on current electron microscopy models. On the left, the PA C-terminus presents the flexible part of the IAV RdRp, as defined by Moeller et al. [39]. It is connected to the PA endonuclease domain via a linker [37], which may wrap around PB1. An interaction through the core of PB1 would seem unlikely, as this may interfere with the right-handed fold of the polymerase active site. On the right, the PB2 C-terminus presents the flexible part of the IAV RdRp, as proposed by Torreira et al. [49], The PA domains flank PB1 on the other side, but the PA N-terminus can still interact with PB2 in accordance with recent data [47]. In both models, the flexible domain can be envisioned as blocking the dsRNA exit channel of the RdRp, which likely resides opposite – albeit at a slight angle – to the template entry grove. Both interpretations also have a similar interface consisting of PB1 and PA residues in order to interact with the RNP. Since the PA linker domain may not be part of this interaction, it is displayed in both models as a dashed line. The areas in (C)"
+    },
+    {
+      "id": "p20_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 20,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p20_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        522,
+        47
+      ],
+      "page": 20,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 21"
+    },
+    {
+      "id": "p20_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        33,
+        634
+      ],
+      "page": 20,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p20_discarded_blocks_b8",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 20,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p21_para_blocks_b3",
+      "bbox": [
+        147,
+        60,
+        506,
+        86
+      ],
+      "page": 21,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "labeled with question marks refer to the bulge structures in (B), whose identity is current unknown."
+    },
+    {
+      "id": "p21_para_blocks_b4",
+      "bbox": [
+        147,
+        88,
+        479,
+        114
+      ],
+      "page": 21,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "PA: Polymerase acidic; PB1: Polymerase basic 1; PB2: Polymerase basic 2; RNP: Ribonucleoprotein."
+    },
+    {
+      "id": "p21_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 21,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p21_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        522,
+        47
+      ],
+      "page": 21,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 22"
+    },
+    {
+      "id": "p21_discarded_blocks_b2",
+      "bbox": [
+        15,
+        120,
+        31,
+        634
+      ],
+      "page": 21,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "Europe PMC Funders Author Manuscripts Europe PMC Funders Author Manuscripts"
+    },
+    {
+      "id": "p21_discarded_blocks_b5",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 21,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    },
+    {
+      "id": "p22_discarded_blocks_b0",
+      "bbox": [
+        75,
+        36,
+        152,
+        45
+      ],
+      "page": 22,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "Stubbs and te Velthuis"
+    },
+    {
+      "id": "p22_discarded_blocks_b1",
+      "bbox": [
+        494,
+        36,
+        522,
+        47
+      ],
+      "page": 22,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "Page 23"
+    },
+    {
+      "id": "p22_discarded_blocks_b5",
+      "bbox": [
+        16,
+        107,
+        32,
+        618
+      ],
+      "page": 22,
+      "block_source": "discarded_blocks",
+      "type": "aside_text",
+      "text": "s sssssssssssssssssssssssssssssssssssssssssssssssssssssssssss"
+    },
+    {
+      "id": "p22_discarded_blocks_b6",
+      "bbox": [
+        161,
+        712,
+        395,
+        723
+      ],
+      "page": 22,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Future Virol. Author manuscript; available in PMC 2014 November 25."
+    }
+  ]
+}

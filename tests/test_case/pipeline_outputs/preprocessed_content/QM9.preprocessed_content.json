@@ -1,0 +1,897 @@
+{
+  "source_name": "QM9",
+  "extract_strategy": "paragraph-level",
+  "record_count": 68,
+  "paper_metadata": {
+    "paper_title": "Quantum chemistry structures and properties of 134 kilo molecules",
+    "paper_doi": "10.1038/sdata.2014.22",
+    "paper_doi_url": "https://doi.org/10.1038/sdata.2014.22",
+    "paper_doi_confidence": 0.875
+  },
+  "records": [
+    {
+      "id": "p0_para_blocks_b1",
+      "bbox": [
+        37,
+        68,
+        552,
+        114
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "SCIENTIFIC DATA 110110"
+    },
+    {
+      "id": "p0_para_blocks_b2",
+      "bbox": [
+        92,
+        150,
+        141,
+        166
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "OPEN"
+    },
+    {
+      "id": "p0_para_blocks_b3",
+      "bbox": [
+        38,
+        177,
+        141,
+        187
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "SUBJECT CATEGORIES"
+    },
+    {
+      "id": "p0_para_blocks_b8",
+      "bbox": [
+        49,
+        332,
+        142,
+        370
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Received: 02 April 2014 Accepted: 07 July 2014 Published: 05 August 2014"
+    },
+    {
+      "id": "p0_para_blocks_b9",
+      "bbox": [
+        154,
+        150,
+        552,
+        210
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Quantum chemistry structures and properties of 134 kilo molecules"
+    },
+    {
+      "id": "p0_para_blocks_b10",
+      "bbox": [
+        153,
+        218,
+        553,
+        232
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Raghunathan Ramakrishnan1, Pavlo O. Dral2,3, Matthias Rupp1 & O. Anatole von Lilienfeld1,4"
+    },
+    {
+      "id": "p0_para_blocks_b11",
+      "bbox": [
+        152,
+        246,
+        554,
+        340
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Computational de novo design of new drugs and materials requires rigorous and unbiased exploration of chemical compound space. However, large uncharted territories persist due to its size scaling combinatorially with molecular size. We report computed geometric, energetic, electronic, and thermodynamic properties for \\mathtt { 1 3 4 k } stable small organic molecules made up of CHONF. These molecules correspond to the subset of all ^ { 1 3 3, 8 8 5 } species with up to nine heavy atoms (CONF) out of the GDB-17 chemical universe of 166 billion organic molecules. We report geometries minimal in energy, corresponding harmonic frequencies, dipole moments, polarizabilities, along with energies, enthalpies, and free energies of atomization. All properties were calculated at the B3LYP/6-31G(2df,p) level of quantum chemistry."
+    },
+    {
+      "id": "p0_para_blocks_b12",
+      "bbox": [
+        152,
+        342,
+        554,
+        412
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Furthermore, for the predominant stoichiometry, { \\mathsf { C } } _ { 7 } { \\mathsf { H } } _ { 1 0 } { \\mathsf { O } } _ { 2 I } there are 6,095 constitutional isomers among the 134k molecules. We report energies, enthalpies, and free energies of atomization at the more accurate G4MP2 level of theory for all of them. As such, this data set provides quantum chemical properties for a relevant, consistent, and comprehensive chemical space of small organic molecules. This database may serve the benchmarking of existing methods, development of new methods, such as hybrid quantum mechanics/machine learning, and systematic identification of structure-property relationships."
+    },
+    {
+      "id": "p0_para_blocks_b14",
+      "bbox": [
+        152,
+        663,
+        554,
+        721
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "1 Department of Chemistry, Institute of Physical Chemistry, University of Basel, Klingelbergstrasse 80, CH-4056 Basel, Switzerland. 2 Max-Planck-Institut für Kohlenforschung, Kaiser-Wilhelm-Platz \\scriptstyle \\mathbf { 1 }, 45470 Mülheim an der Ruhr, Germany. 3 Computer-Chemie-Centrum, University of Erlangen-Nuremberg, Nägelsbachstr. 25, 91052 Erlangen, Germany. 4 Argonne Leadership Computing Facility, Argonne National Laboratory, 9700S. Cass Avenue, Lemont, Illinois, 60439, USA."
+    },
+    {
+      "id": "p0_para_blocks_b15",
+      "bbox": [
+        152,
+        721,
+        553,
+        743
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Correspondence and requests for materials should be addressed to O.A.v.L. (email: anatole.vonlilienfeld @unibas.ch)"
+    },
+    {
+      "id": "p0_discarded_blocks_b0",
+      "bbox": [
+        398,
+        13,
+        544,
+        25
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "www.nature.com/scientificdata"
+    },
+    {
+      "id": "p0_discarded_blocks_b16",
+      "bbox": [
+        39,
+        760,
+        238,
+        770
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "SCIENTIFIC DATA | 1:140022 | DOI: 10.1038/sdata.2014.22"
+    },
+    {
+      "id": "p0_discarded_blocks_b17",
+      "bbox": [
+        548,
+        761,
+        554,
+        768
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "1"
+    },
+    {
+      "id": "p1_para_blocks_b1",
+      "bbox": [
+        155,
+        46,
+        271,
+        59
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Background & summary"
+    },
+    {
+      "id": "p1_para_blocks_b2",
+      "bbox": [
+        155,
+        59,
+        553,
+        197
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The goal of computationally designing novel materials and molecules with desired physicochemical properties is yet to be achieved. High-throughput screening represents the most straightforward approach towards materials design1. However, it presupposes that all assumptions and approximations inherent to the employed modeling techniques are applicable to the entire chemical compound space, which is the space populated by all stable molecules or materials2. Furthermore, due to the combinatorial scaling of chemical space with molecular size, it is difficult to explore or even navigate. Conclusive insights about the domain of applicability (transferability) are lacking even for the most popular first principle quantum chemistry methods. For example, the reliability and accuracy of density functional theory is known to dramatically depend on chemical composition and atomistic configurations3, highlighting the importance of reliable experimental4 or high-level quantum chemistry state-of-the-art results5,6. Unfortunately, the systems reported are typically small, which implies the existence of severe selection bias. One can therefore question how representative they are. The problem of representative diversity has triggered the design of special purpose chemical space libraries for method validation or molecular design7–10."
+    },
+    {
+      "id": "p1_para_blocks_b3",
+      "bbox": [
+        155,
+        197,
+        553,
+        292
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Here, we report molecular structures and properties obtained from quantum chemistry calculations for the first 134k molecules of the chemical universe GDB-17 data base11, covering a molecular property set of unprecedented size and consistency. The data-set corresponds to the GDB-9 subset of all neutral molecules with up to nine atoms (CONF), not counting hydrogen. The molecular size distribution of all 134k molecules is shown in Fig. 1. This data set contains small amino acids, such as GLY, ALA, as well as nucleobases cytosine, uracil, and thymine. Also pharmaceutically relevant organic building blocks, such as pyruvic acid, piperazine, or hydroxy urea are included. Among the 134k molecules, there are 621 stoichiometries, among which \\mathrm { C } _ { 7 } \\mathrm { H } _ { 1 0 } \\mathrm { O } _ { 2 } dominates with 6,095 constitutional isomers for which atomization energies and radii of gyration also are on display in Fig. 1."
+    },
+    {
+      "id": "p1_para_blocks_b4",
+      "bbox": [
+        155,
+        292,
+        553,
+        365
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "For all 134k molecules, we have calculated equilibrium geometries, frontier orbital eigenvalues, dipole moments, harmonic frequencies, polarizabilities, and thermochemical energetics corresponding to atomization energies, enthalpies, and entropies at ambient temperature. These properties have been obtained at the B3LYP/6-31G(2df,p) level of theory which forms the basis for the more accurate state-of- the art Gn methods which are on par with experimental accuracy12. For the 6,095 constitutional isomers of the predominant stoichiometry, \\mathrm { C } _ { 7 } \\mathrm { H } _ { 1 0 } \\mathrm { O } _ { 2 }, we report the energetics at the significantly more accurate G 4 \\mathrm { M P } \\hat { 2 } ^ { 1 2 } level of theory."
+    },
+    {
+      "id": "p1_para_blocks_b5",
+      "bbox": [
+        155,
+        365,
+        553,
+        387
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "This report is structured as follows. We first describe the genesis of the results. Thereafter, we discuss the validation of our DFT results by comparison to (i) G4MP2, (ii) G4, and (iii) CBS-QB3 results for"
+    },
+    {
+      "id": "p1_discarded_blocks_b0",
+      "bbox": [
+        0,
+        0,
+        595,
+        29
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "www.nature.com/sdata/"
+    },
+    {
+      "id": "p1_discarded_blocks_b8",
+      "bbox": [
+        40,
+        760,
+        238,
+        770
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "SCIENTIFIC DATA | 1:140022 | DOI: 10.1038/sdata.2014.22"
+    },
+    {
+      "id": "p1_discarded_blocks_b9",
+      "bbox": [
+        548,
+        760,
+        553,
+        767
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "2"
+    },
+    {
+      "id": "p2_para_blocks_b1",
+      "bbox": [
+        155,
+        48,
+        554,
+        93
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "100 molecules, randomly chosen out of the 134k set. This data can serve the development, training and evaluation of inductive statistical data analysis-based machine learning (ML) models13. It might also assist the search and discovery of hitherto unknown trends, structure-property relationships, and molecular materials design1,14,15."
+    },
+    {
+      "id": "p2_para_blocks_b2",
+      "bbox": [
+        155,
+        100,
+        198,
+        111
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Methods"
+    },
+    {
+      "id": "p2_para_blocks_b3",
+      "bbox": [
+        155,
+        111,
+        303,
+        121
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Generation of atomic coordinates"
+    },
+    {
+      "id": "p2_para_blocks_b4",
+      "bbox": [
+        155,
+        121,
+        554,
+        384
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Starting with ref. 11, we use all SMILES16 strings for molecules with up to nine heavy atoms. Cations, anions, and molecules containing S, Br, Cl, or I, have been excluded, resulting in 133,885 molecules. 1,705 zwitterions have been kept in the data due to their occurrence in small biomolecules, such as amino acids. Initial Cartesian coordinates for all molecules were generated by parsing the corresponding SMILES strings using Corina (Version 3.491 2013)17. We subsequently carried out geometry relaxations at the PM7 semi-empirical level of theory using MOPAC (Version 13.136L 2012)18. In the PM7 calculations, we invoked tight electronic and geometric convergence thresholds, using precise keyword. PM7 equilibrium geometries have subsequently been used as input for B3LYP geometry relaxations using Gaussian 0 9 ^ {  { \\mathrm { \\widetilde { 1 9 } } } }. We iteratively refined the electronic and geometry thresholds. For the first iteration, Gaussian 09’s default electronic and geometry thresholds have been used for all molecules. For those molecules which failed to reach SCF convergence ultrafine grids have been invoked within a second iteration for evaluating the XC energy contributions. Within a third iteration on the remaining unconverged molecules, we identified those which had relaxed to saddle points, and further tightened the SCF criteria using the keyword scf \\mathrm { ' m a x c y c l e } = 2 0 0, verytight). All those molecules which still featured imaginary frequencies entered the fourth iteration using keywords, opt(calcfc, maxstep = 5, \\mathtt { m a x c y c l e s } = 1 0 0 0 ). calcfc constructs a Hessian in the first step of the geometry relaxation for eigenvector following. Within the fifth and final iteration, all molecules which still failed to reach convergence, have subsequently been converged using opt(calcall, maxstep ^ { = 1 }, \\mathtt { m a x c y c l e s } = 1 0 0 0. ). calcall constructs a Hessian for all steps through the the geometry relaxation. After all these measures taken, eleven problematic molecules still failed to converge to a minimal geometry. Out of these eleven molecules, six can be converged with low threshold using the opt(loose)-keyword. In the remaining five there were two near-linear molecules which converged to saddle points with very low imaginary frequencies ( \\omega _ { 0 } < i 1 0 \\ c m ^ { - 1 } for the lowest mode). In the readme.txt file of this report, all these 11 molecules are specified using their indices in the database."
+    },
+    {
+      "id": "p2_para_blocks_b5",
+      "bbox": [
+        155,
+        385,
+        554,
+        428
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In the case of the 6,095 constitutional isomers of \\mathrm { C } _ { 7 } \\mathrm { H } _ { 1 0 } \\mathrm { O } _ { 2 }, all molecules converged to local minima during the B3LYP geometry relaxation. To compute atomization energies, we have also performed spin- unrestricted calculations for all atoms with spin-multiplicities 2,3,4,3,2 for the atoms H, C, N, O, F, respectively."
+    },
+    {
+      "id": "p2_para_blocks_b6",
+      "bbox": [
+        155,
+        437,
+        220,
+        447
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Data Records"
+    },
+    {
+      "id": "p2_para_blocks_b7",
+      "bbox": [
+        155,
+        448,
+        554,
+        501
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Molecular structures and properties are publicly available at Figshare (Data Citation 1) in a plain text XYZ-like format described below. Deposited files include the 133, 885 GDB-1 to GDB-9 molecules (dsgdb9nsd.xyz.tar.bz2), the 6,095 constitutional isomers of \\mathrm { C } _ { 7 } \\mathrm { H } _ { 1 0 } \\mathrm { O } _ { 2 } (dsC7O2H10nsd. xyz.tar.bz2), the 100 validation molecules (see Table 1) enthalpies of atomization (valida- tion.txt), and atomic reference data (atomref.txt)."
+    },
+    {
+      "id": "p2_para_blocks_b8",
+      "bbox": [
+        155,
+        511,
+        204,
+        520
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "File format"
+    },
+    {
+      "id": "p2_para_blocks_b9",
+      "bbox": [
+        155,
+        522,
+        554,
+        586
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "For each molecule, atomic coordinates and calculated properties are stored in a file named dataset_index.xyz. The XYZ format (originally developed for the XMol program by the Minnesota Supercomputer Center) is a widespread plain text format for encoding Cartesian coordinates of molecules, with no formal specification. It contains a header line specifying the number of atoms n _ { a }, a comment line, and n _ { a } lines containing element type and atomic coordinates, one atom per line. We have extended this format as indicated in Table 2. Now, the comment line is used to store all scalar properties,"
+    },
+    {
+      "id": "p2_discarded_blocks_b0",
+      "bbox": [
+        0,
+        0,
+        595,
+        28
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "www.nature.com/sdata/"
+    },
+    {
+      "id": "p2_discarded_blocks_b12",
+      "bbox": [
+        40,
+        760,
+        238,
+        770
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "SCIENTIFIC DATA | 1:140022 | DOI: 10.1038/sdata.2014.22"
+    },
+    {
+      "id": "p3_para_blocks_b5",
+      "bbox": [
+        154,
+        602,
+        553,
+        624
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Mulliken charges are added as a fifth column. Harmonic vibrational frequencies, SMILES and InChI are appended as respective additional lines."
+    },
+    {
+      "id": "p3_para_blocks_b6",
+      "bbox": [
+        154,
+        631,
+        201,
+        641
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Properties"
+    },
+    {
+      "id": "p3_para_blocks_b7",
+      "bbox": [
+        154,
+        641,
+        554,
+        694
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "All molecular geometries were relaxed, and properties calculated, at the DFT/B3LYP/6-31G(2df,p) level of theory. The list of properties of the 134k molecules is summarized in Table 3. For a subset of 6,095 isomers of \\mathrm { C } _ { 7 } \\mathrm { H } _ { 1 0 } \\mathrm { O } _ { 2 }, energetics (properties 12–16) were additionally calculated at the G4MP2 level of theory. For a validation set of 100 randomly drawn molecules from the 133,885 GDB-9 set, enthalpies of atomization were calculated at the DFT/B3LYP/6-31G(2df,p), G4MP2, G4 and CBS-QB3 levels of theory."
+    },
+    {
+      "id": "p3_para_blocks_b8",
+      "bbox": [
+        154,
+        700,
+        252,
+        710
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Technical Validation"
+    },
+    {
+      "id": "p3_para_blocks_b9",
+      "bbox": [
+        154,
+        711,
+        311,
+        722
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Validation of geometry consistency"
+    },
+    {
+      "id": "p3_para_blocks_b10",
+      "bbox": [
+        154,
+        722,
+        553,
+        743
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To validate the consistency of the relaxed B3LYP geometries, we have used them to generate the corresponding \\mathrm { I n C h I } ^ { 2 0 } strings with Corina and Open Babel (Version 2.3.0 2011)21. InChI corresponds to"
+    },
+    {
+      "id": "p3_discarded_blocks_b0",
+      "bbox": [
+        40,
+        14,
+        149,
+        24
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "www.nature.com/sdata/"
+    },
+    {
+      "id": "p3_discarded_blocks_b11",
+      "bbox": [
+        40,
+        760,
+        238,
+        770
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "SCIENTIFIC DATA | 1:140022 | DOI: 10.1038/sdata.2014.22"
+    },
+    {
+      "id": "p3_discarded_blocks_b12",
+      "bbox": [
+        548,
+        760,
+        553,
+        768
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "4"
+    },
+    {
+      "id": "p4_para_blocks_b5",
+      "bbox": [
+        152,
+        615,
+        554,
+        721
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "‘IUPAC International Chemical Identifier’. The resulting strings have been compared to the InChI strings obtained from the initial Cartesian coordinates (generated by Corina using the original GDB-17 SMILES strings). See Fig. 2 for a flow-chart of this consistency check. Out of the 134k molecules, 3,054 molecules did not pass this test. This is due to the fact that SMILES and InChI representations are not unique because transformation of Cartesian coordinates to string based chemical identifiers is prone to implementation specific artifacts. For molecules with same topology, small differences in interatomic distances, bond and dihedral angles can lead to different molecular graphs encoded by the string. To quantify this artifact, the distribution of Coulomb-matrix distances13, \\breve { D } _ { \\mathrm { I J } } [Hartree], using the Manhattan or L1 metric, between Corina generated Cartesian coordinates (see Fig. 2) and B3LYP coordinates is on display in Fig. 3 for all the 3,054 molecules."
+    },
+    {
+      "id": "p4_para_blocks_b6",
+      "bbox": [
+        152,
+        721,
+        554,
+        744
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Consider, for example, molecule indexed 58 in the 134k set, which is among the 3,054 molecules for which the consistency check failed. Its original GDB-17 SMILES corresponds to \\mathrm { N C } ( = \\mathrm { N } ) \\mathrm { C } \\# \\mathrm { N }, and"
+    },
+    {
+      "id": "p4_discarded_blocks_b0",
+      "bbox": [
+        40,
+        13,
+        150,
+        25
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "www.nature.com/sdata/"
+    },
+    {
+      "id": "p4_discarded_blocks_b7",
+      "bbox": [
+        39,
+        760,
+        239,
+        770
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "SCIENTIFIC DATA | 1:140022 | DOI: 10.1038/sdata.2014.22"
+    },
+    {
+      "id": "p4_discarded_blocks_b8",
+      "bbox": [
+        548,
+        760,
+        554,
+        769
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "5"
+    },
+    {
+      "id": "p5_para_blocks_b1",
+      "bbox": [
+        152,
+        48,
+        554,
+        182
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Cartesian coordinates can be generated using Corina. When feeding back these coordinates to Open Babel to perform the inverse task of reproducing the initial SMILES string, [ \\mathrm { N H } ] \\mathrm { C } ( = [ \\mathrm { N H } 2 ] ) \\mathrm { C } \\# \\mathrm { N } is obtained instead. By contrast, performing first a geometry relaxation of the Corina generated Cartesian coordinates using PM7 followed by B3LYP, and only then parsing through Open Babel, recovers the original SMILES string. In this case, D _ { \\mathrm { I J } } using the Coulomb-matrices of Corina and B3LYP geometries is rather small \\left( \\sim 2 7 \\ \\mathrm { H a } \\right) when compared to distances between geometries of other failed molecules, see distance distribution plot in Fig. 3. By contrast, failed molecules with large D _ { \\mathrm { I J } } between Corina and B3LYP geometries, see Fig. 3, correspond to molecules for which the B3LYP relaxation induces dramatic distortion with significant alteration and rearrangement of covalent bonding patterns. As a result, parsing back these geometries with Open Babel yields different SMILES strings. Note that all the 6,095 constitutional isomers of \\mathrm { C } _ { 7 } \\mathrm { H } _ { 1 0 } \\mathrm { O } _ { 2 } for which G4MP2 calculations have been performed, passed this geometry consistency check, shown as a flow-chart in Fig. 2."
+    },
+    {
+      "id": "p5_para_blocks_b2",
+      "bbox": [
+        153,
+        190,
+        333,
+        201
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Validation of quantum chemistry results"
+    },
+    {
+      "id": "p5_para_blocks_b3",
+      "bbox": [
+        152,
+        201,
+        554,
+        278
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "All 134k molecules have been modeled using B3LYP/6-31G(2df,p) based DFT. Previously, B3LYP has been validated for several subsets, containing up to a few hundred small molecules. These benchmarks are of limited use since they are not necessarily sufficiently representative for gauging B3LYP’s performance in general. In the case of DFT’s systematic errors this issue is particularly pertinent22. Experimental data assembled in the NIST database is very sparse by comparison to our 1 3 4 \\mathrm { k } organic molecules made up of CHONF atoms. Consequently, we have performed additional benchmark calculations for a subset of 100 randomly selected molecules using high level theories G4MP212, G423, and CBS-QB324,25. { \\mathrm { G } } 4 { \\mathrm { M P } } 2 ^ { 1 2 } \\boldsymbol { \\mathrm { G 4 } } ^ { 2 3 }"
+    },
+    {
+      "id": "p5_para_blocks_b4",
+      "bbox": [
+        152,
+        279,
+        554,
+        399
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The predictive power of the G4MP2 method is widely considered to be on par with experimental uncertainties. For example, comparison to the G3/05 test set26,27 with 454 experimental energies (including enthalpies of formation, ionization potentials, electron affinities, proton affinities, and hydrogen bond energies) of small molecules yields MAE, and RMSE of 1.0, and 1. 5 \\mathrm { k c a l / m o l }., respectively12. For the same properties and molecules, the slightly more accurate, and considerably more expensive method \\boldsymbol { \\mathrm { G 4 } } ^ { 1 2, 2 3 } yields errors of \\mathrm { M A E } { = } 0. 8 \\mathrm { k c a l / m o l }., \\mathrm { R M S E } = 1. 2 \\mathrm { k c a l / m o l }. G4MP2 has been shown to deviate only by 1.4 kcal/mol from 261 bond dissociation enthalpies computed with the highly accurate W1w composite procedure28,29 for the BDE261 data set28. Consequently, we believe these calculations to be sufficiently suitable to validate the quality of the B3LYP energetics predictions. Various resulting deviations are summarized in Table 1. For the 100 molecules, the mean absolute error of B3LYP heats of atomization amounts to no more than 5 \\mathrm { k c a l } / \\mathrm { m o l }."
+    },
+    {
+      "id": "p5_para_blocks_b5",
+      "bbox": [
+        154,
+        408,
+        208,
+        419
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "References"
+    },
+    {
+      "id": "p5_discarded_blocks_b0",
+      "bbox": [
+        40,
+        13,
+        149,
+        25
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "www.nature.com/sdata/"
+    },
+    {
+      "id": "p5_discarded_blocks_b30",
+      "bbox": [
+        39,
+        760,
+        238,
+        770
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "SCIENTIFIC DATA | 1:140022 | DOI: 10.1038/sdata.2014.22"
+    },
+    {
+      "id": "p5_discarded_blocks_b31",
+      "bbox": [
+        547,
+        760,
+        554,
+        767
+      ],
+      "page": 5,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "6"
+    },
+    {
+      "id": "p6_para_blocks_b8",
+      "bbox": [
+        155,
+        164,
+        220,
+        174
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Data Citation"
+    },
+    {
+      "id": "p6_para_blocks_b9",
+      "bbox": [
+        155,
+        175,
+        547,
+        184
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "1. Ramakrishnan, R., Dral, P. O., Rupp, M. & von lilienfeld, O. A. Figshare. http://dx.doi.org/10.6084/m9.figshare.978904 (2014)."
+    },
+    {
+      "id": "p6_para_blocks_b10",
+      "bbox": [
+        155,
+        193,
+        249,
+        204
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Acknowledgements"
+    },
+    {
+      "id": "p6_para_blocks_b11",
+      "bbox": [
+        154,
+        205,
+        554,
+        279
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The authors thank James Stewart and Christof H. Schwab for providing trial licenses for the packages MOPAC and Corina, respectively. The authors are thankful for CPU time at the Universitätsrechenzen- trum, University of Basel. We greatly acknowledge J.-L. Reymond and his group for extensive discussions, ideas, and access to GDB-17 data. This research used resources of the Argonne Leadership Computing Facility at Argonne National Laboratory, which is supported by the Office of Science of the U.S. DOE under contract DE-AC02-06CH11357. Funding from the Swiss National Science foundation is acknowledged (No. PPOOP2 138932)."
+    },
+    {
+      "id": "p6_para_blocks_b12",
+      "bbox": [
+        155,
+        287,
+        257,
+        298
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Author Contributions"
+    },
+    {
+      "id": "p6_para_blocks_b13",
+      "bbox": [
+        155,
+        299,
+        415,
+        311
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "All authors designed and performed research, and wrote the paper."
+    },
+    {
+      "id": "p6_para_blocks_b14",
+      "bbox": [
+        155,
+        319,
+        264,
+        330
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Additional information"
+    },
+    {
+      "id": "p6_para_blocks_b15",
+      "bbox": [
+        155,
+        330,
+        484,
+        341
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "fi  The authors declare no competing financial interests."
+    },
+    {
+      "id": "p6_para_blocks_b16",
+      "bbox": [
+        155,
+        345,
+        553,
+        366
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Ramakrishnan, R. et al. Quantum chemistry structures and properties of 134 kilo How to cite this article:molecules. Sci. Data 1:140022 doi: 10.1038/sdata.2014.22 (2014)."
+    },
+    {
+      "id": "p6_para_blocks_b17",
+      "bbox": [
+        154,
+        371,
+        554,
+        434
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "\\boxed { \\begin{array} { r c l } { \\boxed { \\mathbf { c } \\mathbf { c } } } & { \\boxed { \\mathbf { \\hat { v } } } \\circledast \\boxed { \\mathbf { \\hat { v } } } } \\end{array} } This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in the credit line; if the material is not included under the Creative Commons license, users will need to obtain permission from the license holder to reproduce the material. To view a copy of this license, visit http://creativecommons.org/licenses/ by-nc-sa/4.0/"
+    },
+    {
+      "id": "p6_para_blocks_b18",
+      "bbox": [
+        155,
+        444,
+        553,
+        465
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Metadata associated with this Data Descriptor is available at http://www.nature.com/sdata/ and is released under the CC0 waiver to maximize reuse."
+    },
+    {
+      "id": "p6_discarded_blocks_b0",
+      "bbox": [
+        40,
+        14,
+        148,
+        24
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "www.nature.com/sdata/"
+    },
+    {
+      "id": "p6_discarded_blocks_b19",
+      "bbox": [
+        40,
+        760,
+        238,
+        769
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "SCIENTIFIC DATA | 1:140022 | DOI: 10.1038/sdata.2014.22"
+    },
+    {
+      "id": "p6_discarded_blocks_b20",
+      "bbox": [
+        548,
+        760,
+        553,
+        768
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "7"
+    }
+  ]
+}

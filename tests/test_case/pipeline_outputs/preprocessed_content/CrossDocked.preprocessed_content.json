@@ -1,0 +1,1898 @@
+{
+  "source_name": "CrossDocked",
+  "extract_strategy": "paragraph-level",
+  "record_count": 145,
+  "paper_metadata": {
+    "paper_title": "3D Convolutional Neural Networks and a CrossDocked Dataset for Structure-Based Drug Design",
+    "paper_doi": "10.26434/chemrxiv.11833323.v1",
+    "paper_doi_url": "https://doi.org/10.26434/chemrxiv.11833323.v1",
+    "paper_doi_confidence": 0.7917
+  },
+  "records": [
+    {
+      "id": "p0_para_blocks_b1",
+      "bbox": [
+        45,
+        104,
+        513,
+        192
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "3D Convolutional Neural Networks and a CrossDocked Dataset for Structure-Based Drug Design"
+    },
+    {
+      "id": "p0_para_blocks_b2",
+      "bbox": [
+        46,
+        207,
+        268,
+        221
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Paul Francoeur1, Tomohide Masuda, David R. Koes"
+    },
+    {
+      "id": "p0_para_blocks_b3",
+      "bbox": [
+        47,
+        241,
+        160,
+        253
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "1. University of Pittsburgh"
+    },
+    {
+      "id": "p0_para_blocks_b4",
+      "bbox": [
+        47,
+        274,
+        92,
+        287
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Abstract"
+    },
+    {
+      "id": "p0_para_blocks_b5",
+      "bbox": [
+        46,
+        300,
+        566,
+        639
+      ],
+      "page": 0,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "One of the main challenges in drug discovery is predicting protein-ligand binding affinity. Recently, machine learning approaches have made substantial progress on this task. However, current methods of model evaluation are overly optimistic in measuring generalization to new targets, and there does not exist a standard dataset of sufficient size to compare performance between models. We present a new dataset for structure-based machine learning, the CrossDocked2020 set, with 22.5 million poses of ligands docked into multiple similar binding pockets across the Protein Data Bank and perform a comprehensive evaluation of grid-based convolutional neural network models on this dataset. We also demonstrate how the partitioning of the training data and test data can impact the results of models trained with the PDBbind dataset, how performance improves by adding more, lower-quality training data, and how training with docked poses imparts pose sensitivity to the predicted affinity of a complex. Our best performing model, an ensemble of 5 densely connected convolutional newtworks, achieves a root mean squared error of 1.42 and Pearson R of 0.612 on the affinity prediction task, an AUC of 0.956 at binding pose classification, and a 6 8. 4 \\% accuracy at pose selection on the CrossDocked2020 set. By providing data splits for clustered cross-validation and the raw data for the CrossDocked2020 set, we establish the first standardized dataset for training machine learning models to recognize ligands in non-cognate target structures while also greatly expanding the number of poses available for training. In order to facilitate community adoption of this dataset for benchmarking protein-ligand binding affinity prediction, we provide our models, weights, and the CrossDocked2020 set at https://github.com/gnina/models."
+    },
+    {
+      "id": "p0_discarded_blocks_b0",
+      "bbox": [
+        46,
+        76,
+        123,
+        88
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "header",
+      "text": "20 February 2020"
+    },
+    {
+      "id": "p0_discarded_blocks_b6",
+      "bbox": [
+        46,
+        715,
+        542,
+        741
+      ],
+      "page": 0,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Posted on 20 February 2020 — CC-BY-NC-ND 4.0 — This is a preprint and has not been peer reviewed. Data may be preliminary. — https://doi.org/10.26434/chemrxiv.11833323.v1"
+    },
+    {
+      "id": "p1_para_blocks_b0",
+      "bbox": [
+        35,
+        76,
+        88,
+        90
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Keywords"
+    },
+    {
+      "id": "p1_para_blocks_b1",
+      "bbox": [
+        35,
+        102,
+        577,
+        134
+      ],
+      "page": 1,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Machine Learning, Cross-Docking, Deep Learning, Molecular Docking, Protein-Ligand Binding Affinity, Structure Based Drug Design"
+    },
+    {
+      "id": "p1_discarded_blocks_b2",
+      "bbox": [
+        33,
+        717,
+        557,
+        741
+      ],
+      "page": 1,
+      "block_source": "discarded_blocks",
+      "type": "footer",
+      "text": "Posted on 20 February 2020 — CC-BY-NC-ND 4.0 — This is a preprint and has not been peer reviewed. Data may be preliminary. — https:// doi.org/10.26434/chemrxiv.11833323.v1"
+    },
+    {
+      "id": "p2_para_blocks_b0",
+      "bbox": [
+        78,
+        117,
+        533,
+        224
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "3D Convolutional Neural Networks and a CrossDocked Dataset for Structure-Based Drug Design"
+    },
+    {
+      "id": "p2_para_blocks_b1",
+      "bbox": [
+        129,
+        252,
+        480,
+        268
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Paul G. Francoeur, Tomohide Masuda, and David R. Koes∗"
+    },
+    {
+      "id": "p2_para_blocks_b2",
+      "bbox": [
+        108,
+        289,
+        503,
+        304
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Department of Computational and Systems Biology, University of Pittsburgh"
+    },
+    {
+      "id": "p2_para_blocks_b3",
+      "bbox": [
+        247,
+        325,
+        362,
+        339
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "E-mail: dkoes@pitt.edu"
+    },
+    {
+      "id": "p2_para_blocks_b4",
+      "bbox": [
+        279,
+        367,
+        331,
+        380
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Abstract"
+    },
+    {
+      "id": "p2_para_blocks_b5",
+      "bbox": [
+        97,
+        396,
+        513,
+        724
+      ],
+      "page": 2,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "One of the main challenges in drug discovery is predicting protein-ligand binding affinity. Recently, machine learning approaches have made substantial progress on this task. However, current methods of model evaluation are overly optimistic in measuring generalization to new targets, and there does not exist a standard dataset of sufficient size to compare performance between models. We present a new dataset for structure- based machine learning, the CrossDocked2020 set, with 22.5 million poses of ligands docked into multiple similar binding pockets across the Protein Data Bank and perform a comprehensive evaluation of grid-based convolutional neural network (CNN) models on this dataset. We also demonstrate how the partitioning of the training data and test data can impact the results of models trained with the PDBbind dataset, how performance improves by adding more, lower-quality training data, and how training with docked poses imparts pose sensitivity to the predicted affinity of a complex. Our best performing model, an ensemble of 5 densely connected convolutional networks, achieves a root mean squared error of 1.42 and Pearson R of 0.612 on the affinity prediction task, an AUC of 0.956 at binding pose classification, and a 68.4% accuracy"
+    },
+    {
+      "id": "p2_discarded_blocks_b6",
+      "bbox": [
+        302,
+        740,
+        309,
+        750
+      ],
+      "page": 2,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "1"
+    },
+    {
+      "id": "p3_para_blocks_b0",
+      "bbox": [
+        97,
+        73,
+        513,
+        222
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "at pose selection on the CrossDocked2020 set. By providing data splits for clustered cross-validation and the raw data for the CrossDocked2020 set, we establish the first standardized dataset for training machine learning models to recognize ligands in non- cognate target structures while also greatly expanding the number of poses available for training. In order to facilitate community adoption of this dataset for benchmarking protein-ligand binding affinity prediction, we provide our models, weights, and the CrossDocked2020 set at https://github.com/gnina/models."
+    },
+    {
+      "id": "p3_para_blocks_b1",
+      "bbox": [
+        69,
+        258,
+        179,
+        274
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Introduction"
+    },
+    {
+      "id": "p3_para_blocks_b2",
+      "bbox": [
+        67,
+        297,
+        544,
+        623
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Virtual screening is an important part of the drug discovery pipeline, as it can efficiently evaluate any part of drug-like chemical space. A common approach is to utilize structure- based methods to score potential molecules with respect to the binding site of a given target protein structure to produce a ranked list of hits. ^ \\mathrm { 1 - 5 } The scoring function is responsible for evaluating the correctness of the pose of the molecule in the binding site and predicting its binding affinity. Scoring functions fall into one of three categories: force-field based, _ { 6 - 9 } em- pirical,10,11 or knowledge-based. 12,13 Force-field based methods utilize parameters estimated from experimental and simulated data that aim to model the intermolecular potential en- ergies through bonded and nonbonded terms. 14 Empirical scoring functions are constructed from manually selected interaction terms, such as hydrophobicity and hydrogen bonding, that are parameterized to available data. Knowledge-based methods are constructed from entirely non-physical statistical potentials derived from known protein-ligand complexes. Machine learning (ML) models are a sophisticated sub-class of knowledge-based scoring that exhibit competitive performance. 15–18"
+    },
+    {
+      "id": "p3_para_blocks_b3",
+      "bbox": [
+        67,
+        632,
+        541,
+        718
+      ],
+      "page": 3,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Typically, each of these approaches to scoring rely on predefined features to characterize protein-ligand binding. This overt featurization requirement possibly limits the performance of conventional scoring functions. This limitation can be avoided by using a direct repre- sentation of the protein-ligand structure as the input to a machine learning model. One"
+    },
+    {
+      "id": "p3_discarded_blocks_b4",
+      "bbox": [
+        301,
+        740,
+        309,
+        750
+      ],
+      "page": 3,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "2"
+    },
+    {
+      "id": "p4_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        541,
+        182
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "such representation is a 3D grid (i.e., a 3D ‘picture’ of the complex) where the only features are the choice of atom types and how atom occupancy is represented in the grid. Several recent efforts have demonstrated success combining grid representations with convolutional neural networks (CNNs) 19–23 which allow the model to learn its own representation of the protein-ligand interaction in order to determine what makes a strong binder."
+    },
+    {
+      "id": "p4_para_blocks_b1",
+      "bbox": [
+        67,
+        192,
+        541,
+        445
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Our previous work with CNNs ^ { 1 9 } showed good performance in identifying correct ligand poses, but did not directly predict binding affinity. Successive methods 2 0 { - } 2 2 directly pre- dict the binding affinity. DeepDTA ^ { 2 0 } showed reasonable performance with representations of the input complex consisting of the protein’s sequence and the ligand’s SMILE string. KDeep21 uses a 3D grid of chemical descriptor channels, rather than simply atom identi- ties. Pafnuncy ^ { 2 2 } extends an atom type representation with additional atomic properties such as partial charge, SMARTS patterns, and hybridization among others. Imrie et al. 23 improved on our original work by utilizing densely connected CNNs, 24 transfer learning, target-specific models, and model ensembles to great effect on the DUD-E set. ^ { 2 5 } In addition to these approaches, there have been considerable advancements in utilizing graph-based representations and other ML models to predict protein-ligand binding affinity. 26,27"
+    },
+    {
+      "id": "p4_para_blocks_b2",
+      "bbox": [
+        67,
+        455,
+        541,
+        708
+      ],
+      "page": 4,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Partially inspired by these successes, here we extend our original network ^ { 1 9 } to jointly train for pose selection, i.e. classifying poses as having a low root mean squared deviation (RMSD) to the true crystal pose or not, and affinity prediction, a regression problem. We expect that these two outputs should be related as both are ultimately a function of molecular interac- tions. Machine learning models for pose selection and affinity prediction have largely relied on the PDBbind dataset ^ { 2 8 } which curates the Protein Data Bank for high quality protein- ligand structures with published binding affinities. However, the goal of docking is not to recapitulate the known pose of a ligand with respect to its cognate structure (redocking) but to predict the poses of novel ligands. Here we present a new CrossDocked2020 training set that both augments and expands available data and better mimics the drug discovery process by including ligand poses cross-docked against non-cognate receptor structures as"
+    },
+    {
+      "id": "p4_discarded_blocks_b3",
+      "bbox": [
+        301,
+        740,
+        309,
+        750
+      ],
+      "page": 4,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "3"
+    },
+    {
+      "id": "p5_para_blocks_b0",
+      "bbox": [
+        69,
+        73,
+        367,
+        87
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "well as poses purposely generated to be counterexamples."
+    },
+    {
+      "id": "p5_para_blocks_b1",
+      "bbox": [
+        68,
+        97,
+        544,
+        518
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Additionally, it is important to note that the available data for protein-ligand binding is inherently biased and does not span all of available chemical space. Cleves and Jain 29 looked into the inductive bias present for ligand-based modeling methods and found notable differences between 2D and 3D methods. They also note that the available data is the result of specific human design choices, e.g. drug campaigns for a specific receptor. 29 Xia et al. 30 provides a review of common biases encountered in virtual screening datasets: ‘analogue bias’ (highly similar active compounds), ‘artificial enrichment’ (poor property matching between actives and decoys leading to easier classification), and ‘false negatives’ (assumed decoys that were later experimentally verified to be active). With the recent successes of machine- learning based methods, there has been renewed interest in controlling for the biases in available datasets. ^ \\mathrm { 3 1 - 3 4 } Sieg et al. 31 report that ML-based methods tend to fit to the initial biases of their training data and report on the importance of domain biases. Chen et al. 34 show that there are numerous biases still present in the DUD-E dataset, 35 and that ligand- only models achieve comparable performance to 3D CNNs on DUD-E, despite the lack of receptor to inform the model’s predictions. Lastly, Lopez-del Rio et al. 32 advocate for utilizing clustered cross-validation (CCV) based splits for training, as random splitting is over-optimistic and does not measure the ability of a model to generalize to a new target class, which is highly desirable in a structure-based model."
+    },
+    {
+      "id": "p5_para_blocks_b2",
+      "bbox": [
+        68,
+        527,
+        542,
+        663
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To partially address and measure bias, we evaluate ligand-only models, which are trained without a receptor structure. The performance of these models indicates to what extent models are making predictions from purely cheminformatic information, including analogue bias and artificial enrichment, versus protein-ligand interactions. We also adopt clustered cross-validation on the PDBBind datasets, as well as our CrossDocked2020 set, to more rigorously evaluate generalization error."
+    },
+    {
+      "id": "p5_para_blocks_b3",
+      "bbox": [
+        69,
+        670,
+        541,
+        711
+      ],
+      "page": 5,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In order to assess a grid-based 3D CNN’s ability to predict protein-ligand binding affinity and perform pose selection, we designed a series of experiments. First, in order to help com-"
+    },
+    {
+      "id": "p6_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        544,
+        376
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "pare our method with other approaches, we tested on the PDBBind Core set using a variety of training sets. Next, we evaluated generalization to new targets using a clustered-cross vali- dation analysis of the PDBbind. Additionally, we evaluated the impact of increasing training data by including lower quality structures through analysis of clustered cross-validation splits of the PDBBind Refined set, General set, our CrossDocked2020 set, and a redocked-only sub- set of the CrossDocked2020 set. We also examined the impact on our models of including crossdocked poses, as well as counterexamples, in the CrossDocked2020 training set. We then assess pose sensitivity of our models by examining models trained with a ligand-only version of our training data and different pose selection approaches for affinity prediction. Lastly, we examined how an ensemble of models gives a boost to performance, as well as how a different Dense architecture performs at pose selection and protein-ligand binding affinity prediction. All data splits, trained models, and evaluation scripts are available at https://github.com/gnina."
+    },
+    {
+      "id": "p6_para_blocks_b1",
+      "bbox": [
+        69,
+        411,
+        147,
+        428
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Methods"
+    },
+    {
+      "id": "p6_para_blocks_b2",
+      "bbox": [
+        67,
+        449,
+        541,
+        489
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Here we describe our grid-based 3D CNN model architectures, the construction of our datasets, our training procedure, and our evaluation metrics."
+    },
+    {
+      "id": "p6_para_blocks_b3",
+      "bbox": [
+        69,
+        518,
+        218,
+        533
+      ],
+      "page": 6,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Model Architectures"
+    },
+    {
+      "id": "p6_discarded_blocks_b6",
+      "bbox": [
+        301,
+        740,
+        309,
+        750
+      ],
+      "page": 6,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "5"
+    },
+    {
+      "id": "p7_para_blocks_b2",
+      "bbox": [
+        67,
+        388,
+        544,
+        716
+      ],
+      "page": 7,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We evaluate five distinct CNN model architecture variations shown in Figure 1. All models take a 3D grid of Gaussian-like atom type densities as input that is generated using our libmolgrid CUDA-accelerated library for molecular grid generation. 36 There are 14 ligand atom types and 14 receptor atom types, including distinct types for oxygen/nitrogen hydrogen donor/acceptors and aliphatic/aromatic carbons. A cubic grid with dimension 23.5˚A and 0.5˚A resolution is used. Default 2017 (Def2017) is our originally proposed CNN architecture.19 Default 2018 (Def2018), HiRes Pose, and HiRes Affinity were discovered via an extensive hyper-parameter search where the goal was to maximize performance on clus- tered cross-validated splits of the PDBBind Refined set. The HiRes models were optimized strictly for a specific task and without particular regard to runtime performance, resulting in substantially more parameters (see Table 1). The Def2018 model was chosen based on its combined performance on affinity prediction, pose selection, and evaluation time. Addi- tional details of the semi-automatic hyperparameter search used to discover these models is provided in the Supporting Information. Dense is a densely connected CNN ^ { 2 4 } derived from"
+    },
+    {
+      "id": "p7_discarded_blocks_b3",
+      "bbox": [
+        301,
+        740,
+        309,
+        750
+      ],
+      "page": 7,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "6"
+    },
+    {
+      "id": "p8_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        361,
+        87
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "a model previously used for the virtual screening task. 23"
+    },
+    {
+      "id": "p8_para_blocks_b1",
+      "bbox": [
+        67,
+        97,
+        541,
+        256
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "All models consist of a series of 3D convolutional and/or pooling layers followed by two separate fully connected layers whose outputs are the pose score and affinity prediction. Pose selection (classification) is trained with a logistic loss to distinguish between low RMSD ( \\mathrm { \\check { < } 2 \\check { A } } ) and high RMSD (> 4˚A) poses. Affinity prediction is trained using an L2-like pseudo- Huber loss that is hinged when evaluating high RMSD poses. That is, the model is penalized for predicting both a too low or too high affinity of a low RMSD pose, but only penalized for predicting a too high affinity for a high RMSD pose."
+    },
+    {
+      "id": "p8_para_blocks_b2",
+      "bbox": [
+        67,
+        262,
+        541,
+        350
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Table 2: Composition of the datasets used in this paper. ReDocked2020 and Cross- Docked2020 both have model-generated counterexample. CrossDocked Iteration 0 is the CrossDocked2020 set without any counterexamples added. ReDocked2020 and CrossDocked Only form a non-overlapping partition of CrossDocked2020 into redocked and cross-docked poses. Affinity Data refers to the percentage of poses with associated binding affinities from the PDBbind."
+    },
+    {
+      "id": "p8_para_blocks_b4",
+      "bbox": [
+        69,
+        533,
+        208,
+        548
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "PDBBind Datasets"
+    },
+    {
+      "id": "p8_para_blocks_b5",
+      "bbox": [
+        67,
+        565,
+        541,
+        724
+      ],
+      "page": 8,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Traditionally, machine learning models have been evaluated using the predefined ‘Core’ set as a test set and the remainder of the PDBbind as the training data. As the PDBbind consists of both a curated (Refined) and expansive (General) set, we created several partitions of PDBBind v2016 for training and evaluation purposes: Refined\\Core, General\\Core, CCV Refined, and CCV General. Complexes were discarded if the ligand molecular weight was greater than 1000Da or if the ligand name was ambiguous. Each receptor and ligand was downloaded directly from the PDB as an SDF through the downloadLigandFiles service"
+    },
+    {
+      "id": "p8_discarded_blocks_b6",
+      "bbox": [
+        301,
+        740,
+        309,
+        750
+      ],
+      "page": 8,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "7"
+    },
+    {
+      "id": "p9_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        541,
+        136
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "to avoid ambiguities in bond orders and protonation states present in the full PDB file. The receptor had its water and all atoms identified by the HETATM tag stripped via the ProDy Python package. 37"
+    },
+    {
+      "id": "p9_para_blocks_b1",
+      "bbox": [
+        67,
+        144,
+        541,
+        445
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Docked poses were generated by docking ligands into their cognate receptor with smina. 38 Up to 20 poses were generated per receptor-ligand pair and poses were docked in a box defined using the autobox option with the crystal ligand. Otherwise, default settings were used. In order to increase the likelihood of each complex having a low RMSD pose in the training set while still ensuring that all training poses have the same geometric properties of a docked pose, an energy minimized crystal ligand was included in the training set. The crystal ligand was refined using the UFF force-field ^ { 3 9 } in RDKit,40 which is the same force- field used when generating conformers for docking, and then minimized with respect to the receptor structure using the Vina scoring function, just as with the docked poses. Thus, there are two sets of poses when utilizing the PDBBind data: crystal poses and generated poses. The direct crystal pose is utilized in models trained with the “Crystal” dataset, and the generated poses (e.g. docked, and energy-minimized crystal pose) are utilized in models trained with the “Docked” data."
+    },
+    {
+      "id": "p9_para_blocks_b2",
+      "bbox": [
+        67,
+        456,
+        541,
+        541
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "This filtering process resulted in the Refined set, with 3,805 complexes and 66,953 gen- erated poses, the General set, with 11,324 complexes and 201,839 generated poses, and the Core set, with 280 complexes and 4,618 generated poses. We trained for affinity prediction using the pK reported in the PDBBind. Dataset information is shown in Table 2."
+    },
+    {
+      "id": "p9_para_blocks_b3",
+      "bbox": [
+        67,
+        552,
+        539,
+        639
+      ],
+      "page": 9,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To create splits for clustered cross-validation, clusters were created by grouping together receptors with over 50% sequence similarity or with over 40% sequence similarity and 90% ligand similarity, as computed with RDKit’s ^ { 4 0 } FingerprintMols. Clusters were then randomly assigned to folds for 3-fold cross-validation."
+    },
+    {
+      "id": "p9_discarded_blocks_b4",
+      "bbox": [
+        301,
+        740,
+        309,
+        750
+      ],
+      "page": 9,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "8"
+    },
+    {
+      "id": "p10_para_blocks_b0",
+      "bbox": [
+        69,
+        71,
+        256,
+        87
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "CrossDocked2020 Dataset"
+    },
+    {
+      "id": "p10_para_blocks_b1",
+      "bbox": [
+        67,
+        104,
+        543,
+        406
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The CrossDocked2020 set was generated by downloading the PDB structures specified by Pocketome v17.12. 41 Pocketome groups structures from the PDB based on the similarity of their ligand binding sites, with all identified receptors and ligands forming a “pocket”. Ligands with over 1000Da molecular weight were removed, and structures were stripped of water and aligned to the Pocketome binding sites using ProDy. 37 Ions, as identified by ProDy, were retained and assigned as receptor atoms, unlike with the PDBBind data. The ligands associated with a given pocket were then docked into each receptor assigned to that pocket by Pocketome using smina, 38 as previously described, resulting in a combinatorial expansion of docked poses. Binding data (pK) for the CrossDocked2020 set was taken from PDBBind v2017, where we assumed that a given ligand’s binding affinity would be the same for all receptors of a given pocket. We also assume the aligned co-crystal can be used to evaluate the pose quality of cross-docked ligand structures. As these assumptions are not necessarily valid, the resulting labels are inherently noisier."
+    },
+    {
+      "id": "p10_para_blocks_b2",
+      "bbox": [
+        67,
+        415,
+        542,
+        670
+      ],
+      "page": 10,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Clustered cross-validated sets were generated by grouping pockets into clusters using the ProBiS ^ { 4 2 } algorithm with the z-score parameter set to 3.5. Clusters were randomly assigned to folds for cross-validation. In total, the CrossDocked2020 set contains 13,780 unique ligands, 41.9% of which have binding affinity data, 2,922 pockets, and 18,450 complexes. Note that we grouped this data into complexes labeled by ‘pocket-ligand’ pairs, meaning the same ligand can be found among multiple complexes. The CrossDocked2020 set contains a total of 22,584,102 poses, 11,892,173 of which are counterexamples added through our iterative training set approach (outlined in the next section). A ReDocked subset was created by only including poses where the ligand was docked to its cognate receptor. The ReDocked set contains the same pockets and ligands as the CrossDocked2020 set, but only has 18,369 complexes and 786,960 poses of which 391,137 are counterexamples (see Table 2)."
+    },
+    {
+      "id": "p10_discarded_blocks_b3",
+      "bbox": [
+        301,
+        740,
+        309,
+        750
+      ],
+      "page": 10,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "9"
+    },
+    {
+      "id": "p11_para_blocks_b0",
+      "bbox": [
+        69,
+        71,
+        316,
+        88
+      ],
+      "page": 11,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Iterative Training Set Preparation"
+    },
+    {
+      "id": "p11_para_blocks_b1",
+      "bbox": [
+        67,
+        105,
+        544,
+        431
+      ],
+      "page": 11,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We have shown that an iterative approach to the generation of training data improves the robustness of the trained model. ^ { 4 3 } In this approach, we train a model utilizing all of the available training data and use it to optimize the docked poses from the training data with respect to the newly trained model. This results in poses that the model generally considers to be good. Since we have the true crystal structure, we can identify those poses the model is most challenged by. We update the dataset with poses that scored high (above 0.9) while being more than 2˚A RMSD away from the crystal pose, or scored low (below 0.5) while being less than 2˚A RMSD away from the crystal pose. This provides a set of counterexamples that are specifically designed to confuse the model. ^ { 4 4 } Only unique counterexample poses are added to the training set (a new pose must be more than 0.25˚A RMSD distance from any pose already in the training set). This process was performed twice on the CrossDocked2020 set. Each iteration added fewer poses (Table 2) and the impact of the second iteration did not justify the computational expense of an additional iteration (see Supporting Information for more details)."
+    },
+    {
+      "id": "p11_para_blocks_b2",
+      "bbox": [
+        69,
+        460,
+        212,
+        476
+      ],
+      "page": 11,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Training Procedure"
+    },
+    {
+      "id": "p11_para_blocks_b3",
+      "bbox": [
+        67,
+        492,
+        543,
+        723
+      ],
+      "page": 11,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Models were trained using our custom fork of the Caffe deep learning framework ^ { 4 5 } with libmolgrid integration. ^ { 3 6 } Training examples were randomly shuffled and each training it- eration used a batch size of 50. Batches were balanced with respect to class labels (low RMSD vs high RMSD poses) and examples were stratified with respect their receptor so that targets are sampled uniformly during training regardless of the number of docked poses per a target. Since grids are inherently coordinate frame dependent, input structures were randomly rotated and translated (up to 6 \\mathrm { \\AA } as long as the ligand did not translate outside the box). This data augmentation by pose modification is essential to achieve good performance with grid-based CNNs.19 The stochastic gradient descent (SGD) optimizer with an initial learning rate of 0.01 was used."
+    },
+    {
+      "id": "p11_discarded_blocks_b4",
+      "bbox": [
+        299,
+        740,
+        312,
+        751
+      ],
+      "page": 11,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "10"
+    },
+    {
+      "id": "p12_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        543,
+        304
+      ],
+      "page": 12,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Models were trained utilizing an early stopping criteria that seeks to dynamically reduce the learning rate and terminate training when the model appears to be converging. Early stopping hyperparameters for each training set are provided in the Table S1. Early stopping evaluates the loss of the trained network every 1000 iterations on a sample of the training set. The size of this sample is determined by the percent reduced parameter. The training set is used instead of a test set since we use the same procedure when training on the entire dataset with no held-out information. If there is no reduction in the training loss during the last step when evaluations, then the learning rate is lowered by a factor of 10. We select this parameter so that the network will see the entire training set or 200,000 examples, whichever is smaller, before updating the learning rate. The learning rate is lowered step end cnt times."
+    },
+    {
+      "id": "p12_para_blocks_b1",
+      "bbox": [
+        67,
+        312,
+        542,
+        495
+      ],
+      "page": 12,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "For each dataset, we trained 5 models using 5 different random seeds to assess the vari- ability of model performance. Additionally, for the clustered cross-validated PDBbind data, each seed utilized a different 3-fold split of the data. This was not the case for the Cross- Docked2020 and ReDocked2020 datasets where the 5 different seeds were tested on the same 3-fold split of the data, due to the computational cost and time required to create a split of this much larger dataset. Cross-validated model performance is reported as the average of the three validation sets. We emphasize that validation sets used for reporting performance never overlap with the training set of the model being evaluated."
+    },
+    {
+      "id": "p12_para_blocks_b2",
+      "bbox": [
+        69,
+        524,
+        207,
+        539
+      ],
+      "page": 12,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Evaluation Metrics"
+    },
+    {
+      "id": "p12_para_blocks_b3",
+      "bbox": [
+        67,
+        557,
+        543,
+        716
+      ],
+      "page": 12,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To evaluate pose selection performance we consider both the area under the curve (AUC) of the receiver operating characteristic (ROC) curve and the ‘Top1’ percentage. The AUC indicates how well the model separates low RMSD poses from high RMSD poses overall and provides a measure of inter-target ranking power, while Top1 is the percentage of low-RMSD ( \\mathrm { \\check { < } 2 \\check { A } } ) poses among the top-ranked poses, and is a measure of intra-target ranking power (i.e., how often docking is successful). Although AUC is theoretically unaffected by class im- balance (different numbers of positive and negative examples), the meaning of Top1 depends"
+    },
+    {
+      "id": "p12_discarded_blocks_b4",
+      "bbox": [
+        299,
+        740,
+        312,
+        751
+      ],
+      "page": 12,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "11"
+    },
+    {
+      "id": "p13_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        543,
+        233
+      ],
+      "page": 13,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "significantly on the underlying ratio. If not all complexes have a low RMSD pose, which can happen when evaluating docked poses, the best possible Top1 will be less than 1 0 0 \\%. Additionally, the expected Top1 of a random classifier will vary depending on the percentage of low RMSD poses sampled. To provide context for our Top1 results, we provide the best possible Top1 and the expected performance of random selection. When evaluating cross- docked poses, we consider all docked poses of a ligand across multiple receptor structures as a single set, emulating ensemble docking. 46"
+    },
+    {
+      "id": "p13_para_blocks_b1",
+      "bbox": [
+        67,
+        240,
+        541,
+        445
+      ],
+      "page": 13,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "To evaluate affinity prediction, we must first select which docked pose of a ligand to evaluate. Unless stated otherwise, we select a pose for a given complex (receptor:ligand for PDBBind, or pocket:ligand for Pocketome) by taking the pose with the highest pose score (the same pose used to generate the ‘Top1’ statistic) or best Vina score (if evaluating the Vina scoring function). The predicted affinity of this pose is then used to calculate the Pearson’s R and root mean squared error (RMSE) with the experimental affinity in pK units. We also analyzed the effect of selecting the pose with the highest predicted affinity, the best pose (lowest RMSD to the crystal), the worst scoring pose, or a random pose on affinity prediction."
+    },
+    {
+      "id": "p13_para_blocks_b2",
+      "bbox": [
+        67,
+        455,
+        542,
+        518
+      ],
+      "page": 13,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "As a baseline, we evaluate poses using the Autodock Vina ^ { 4 7 } scoring function. For affinity prediction comparisons we convert the Vina score, which is in units of kcal/mol, to pK units using the formula"
+    },
+    {
+      "id": "p13_para_blocks_b3",
+      "bbox": [
+        254,
+        525,
+        358,
+        544
+      ],
+      "page": 13,
+      "block_source": "para_blocks",
+      "type": "interline_equation",
+      "text": "p K = - \\log_ {1 0} (e ^ {\\frac {v i n a}{T \\cdot R}})"
+    },
+    {
+      "id": "p13_para_blocks_b4",
+      "bbox": [
+        69,
+        561,
+        496,
+        576
+      ],
+      "page": 13,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": ". Where T = 2 9 5 \\mathrm { K } and R = 1. 9 8 7 2 0 \\cdot 1 0 ^ { - 3 } \\mathrm { k c a l \\ m o l ^ { - 1 } K ^ { - 1 } } is the ideal gas constant."
+    },
+    {
+      "id": "p13_para_blocks_b5",
+      "bbox": [
+        69,
+        613,
+        135,
+        628
+      ],
+      "page": 13,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Results"
+    },
+    {
+      "id": "p13_para_blocks_b6",
+      "bbox": [
+        67,
+        651,
+        543,
+        716
+      ],
+      "page": 13,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In order to compare our models with previously published work, we first evaluate our models trained on the PDBBind (with the Core set removed) and tested on the Core set (see Table 3). We then show the benefits of training and evaluating on larger and more sophisticated"
+    },
+    {
+      "id": "p13_discarded_blocks_b7",
+      "bbox": [
+        299,
+        740,
+        312,
+        751
+      ],
+      "page": 13,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "12"
+    },
+    {
+      "id": "p14_para_blocks_b6",
+      "bbox": [
+        67,
+        397,
+        541,
+        460
+      ],
+      "page": 14,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "datasets, while evaluating how well models generalize across different datasets. We also evaluate ligand-only models, model ensembles, and our computationally expensive Dense model."
+    },
+    {
+      "id": "p14_para_blocks_b7",
+      "bbox": [
+        69,
+        489,
+        515,
+        507
+      ],
+      "page": 14,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Training on docked poses has little effect on affinity prediction"
+    },
+    {
+      "id": "p14_para_blocks_b8",
+      "bbox": [
+        67,
+        522,
+        541,
+        681
+      ],
+      "page": 14,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We consider the effect of using docked poses versus crystal poses for affinity prediction using the PDBbind Refined\\Core set and testing on Core. We trained on two versions of this data: one with only the crystal poses, Crystal, and another with only docked poses, Docked. When training with Crystal the pose score layer of the model is omitted and the only loss computed is the L2-like loss of affinity prediction. The Docked set includes both low ( < 2 \\mathrm { \\AA } ) and high ( \\mathrm { > 2 A } ) RMSD poses where the high RMSD poses are trained using a hinge loss as described in the Methods."
+    },
+    {
+      "id": "p14_para_blocks_b9",
+      "bbox": [
+        86,
+        690,
+        541,
+        705
+      ],
+      "page": 14,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Affinity prediction performance on these two sets, as measured by Pearson’s R, is shown"
+    },
+    {
+      "id": "p14_discarded_blocks_b10",
+      "bbox": [
+        299,
+        739,
+        312,
+        751
+      ],
+      "page": 14,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "13"
+    },
+    {
+      "id": "p15_para_blocks_b2",
+      "bbox": [
+        67,
+        262,
+        541,
+        564
+      ],
+      "page": 15,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "in Figure 2. RMSE performance is provided in Figure S7. All four models achieve comparable performance on both the Crystal and Docked datasets, with average R values in the range of 0.72 to 0.75. This shows that the inclusion of docked poses does not reduce affinity prediction performance, despite the presence of high RMSD poses. We also demonstrate that models trained on the Crystal dataset and evaluated on the Docked dataset, and vice versa, display only minimal differences in performance. This indicates these models are insensitive to small perturbations of ligand positions. In other words, a low RMSD pose is scored similarly to a crystal pose. This stands in contrast to the performance of the empirical AutoDock Vina scoring function, which performed particularly poorly on the Crystal data. This is due to several crystal structures with short intermolecular distances, resulting in a large repulsion term. Vina does significantly better predicting the affinity of the low RMSD docked poses, which are all at local minima with respect to the Vina scoring function and so do not have these artifacts."
+    },
+    {
+      "id": "p15_para_blocks_b3",
+      "bbox": [
+        69,
+        594,
+        474,
+        612
+      ],
+      "page": 15,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Extensive hyperparameter tuning yielded limited benefit"
+    },
+    {
+      "id": "p15_para_blocks_b4",
+      "bbox": [
+        67,
+        628,
+        541,
+        715
+      ],
+      "page": 15,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In Figure 2 the hyperparameter optimized models behave similarly to the Def2017 model. In successive analyses we find that the hyperparameter optimized models generally exhibit a modest performance improvement relative to the original Default 2017 model. The HiRes models are the best at the task and dataset (Refined) they were optimized for, but this pat-"
+    },
+    {
+      "id": "p15_discarded_blocks_b5",
+      "bbox": [
+        299,
+        740,
+        312,
+        751
+      ],
+      "page": 15,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "14"
+    },
+    {
+      "id": "p16_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        543,
+        304
+      ],
+      "page": 16,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "tern is not conserved across different training and test sets. This suggests these models may have been selected based on their ability to overfit a specific training regime. The consider- ation of model complexity and run-time performance in the selection of Def2018 may have had the effect of regularizing the hyperparameter search as this model is consistently close to the best model in all the evaluations. As all four model demonstrate similar trends and the Def2018 model generally performs best, for the remaining evaluations we present results only for the Def2018 model, with evaluations for all four models available in Figures S8, S9, S10, S12, and S13. The limited improvement achieved via hyperparameter search with these models motivated the evaluation of a substantially different network architecture, the Dense model, which we evaluate in Figure 11."
+    },
+    {
+      "id": "p16_para_blocks_b6",
+      "bbox": [
+        69,
+        580,
+        433,
+        597
+      ],
+      "page": 16,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Training on docked poses increases pose sensitivity"
+    },
+    {
+      "id": "p16_para_blocks_b7",
+      "bbox": [
+        67,
+        613,
+        543,
+        723
+      ],
+      "page": 16,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "As training on docked poses has little effect on affinity prediction (Figure 2), we sought to evaluate how sensitive affinity prediction is to the choice of pose selected for evaluation. We evaluated 5 different pose selection methods: Best (selecting the pose with the lowest RMSD to the crystal pose), CNNscore (selecting the pose with the highest predicted CNNscore, the default), CNNaffinity (selecting the pose with the highest predicted affinity), Random"
+    },
+    {
+      "id": "p16_discarded_blocks_b8",
+      "bbox": [
+        299,
+        740,
+        312,
+        750
+      ],
+      "page": 16,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "15"
+    },
+    {
+      "id": "p17_para_blocks_b2",
+      "bbox": [
+        68,
+        260,
+        541,
+        370
+      ],
+      "page": 17,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "(selecting a random pose), and Worst (selecting the pose with the highest RMSD to the crystal pose). Figure 3 shows the results of this analysis for the Def2018 model trained with either the Refined\\Core Crystal set or the Refined\\Core Docked set and tested on the Core set made up of docked poses. Note that Crystal trained models do not generate a pose score (CNNscore) since they are not trained for this task."
+    },
+    {
+      "id": "p17_para_blocks_b3",
+      "bbox": [
+        68,
+        380,
+        541,
+        705
+      ],
+      "page": 17,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "As the quality of the selected pose decreases, both the correlation and RMSE performance of affinity prediction worsens. This effect is more pronounced for the Docked trained models, and the impact on RMSE is particularly notable. With the Docked trained models, high RMSD poses are assigned significantly lower affinity predictions on average, so that while some correlation is retained (Figure S11), the RMSE increases significantly. Interestingly, while using the highest RMSD pose reduces affinity prediction performance, the Crystal trained Def2018 model still achieves an R of 0.60 compared to 0.70 with the best possible pose. This suggests the model is making minimal use of protein-ligand interactions in making its affinity prediction. In contrast, models trained on Docked poses are more pose sensitive. Not only does affinity prediction quality better correlate with pose quality (Figure 3), the affinity prediction by itself is significantly better at selecting low RMSD poses. This is shown in Figure 4 where the CNNaffinity selection is only 43% successful at selecting a low RMSD pose when trained on Crystal poses compared to the 68% success rate of this selection method using the Docked trained model."
+    },
+    {
+      "id": "p17_discarded_blocks_b4",
+      "bbox": [
+        299,
+        740,
+        312,
+        751
+      ],
+      "page": 17,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "16"
+    },
+    {
+      "id": "p18_para_blocks_b7",
+      "bbox": [
+        68,
+        300,
+        541,
+        345
+      ],
+      "page": 18,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Expanding training data with PDBbind General improves perfor- mance"
+    },
+    {
+      "id": "p18_para_blocks_b8",
+      "bbox": [
+        68,
+        363,
+        541,
+        521
+      ],
+      "page": 18,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The PDBbind Refined set is filtered from the PDBbind General set to exclude complexes where there are concerns about the quality of the structure or the binding data. 48 In order to investigate the effect of adding more, but lower quality, training data on predicting the Core set, we compare models trained using PDBbind Refined\\Core to those trained using PDBbind General\\Core in Figure 5. For all models and metrics, training on PDBbind General improves Core set predictions, suggesting the quality controls used to create the Refined set may be overly strict for the purposes of training machine learning models."
+    },
+    {
+      "id": "p18_para_blocks_b9",
+      "bbox": [
+        68,
+        552,
+        541,
+        597
+      ],
+      "page": 18,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Clustered cross-validation reveals Core set evaluations are overly optimistic"
+    },
+    {
+      "id": "p18_para_blocks_b10",
+      "bbox": [
+        68,
+        614,
+        541,
+        701
+      ],
+      "page": 18,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We compare the performance of models trained on the PDBbind General set and tested on the Core set with models trained and evaluated using 3 fold clustered cross-validation of the entire PDBbind General set in Figure 6. For each of our three metrics, the clustered cross-validated models perform substantially worse. Pearson R drops from 0.78 to 0.56, AUC"
+    },
+    {
+      "id": "p18_discarded_blocks_b11",
+      "bbox": [
+        299,
+        739,
+        312,
+        750
+      ],
+      "page": 18,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "17"
+    },
+    {
+      "id": "p19_para_blocks_b7",
+      "bbox": [
+        67,
+        347,
+        542,
+        627
+      ],
+      "page": 19,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "from 0.94 to 0.89, and Top1 from 0.77 to 0.62. This drop is not due to the reduced size of the training set in each of the cross-validation folds, as these sets are still substantially larger than the PDBbind Refined set (Table 2), and yet the clustered cross-validation metrics are also substantially worse than Refined set performance (Figure 5). As clustered cross-validation measures the performance of models on new target classes, the most likely explanation for this performance difference is that testing on the Core set is a poor measure of a model’s ability to generalize. The Core set is embedded in the same chemical and target space as the Refined/General set by design, and, by virtue of its intentionally reduced size, only samples a portion of the full protein-ligand landscape. Furthermore, the Core set is constructed so there are low/medium/high affinity examples for each target class. This results in a distinctly different distribution of affinity values that produces artificially high correlations of affinity prediction performance (as shown in Figure 6)."
+    },
+    {
+      "id": "p19_discarded_blocks_b8",
+      "bbox": [
+        299,
+        740,
+        312,
+        750
+      ],
+      "page": 19,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "18"
+    },
+    {
+      "id": "p20_discarded_blocks_b7",
+      "bbox": [
+        299,
+        739,
+        312,
+        750
+      ],
+      "page": 20,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "19"
+    },
+    {
+      "id": "p21_para_blocks_b0",
+      "bbox": [
+        69,
+        71,
+        536,
+        89
+      ],
+      "page": 21,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Expanding training data beyond PDBbind improves performance"
+    },
+    {
+      "id": "p21_para_blocks_b1",
+      "bbox": [
+        67,
+        104,
+        543,
+        430
+      ],
+      "page": 21,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Motivated by the improved performance of the larger, but lower quality, PDBbind General set, and with the goal of training models that are appropriate to use in prospective docking studies, we created the even larger CrossDocked2020 set (Table 2). The CrossDocked2020 set is greatly expanded by including cross-docked poses, by including complexes that lack affinity data, and by including counterexamples. For a more apt comparison to the PDBbind datasets, we also consider models trained only on the ReDocked2020 subset when evaluating clustered cross-validation performance. As shown in Figure 7, as more redocked poses are added, performance increases for all metrics. Notably, affinity prediction performance in- creases despite the inclusion of complexes without affinity data, which are omitted from the loss calculation. However, we caution that as the underlying datasets are different, and it isn’t possible to definitively conclude that the improvement is due to the volume of data. In fact, Vina also sees a significant improvement on the ReDocked2020 dataset. Nonetheless, it is reassuring that expanding the dataset with additional redocked poses does not reduce performance, despite the minimal filtering applied."
+    },
+    {
+      "id": "p21_para_blocks_b2",
+      "bbox": [
+        67,
+        439,
+        541,
+        596
+      ],
+      "page": 21,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "As expected, pose selection performance on the full CrossDocked2020 set is substantially reduced. Cross-docked poses are inherently noisier and there are many more poses to select from. This results in a more challenging task. However, it is also a more realistic assessment of a model’s performance in a prospective docking experiment, and the drop in docking accuracy for the CNN model is less than that exhibited by Vina. Interestingly, affinity prediction performance is not affected by the inclusion of cross-docked poses in the training set."
+    },
+    {
+      "id": "p21_para_blocks_b3",
+      "bbox": [
+        69,
+        628,
+        419,
+        643
+      ],
+      "page": 21,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Training on cross-docked poses has mixed results"
+    },
+    {
+      "id": "p21_para_blocks_b4",
+      "bbox": [
+        67,
+        661,
+        539,
+        723
+      ],
+      "page": 21,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In order to assess the impact of training with cross-docked poses, we trained models us- ing both the full CrossDocked2020 dataset and the ReDocked2020 subset and evaluated both of them using the CrossDocked2020, ReDocked2020, and CrossDocked Only (CDOnly)"
+    },
+    {
+      "id": "p21_discarded_blocks_b5",
+      "bbox": [
+        298,
+        740,
+        312,
+        751
+      ],
+      "page": 21,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "20"
+    },
+    {
+      "id": "p22_para_blocks_b9",
+      "bbox": [
+        67,
+        374,
+        541,
+        654
+      ],
+      "page": 22,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "datasets. The same clustered cross-validation train/test splits were used in all cases, but with different subsets of the full CrossDocked2020 set. As shown in Figure 8, models trained using cross-docked poses have comparable performance to models trained on redocked poses in all our metrics. Both models exhibit the same trend of slightly worse performance as the test set gets more challenging through the inclusion of a larger percentage of cross-docked (i.e., imperfect) poses. Surprisingly, there is no clear advantage to training on cross-docked poses, even when evaluating only cross-docked poses. The difference in Pearson R between models is not statistically significant ( p > 0. 0 5, Student’s t-test), and the CrossDocked2020 trained model has a slightly better AUC and slightly worse Top1 than the ReDocked2020 model. This may be due to a large degree of structural similarity, so that many cross-docked poses are indistinguishable from redocked poses. It may also be the case that the lower quality cross-docked poses are negatively impacting model performance."
+    },
+    {
+      "id": "p22_discarded_blocks_b10",
+      "bbox": [
+        298,
+        740,
+        311,
+        750
+      ],
+      "page": 22,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "21"
+    },
+    {
+      "id": "p23_discarded_blocks_b9",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 23,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "22"
+    },
+    {
+      "id": "p24_para_blocks_b9",
+      "bbox": [
+        69,
+        401,
+        509,
+        418
+      ],
+      "page": 24,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Counterexamples improve model performance and robustness"
+    },
+    {
+      "id": "p24_para_blocks_b10",
+      "bbox": [
+        68,
+        434,
+        543,
+        639
+      ],
+      "page": 24,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The CrossDocked2020 set included two iterations of counterexample generation. To eval- uate the influence of these counterexample poses, we consider models trained using our initial “Iteration 0” CrossDocked2020 set, without any counterexamples, and our full Cross- Docked2020 set, “Iteration 2” in Figure 9. Models trained without counterexamples perform worse than random pose selection when evaluated on the full set, which is expected since a more than half of the poses (Table 2) are specifically selected to confuse the initial model. Encouragingly, models trained on the full set exhibit slight performance improvements in affinity prediction and Top1 when evaluated on the initial set, further indicating that the inclusion of additional data is beneficial."
+    },
+    {
+      "id": "p24_discarded_blocks_b11",
+      "bbox": [
+        298,
+        740,
+        312,
+        751
+      ],
+      "page": 24,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "23"
+    },
+    {
+      "id": "p25_para_blocks_b0",
+      "bbox": [
+        69,
+        71,
+        541,
+        88
+      ],
+      "page": 25,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Ligand-only information is a significant factor in affinity prediction"
+    },
+    {
+      "id": "p25_para_blocks_b1",
+      "bbox": [
+        68,
+        104,
+        541,
+        358
+      ],
+      "page": 25,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The expectation in training a structure-based model is that its output is primarily a function of protein-ligand interactions, as is the case with classical scoring functions. However, recent work ^ { 3 1, 3 4 } demonstrated that ligand-only, cheminformatic information can explain much of the performance of structure-based machine learning methods. We investigate this effect in Figure 10 (General set) and Figure S14 (CrossDock). Consistent with previously reported results, models trained without any receptor information still achieve a significant correla- tion in affinity prediction, although there is a significant decrease in the average Pearson’s correlation coefficient, with the PDBbind General set decreasing from from 0.56 to 0.52 and the CrossDocked2020 set from 0.58 to 0.49. As expected, since pose selection is inherently a function of the pose of the ligand relative to the receptor, models trained without a receptor have a Top1 metric equal to random performance."
+    },
+    {
+      "id": "p25_para_blocks_b2",
+      "bbox": [
+        68,
+        368,
+        542,
+        718
+      ],
+      "page": 25,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Models trained with a receptor exhibited close to random AUCs and substantially reduced correlations when evaluated on the ligand-only test set. However, surprisingly, the AUC of ligand-only models is significantly higher than the expected 0.5 of a random classifier, with the PDBbind General trained model exhibiting an AUC of 0.59. As there is no receptor, this non-random performance must be due to differences in ligand conformation or a general cheminformatic descriptor. Scoring poses using their internal energy, as calculated by the UFF force field, classified poses from the General set with an AUC of 0.55 (Figure S15). This suggests that ligand strain may provide some signal into the quality of a docked pose, but does not fully explain our ligand-only models’ performance. We also evaluated using a 2D-only Morgan fingerprint of the molecule with a linear regression model, which resulted in an AUC of 0.60 on the General set, matching the performance of our ligand-only model. As fingerprints are independent of ligand conformation, this result is achieved despite different poses of the same ligand producing identical scores. The reason this does not result in an AUC of 0.5 is that not all ligands have the same percentage of low RMSD poses. For example, rigid molecules that bind to fully enclosed protein pockets have fewer high RMSD poses, as"
+    },
+    {
+      "id": "p25_discarded_blocks_b3",
+      "bbox": [
+        298,
+        740,
+        312,
+        750
+      ],
+      "page": 25,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "24"
+    },
+    {
+      "id": "p26_para_blocks_b9",
+      "bbox": [
+        68,
+        395,
+        541,
+        506
+      ],
+      "page": 26,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "the steric constraints of the system prevent them from being sampled during docking. It appears the model can identify these ‘highly dockable’ chemotypes resulting in the non- random AUC. Since Top1 strictly evaluates ordering of the poses of the same ligand, unlike AUC which evaluates pose ordering across the entire dataset, it is not affected by this source of artificial enrichment. See the Supporting Information for additional analysis of this effect."
+    },
+    {
+      "id": "p26_para_blocks_b10",
+      "bbox": [
+        68,
+        535,
+        523,
+        552
+      ],
+      "page": 26,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Dense models improve pose selection but not affinity prediction"
+    },
+    {
+      "id": "p26_para_blocks_b11",
+      "bbox": [
+        68,
+        568,
+        541,
+        704
+      ],
+      "page": 26,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Finally, we evaluate our computationally demanding Dense model on the CrossDocked2020 dataset in Figure 11. The Dense model has nearly twice as many parameters as Def2018 and takes ten times as long to evaluate (Table 1). This extra computation enables a sig- nificant improvement in pose selection performance, with an average Top1 percentage on the CrossDocked2020 set of 61.5% compared to 53.7% for the Def2018 model. Interestingly, individual models perform worse at affinity prediction, with an average R of 0.55 compared"
+    },
+    {
+      "id": "p26_discarded_blocks_b12",
+      "bbox": [
+        298,
+        740,
+        312,
+        750
+      ],
+      "page": 26,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "25"
+    },
+    {
+      "id": "p27_para_blocks_b0",
+      "bbox": [
+        69,
+        73,
+        182,
+        85
+      ],
+      "page": 27,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "to 0.58 with Def2018."
+    },
+    {
+      "id": "p27_para_blocks_b3",
+      "bbox": [
+        69,
+        323,
+        402,
+        341
+      ],
+      "page": 27,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "An ensemble of models improves performance."
+    },
+    {
+      "id": "p27_para_blocks_b4",
+      "bbox": [
+        68,
+        356,
+        544,
+        563
+      ],
+      "page": 27,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Typically training an ensemble of deep learning models results in a small performance gain. This is indeed the case for our models, as shown in Table 4 and Figure 11. The ensemble model predicts the average of the five individual models, each of which was trained using a different random seed on the same training set. In all cases the ensemble is equal or superior to the average performance of the individual models. Smaller training sets tend to benefit more from the use of an ensemble than the larger datasets, with the notable exception of the Dense model, which had the best gains via an ensemble approach. Our best performance overall is achieved with an ensemble of Dense models, which has a Top1 of 0.684 and R of 0.612 on the CrossDocked2020 set, compared to 0.413 and 0.419 respectively for Vina."
+    },
+    {
+      "id": "p27_para_blocks_b5",
+      "bbox": [
+        69,
+        597,
+        162,
+        615
+      ],
+      "page": 27,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Discussion"
+    },
+    {
+      "id": "p27_para_blocks_b6",
+      "bbox": [
+        68,
+        637,
+        543,
+        723
+      ],
+      "page": 27,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We have presented several grid-based CNN model architectures for affinity prediction and pose selection and trained and evaluated them using a variety of datasets. The 3D grid representation has the advantage that it does not require overt featurization (although the inclusion of additional chemical information may improve performance ^ { 2 1 } ) and, since a CNN"
+    },
+    {
+      "id": "p27_discarded_blocks_b7",
+      "bbox": [
+        298,
+        740,
+        312,
+        751
+      ],
+      "page": 27,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "26"
+    },
+    {
+      "id": "p28_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        543,
+        232
+      ],
+      "page": 28,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "is differentiable, poses can be optimized with respect to the model using standard optimiza- tion techniques. Our models exhibit competitive performance relative to similar methods (Table 3), although an exact comparison is complicated by differences in test set selection, even when the same PDBbind Core set is used. We substantially outperform a popular em- pirical scoring function, AutoDock Vina. When evaluated on cross-docked poses, our best model successfully selects a low RMSD pose as its best pose 65% more often than Vina (0.684 Top1 vs. 0.413)."
+    },
+    {
+      "id": "p28_para_blocks_b1",
+      "bbox": [
+        67,
+        240,
+        544,
+        567
+      ],
+      "page": 28,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "Consistent with conventional wisdom that machine learning models struggle to extrap- olate beyond the domain they are trained for, we have shown the difficulty these models have generalizing. Models trained to predict binding affinity using only crystal structures will struggle to correctly select low RMSD docked poses (Figure 4), despite performing well on crystal poses (Figure 2). Using Docked poses and jointly training with pose selection does not improve affinity prediction performance (Figure 2), but it does make the affinity prediction model more pose sensitive (Figure 3). Models trained with docked poses can per- form well at the pose selection task as long as poses are generated using the same method as during training. However, if the model is integrated into the sampling strategy of a typical docking routine and is driving the generation of new poses, it will likely fail unless it is iter- atively trained with counterexamples generated by this sampling strategy (Figure 9). This strongly cautions that the performance of models trained using crystal poses and affinity prediction in truly prospective structure-based drug discovery efforts may fall far short of what is expected from validation set performance."
+    },
+    {
+      "id": "p28_para_blocks_b2",
+      "bbox": [
+        67,
+        575,
+        543,
+        711
+      ],
+      "page": 28,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "A significant trend across all our evaluations is that expanding the training set, both with more data and with more diverse representations of the underlying data, expands the domain of applicability of the model and makes it more robust to variations in the construction of the input (e.g., docked vs. crystal or redocked vs. cross-docked poses). We believe our CrossDocked2020 dataset provides a close approximation of the desired domain of a general- purpose model for structure-based drug design. Importantly, although the set is large, with"
+    },
+    {
+      "id": "p28_discarded_blocks_b3",
+      "bbox": [
+        298,
+        740,
+        312,
+        751
+      ],
+      "page": 28,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "27"
+    },
+    {
+      "id": "p29_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        543,
+        208
+      ],
+      "page": 29,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "more than 22 million protein-ligand poses, every ligand is associated with an experimental structure so labels can be accurately assigned (modulo inconsistencies introduced by cross- docking). However, we suspect even CrossDocked2020 trained models would struggle if presented with ligand poses whose geometries were optimized using a different force field or were docked with a different algorithm. Care should be taken to ensure the prospective application of a model matches as closely as possible to the training domain."
+    },
+    {
+      "id": "p29_para_blocks_b1",
+      "bbox": [
+        67,
+        216,
+        542,
+        591
+      ],
+      "page": 29,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We have similar concerns about the generalizability of affinity prediction. The substan- tial performance drop when evaluating affinity prediction using clustered cross-validation compared to the Core set (Figure 6), the minimal importance of the receptor structure (Fig- ure 10), and the relative success of affinity prediction even using high RMSD poses (Figure 3) strongly suggest these models will not generalize well to new chemotypes. Since it is not pos- sible to augment affinity training sets to the same degree as when training for pose selection, where additional poses can be generated and labeled, expanding the domain of applicability of structure-based affinity prediction models remains an open challenge. One possibility is to use binding affinity data from ligands without a known structure. However, previously we have shown that training models on such data by simply using the top-ranked docked poses results in entirely pose-insensitive (i.e. cheminformatic) models. 19 A more careful process for generating putative ligand poses, such as template-based docking, ^ { 4 9 } may yield better results. Alternatively, a different input representation, model architecture, or training regime might force a model to only predict using protein-ligand interaction information, 50 although it is not clear this necessarily results in a more generalizable model as ligand-only information is embedded in protein-ligand interaction information."
+    },
+    {
+      "id": "p29_para_blocks_b2",
+      "bbox": [
+        67,
+        599,
+        543,
+        711
+      ],
+      "page": 29,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We find there are several subtleties involved in training and evaluating these models. We were surprised to see a better than random AUC on pose selection using ligand-only models. Unlike affinity prediction, where cheminformatic models are routinely successful, pose selection seems like it should be entirely dependent on the receptor structure, and there should be no relevant information available from the ligand alone. This is in part due to"
+    },
+    {
+      "id": "p29_discarded_blocks_b3",
+      "bbox": [
+        298,
+        740,
+        312,
+        751
+      ],
+      "page": 29,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "28"
+    },
+    {
+      "id": "p30_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        544,
+        571
+      ],
+      "page": 30,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "the construction of the training set. Some ligands had a higher percentage of low RMSD poses than others so a model can learn a ‘dockablity’ index for each ligand. This may be a useful prior to learn since ligands that are inherently more easy to dock, e.g. rigid ligands, will be scored more confidently, but, if desired, the effect should be able to be eliminated by resampling the training set so that every ligand has the same ratio of low to high RMSD poses. This effect is also due to the use of AUC as a metric, which measures how well a classifier separates positive from negative poses across the entire set of ligands. Typically, when docking, the goal is to correctly rank poses for the same ligand, and comparing the scores of different ligands is irrelevant. This intra-target ligand ranking is precisely what the Top1 metric measures and is a better representation of docking performance. Unfortunately, the significance of both the AUC and Top1 metrics is highly dependent on the construction of the test set. For example, although a random classifier has an expected AUC of 0.5, its Top1 will depend on the average fraction of low RMSD poses available for each ligand. Conversely, expanding the set with trivial-to-predict high RMSD poses (e.g., ligand poses that don’t interact with the protein or overlap it completely) will artificially increase the AUC while leaving the Top1 metric unchanged. Thus, for pose selection, precise comparisons between methods can only be made if the identical test set is used. As an example of the difficulty in comparing pose selection performance, consider the PDBbind-based evaluation of the graph-based model of Lim et al. 26. This model achieves an AUC of 0.968, which is higher than any of our PDBbind evaluations, but also exhibits a Top1 of less than 50%, which is substantial lower than our worse Top1 PDBbind statistic (77%, Figure 5)."
+    },
+    {
+      "id": "p30_para_blocks_b1",
+      "bbox": [
+        67,
+        575,
+        550,
+        711
+      ],
+      "page": 30,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "In an effort to help standardize pose selection evaluations of structure-based machine learning models, we provide all of our training and test sets (Table 2) both as standard SDF/PDB files and in a custom ‘molcache’ format that can be efficiently used via libmolgrid 36 (https://github.com/gnina/libmolgrid). Our recommendation is that practitioners train and evaluate using the full CrossDocked2020 set, as this best emulates real-world usage. How- ever, if this is too computationally demanding, the ReDocked and PDBbind based sets are"
+    },
+    {
+      "id": "p30_discarded_blocks_b2",
+      "bbox": [
+        298,
+        740,
+        312,
+        751
+      ],
+      "page": 30,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "29"
+    },
+    {
+      "id": "p31_para_blocks_b0",
+      "bbox": [
+        67,
+        72,
+        541,
+        422
+      ],
+      "page": 31,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "also available. Future work will explore strategic downsampling of the CrossDocked2020 set. Note that the purpose of our CrossDocked2020 set is orthogonal to cross-docking benchmark datasets ^ { 5 1 } as the goal is not to evaluate docking algorithms, but to provide a standard set of already generated poses for training, evaluating, and comparing machine learning models. In all cases, the clustered cross-validation train/test splits should be used, as we have shown (Figure 6) that using PDBbind Core as a test set results in an over-optimistic evaluation of performance on new targets. We do not expect our datasets and splits to be appropriate for every task. For example, our clustered cross-validation splits primarily use target identity for creating clusters, since our primary concern is the ability of models to generalize to new targets, but this may result in an undesirable amount of ligand similarity between train and test sets for some applications. We also purposely retain unequal ratios of low to high RMSD poses among ligands, resulting in a ligand-specific ‘dockability’ prior. Nonetheless, our hope is that a standard dataset for structure-based machine learning will aid the development of more effective models while also illuminating additional improvements that are needed in such a dataset."
+    },
+    {
+      "id": "p31_para_blocks_b1",
+      "bbox": [
+        67,
+        431,
+        541,
+        639
+      ],
+      "page": 31,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "We have shown that 3D CNN models can substantially outperform a conventional empir- ical scoring function (Vina) at affinity prediction and pose selection, but do not necessarily generalize beyond the domain they are trained on. To partially address this issue and to pro- vide a resource for structure-based machine learning models, we created the CrossDocked2020 set of more than 22 million poses. This dataset better approximates the domain of prospec- tive structure-based drug design where a ligand is docked against a non-cognate structure. We have deployed models trained on the entire CrossDocked2020 set within the latest ver- sion of our open source gnina (https://github.com/gnina) deep learning framework for molecular docking so they can be easily used for pose scoring and minimization."
+    },
+    {
+      "id": "p31_discarded_blocks_b2",
+      "bbox": [
+        298,
+        740,
+        312,
+        750
+      ],
+      "page": 31,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "30"
+    },
+    {
+      "id": "p32_para_blocks_b0",
+      "bbox": [
+        69,
+        69,
+        226,
+        88
+      ],
+      "page": 32,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "Acknowledgement"
+    },
+    {
+      "id": "p32_para_blocks_b1",
+      "bbox": [
+        67,
+        108,
+        541,
+        148
+      ],
+      "page": 32,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "The authors thank Matthew Ragoza, Jocelyn Sunseri, Jonathan King, and Andrew McNutt for their insightful contributions during the preparation of this manuscript."
+    },
+    {
+      "id": "p32_para_blocks_b2",
+      "bbox": [
+        67,
+        156,
+        544,
+        293
+      ],
+      "page": 32,
+      "block_source": "para_blocks",
+      "type": "text",
+      "text": "This work is supported by R01GM108340 from the National Institute of General Med- ical Sciences, by the University of Pittsburgh Center for Research Computing through the resources provided, by the Extreme Science and Engineering Discovery Environment (XSEDE) Bridges GPU resource at the Pittsburgh Supercomputing Center (allocation TG- MCB190049), which is supported by National Science Foundation grant number ACI-1548562, support from Google Cloud, and by a GPU donation from the NVIDIA corporation."
+    },
+    {
+      "id": "p32_para_blocks_b3",
+      "bbox": [
+        70,
+        326,
+        164,
+        343
+      ],
+      "page": 32,
+      "block_source": "para_blocks",
+      "type": "title",
+      "text": "References"
+    },
+    {
+      "id": "p32_discarded_blocks_b10",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 32,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "31"
+    },
+    {
+      "id": "p33_discarded_blocks_b9",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 33,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "32"
+    },
+    {
+      "id": "p34_discarded_blocks_b10",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 34,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "33"
+    },
+    {
+      "id": "p35_discarded_blocks_b9",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 35,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "34"
+    },
+    {
+      "id": "p36_discarded_blocks_b9",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 36,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "35"
+    },
+    {
+      "id": "p37_discarded_blocks_b10",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 37,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "36"
+    },
+    {
+      "id": "p38_discarded_blocks_b5",
+      "bbox": [
+        298,
+        739,
+        312,
+        750
+      ],
+      "page": 38,
+      "block_source": "discarded_blocks",
+      "type": "page_number",
+      "text": "37"
+    }
+  ]
+}

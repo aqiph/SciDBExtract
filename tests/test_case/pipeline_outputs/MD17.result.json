@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "case_id": "case_000003",
+    "file_name": "MD17.json",
+    "input_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/MD17.json",
+    "output_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/MD17.result.json",
+    "created_at_utc": "2026-05-26T09:31:38.773048+00:00",
+    "version": "v1",
+    "preprocessed_content_file": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/preprocessed_content/MD17.preprocessed_content.json",
+    "paper_metadata": {
+      "paper_title": "A P P L I E D M A T H E M A T I C S",
+      "paper_doi": null,
+      "paper_doi_url": null,
+      "paper_doi_confidence": null
+    },
+    "external_dataset_locator_cfg": {
+      "openalex_email": "aqiph@gmail.com"
+    }
+  },
+  "dataset_release_classifier": {
+    "label": "externally hosted dataset",
+    "confidence": 0.9,
+    "evidence_spans": [
+      {
+        "id": "p5_para_blocks_b2",
+        "page": 5,
+        "type": "text",
+        "text": "sets used in this work are available at http://quantum-machine.org/datasets/. Additional data related to this paper may be requested from the authors."
+      }
+    ],
+    "data_locations": [
+      {
+        "type": "website",
+        "table_id": null,
+        "external_link": "http://quantum-machine.org/datasets/"
+      }
+    ]
+  },
+  "external_dataset_locator": {
+    "status": "completed",
+    "reason": null,
+    "datasets": [],
+    "rejected_candidates": [
+      {
+        "identifier": "http://quantum-machine.org/datasets",
+        "reason": "tier_4_excluded_repository",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "http://advances.sciencemag.org",
+        "reason": "tier_4_excluded_repository",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "2021",
+        "reason": "release_type_not_authored",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "2017",
+        "reason": "release_type_not_authored",
+        "stage": "llm_classify"
+      }
+    ],
+    "journal_metrics": {
+      "journal_name": "Mock Journal",
+      "openalex_source_id": "S1",
+      "two_yr_mean_citedness": 6.0,
+      "paper_cited_by_count": 10,
+      "is_high_impact_tag": true,
+      "high_impact_threshold_used": 5.0,
+      "source": "openalex",
+      "lookup_method": "doi"
+    },
+    "errors": [],
+    "llm_calls": 2,
+    "http_calls": 0,
+    "timestamp": "2026-05-26T09:32:17.335222+00:00",
+    "module_version": "0.1.0"
+  }
+}

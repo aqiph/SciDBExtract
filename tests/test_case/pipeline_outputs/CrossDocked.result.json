@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "case_id": "case_000001",
+    "file_name": "CrossDocked.json",
+    "input_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_inputs/CrossDocked.json",
+    "output_file_path": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/CrossDocked.result.json",
+    "created_at_utc": "2026-05-26T09:30:57.488121+00:00",
+    "version": "v1",
+    "preprocessed_content_file": "/Users/hanguo/Documents/Codes/SciDBExtract/tests/test_case/pipeline_outputs/preprocessed_content/CrossDocked.preprocessed_content.json",
+    "paper_metadata": {
+      "paper_title": "3D Convolutional Neural Networks and a CrossDocked Dataset for Structure-Based Drug Design",
+      "paper_doi": "10.26434/chemrxiv.11833323.v1",
+      "paper_doi_url": "https://doi.org/10.26434/chemrxiv.11833323.v1",
+      "paper_doi_confidence": 0.7917
+    },
+    "external_dataset_locator_cfg": {
+      "openalex_email": "aqiph@gmail.com"
+    }
+  },
+  "dataset_release_classifier": {
+    "label": "externally hosted dataset",
+    "confidence": 0.95,
+    "evidence_spans": [
+      {
+        "id": "p0_para_blocks_b5",
+        "page": 0,
+        "type": "text",
+        "text": "In order to facilitate community adoption of this dataset for benchmarking protein-ligand binding affinity prediction, we provide our models, weights, and the CrossDocked2020 set at https://github.com/gnina/models."
+      }
+    ],
+    "data_locations": [
+      {
+        "type": "website",
+        "table_id": null,
+        "external_link": "https://github.com/gnina/models"
+      }
+    ]
+  },
+  "external_dataset_locator": {
+    "status": "completed",
+    "reason": null,
+    "datasets": [],
+    "rejected_candidates": [
+      {
+        "identifier": "https://doi.org/10.26434/chemrxiv.11833323.v1",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://doi.org/10.26434/chemrxiv.11833323.v1",
+        "reason": "known_non_dataset_domain",
+        "stage": "regex"
+      },
+      {
+        "identifier": "https://github.com/gnina/models",
+        "reason": "github_repo_appears_code_only",
+        "stage": "github_inspect"
+      },
+      {
+        "identifier": "2020",
+        "reason": "contains_data_false",
+        "stage": "llm_classify"
+      },
+      {
+        "identifier": "10.26434/chemrxiv.11833323.v1",
+        "reason": "release_type_not_authored",
+        "stage": "llm_classify"
+      }
+    ],
+    "journal_metrics": {
+      "journal_name": "Mock Journal",
+      "openalex_source_id": "S1",
+      "two_yr_mean_citedness": 6.0,
+      "paper_cited_by_count": 10,
+      "is_high_impact_tag": true,
+      "high_impact_threshold_used": 5.0,
+      "source": "openalex",
+      "lookup_method": "doi"
+    },
+    "errors": [],
+    "llm_calls": 2,
+    "http_calls": 0,
+    "timestamp": "2026-05-26T09:31:32.976613+00:00",
+    "module_version": "0.1.0"
+  }
+}
